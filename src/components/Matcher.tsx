@@ -23,8 +23,14 @@ import { fmt, money } from "@/i18n/format";
 import { CompareButton } from "./CompareTray";
 import type { Dict } from "@/i18n/dictionaries";
 import { whatsappLink } from "@/lib/site";
+import { SwipeDeck } from "./SwipeDeck";
+import { deckLabels } from "@/lib/deck";
+import { UniLogo } from "./UniLogo";
+import { KindSticker, badgeText, headlineRank } from "./ui";
+import { kindOf } from "@/lib/kind";
+import { media } from "@/data/media";
 
-export type MatcherDict = Pick<Dict, "match" | "levels" | "subjects" | "emirates" | "modes" | "types"> & {
+export type MatcherDict = Pick<Dict, "match" | "levels" | "subjects" | "emirates" | "modes" | "types" | "v2"> & {
   common: Dict["common"];
 };
 
@@ -50,8 +56,8 @@ const MODES: Mode[] = ["full-time", "evening", "weekend", "online-hybrid"];
 const PRIORITIES: Priority[] = ["recognition", "federal", "cost", "brand", "housing", "scholarship", "career", "flex"];
 const BUDGETS = [40000, 60000, 80000, 100000, 150000];
 
-type Step = "who" | "country" | "level" | "subject" | "emirate" | "budget" | "mode" | "priorities";
-const STEPS: Step[] = ["who", "country", "level", "subject", "emirate", "budget", "mode", "priorities"];
+type Step = "who" | "vibes" | "country" | "level" | "subject" | "emirate" | "budget" | "mode";
+const STEPS: Step[] = ["who", "vibes", "country", "level", "subject", "emirate", "budget", "mode"];
 
 export function Matcher({
   lang,
@@ -70,7 +76,9 @@ export function Matcher({
   const initialWho: Who | undefined = whoParam === "student" || whoParam === "parent" || whoParam === "pro" ? whoParam : undefined;
   const decoded = useMemo(() => decodeAnswers(new URLSearchParams(sp?.toString() || "")), [sp]);
 
-  const [step, setStep] = useState(initialWho ? 1 : 0);
+  const vibe = sp?.get("vibe");
+  const vibePriorities = vibe ? (vibe.split(".").filter((x) => (PRIORITIES as string[]).includes(x)) as Priority[]) : null;
+  const [step, setStep] = useState(vibePriorities ? 2 : initialWho ? 1 : 0);
   const [a, setA] = useState<MatchInput>(
     decoded ?? {
       who: initialWho ?? "student",
@@ -80,23 +88,26 @@ export function Matcher({
       emirate: "any",
       budget: null,
       mode: initialWho === "pro" ? "evening" : "any",
-      priorities: [],
+      priorities: vibePriorities ?? [],
     },
   );
   const [showResults, setShowResults] = useState(!!decoded);
 
   const cur = STEPS[step];
   const total = STEPS.length;
-  const set = <K extends keyof MatchInput>(k: K, v: MatchInput[K], advance = true) => {
-    setA((p) => ({ ...p, [k]: v }));
-    if (advance) setTimeout(() => setStep((s) => Math.min(s + 1, total - 1)), 120);
-  };
-
-  const finish = () => {
-    const qs = encodeAnswers(a);
+  const finish = (ans: MatchInput = a) => {
+    const qs = encodeAnswers(ans);
     router.replace(`?${qs}`, { scroll: false });
     setShowResults(true);
     window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const set = <K extends keyof MatchInput>(k: K, v: MatchInput[K], advance = true) => {
+    const next = { ...a, [k]: v };
+    setA(next);
+    if (!advance) return;
+    if (step >= total - 1) setTimeout(() => finish(next), 150);
+    else setTimeout(() => setStep((s) => Math.min(s + 1, total - 1)), 120);
   };
 
   if (showResults) {
@@ -117,8 +128,8 @@ export function Matcher({
 
   const m = d.match;
   const chip = (on: boolean) =>
-    `flex min-h-14 w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-start text-base font-medium transition ${
-      on ? "border-sun bg-sun-soft" : "border-night/10 bg-white hover:border-night/25"
+    `flex min-h-14 w-full items-center gap-3 rounded-2xl border-2 border-night px-4 py-3 text-start text-base font-semibold transition active:translate-x-0.5 active:translate-y-0.5 ${
+      on ? "bg-gold shadow-[3px_3px_0_var(--color-night)]" : "bg-white hover:bg-sand-100"
     }`;
 
   return (
@@ -132,8 +143,8 @@ export function Matcher({
             </button>
           ) : null}
         </div>
-        <div className="h-2 overflow-hidden rounded-full bg-sand-200" role="progressbar" aria-valuenow={step + 1} aria-valuemin={1} aria-valuemax={total}>
-          <div className="h-full rounded-full bg-sun transition-all" style={{ width: `${((step + 1) / total) * 100}%` }} />
+        <div className="h-4 overflow-hidden rounded-full border-2 border-night bg-white" role="progressbar" aria-valuenow={step + 1} aria-valuemin={1} aria-valuemax={total}>
+          <div className="h-full bg-sun transition-all" style={{ width: `${((step + 1) / total) * 100}%` }} />
         </div>
       </div>
 
@@ -156,6 +167,19 @@ export function Matcher({
               </button>
             ))}
           </Q>
+        )}
+
+        {cur === "vibes" && (
+          <div>
+            <h2 className="mb-6 text-center font-display text-2xl font-extrabold leading-tight sm:text-3xl">{d.v2.h1}</h2>
+            <SwipeDeck
+              labels={deckLabels(d.v2, d.common.back)}
+              onDone={(liked) => {
+                setA((p) => ({ ...p, priorities: liked }));
+                setTimeout(() => setStep(2), 150);
+              }}
+            />
+          </div>
         )}
 
         {cur === "country" && (
@@ -255,46 +279,17 @@ export function Matcher({
           </Q>
         )}
 
-        {cur === "priorities" && (
-          <Q title={m.q_priorities}>
-            <div className="grid gap-2 sm:grid-cols-2">
-              {PRIORITIES.map((p) => {
-                const on = a.priorities.includes(p);
-                return (
-                  <button
-                    key={p}
-                    type="button"
-                    aria-pressed={on}
-                    className={chip(on) + " min-h-12 text-sm"}
-                    onClick={() =>
-                      setA((x) => ({
-                        ...x,
-                        priorities: on ? x.priorities.filter((y) => y !== p) : [...x.priorities, p].slice(-3),
-                      }))
-                    }
-                  >
-                    <span className={`flex size-5 items-center justify-center rounded-md border ${on ? "border-sun bg-sun text-white" : "border-night/25"}`}>
-                      {on ? <Check className="size-3.5" aria-hidden /> : null}
-                    </span>
-                    {m[`pr_${p}` as const]}
-                  </button>
-                );
-              })}
-            </div>
-            <button
-              type="button"
-              onClick={finish}
-              className="mt-4 inline-flex h-14 w-full items-center justify-center gap-2 rounded-2xl bg-sun text-lg font-semibold text-white hover:bg-sun-dark"
-            >
-              {m.seeResults} <ArrowRight className="flip-rtl size-5" aria-hidden />
+        {cur !== "who" && cur !== "vibes" ? (
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+            <button type="button" onClick={() => (step >= total - 1 ? finish() : setStep(step + 1))} className="text-sm font-semibold text-muted underline-offset-2 hover:underline">
+              {d.common.skip}
             </button>
-          </Q>
-        )}
-
-        {cur !== "priorities" && cur !== "who" ? (
-          <button type="button" onClick={() => setStep(step + 1)} className="mt-4 text-sm font-medium text-muted underline-offset-2 hover:underline">
-            {d.common.skip} →
-          </button>
+            {step >= 4 ? (
+              <button type="button" onClick={() => finish()} className="btn-pop inline-flex h-12 items-center gap-2 rounded-2xl bg-sun px-5 font-bold text-white">
+                {m.seeResults} <ArrowRight className="flip-rtl size-5" aria-hidden />
+              </button>
+            ) : null}
+          </div>
         ) : null}
       </div>
     </div>
@@ -304,7 +299,7 @@ export function Matcher({
 function Q({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
   return (
     <fieldset>
-      <legend className="font-display text-2xl font-bold leading-tight sm:text-[1.75rem]">{title}</legend>
+      <legend className="font-display text-2xl font-extrabold leading-tight sm:text-3xl">{title}</legend>
       {hint ? <p className="mt-2 text-sm text-muted">{hint}</p> : null}
       <div className="mt-5 grid gap-2">{children}</div>
     </fieldset>
@@ -369,7 +364,7 @@ function Results({
     <div>
       <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h2 className="font-display text-3xl font-bold">{m.resultsTitle}</h2>
+          <h2 className="font-display text-4xl font-extrabold">{m.resultsTitle}</h2>
           <p className="mt-1 text-muted">{m.resultsSub}</p>
         </div>
         <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
@@ -400,6 +395,8 @@ function Results({
         </div>
       </div>
 
+      {results[0] ? <TopMatch r={results[0]} u={bySlug.get(results[0].slug)!} lang={lang} d={d} /> : null}
+
       {results.length === 0 ? (
         <p className="card p-6 text-muted">{m.noMatches}</p>
       ) : (
@@ -412,9 +409,11 @@ function Results({
                 <div className="flex items-start gap-4">
                   <ScoreRing value={r.score} rank={i + 1} />
                   <div className="min-w-0 flex-1">
-                    <p className="text-xs font-medium uppercase tracking-wide text-muted">
-                      {d.emirates[u.emirate]} · {d.types[u.type]}
-                    </p>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <UniLogo name={u.name} logo={media[u.slug]?.logo} website={u.website} initials={badgeText(u)} size="sm" />
+                      <KindSticker kind={kindOf(u)} label={d.v2[`kind_${kindOf(u)}`]} />
+                    </div>
+                    <p className="mt-2 text-xs font-semibold text-muted">{d.emirates[u.emirate]}</p>
                     <h3 className="mt-1 font-display text-lg font-semibold leading-snug">
                       <Link href={`/${lang}/universities/${u.slug}`} className="hover:underline">
                         {u.name}
@@ -435,7 +434,7 @@ function Results({
                 </div>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
                   <div>
-                    <p className="mb-1.5 text-xs font-semibold uppercase tracking-wide text-ok">{m.why}</p>
+                    <p className="mb-1.5 text-sm font-bold text-ok">{m.why}</p>
                     <ul className="space-y-1 text-sm">
                       {r.reasons.slice(0, 5).map((x, j) => (
                         <li key={j} className="flex gap-1.5">
@@ -447,7 +446,7 @@ function Results({
                   </div>
                   {r.watch.length ? (
                     <div>
-                      <p className="mb-1.5 text-xs font-semibold uppercase tracking-wide text-warn">{m.watch}</p>
+                      <p className="mb-1.5 text-sm font-bold text-warn">{m.watch}</p>
                       <ul className="space-y-1 text-sm">
                         {r.watch.map((x, j) => (
                           <li key={j} className="flex gap-1.5">
@@ -459,7 +458,7 @@ function Results({
                     </div>
                   ) : null}
                 </div>
-                <div className="mt-4 flex items-center justify-between gap-2 border-t border-night/5 pt-4">
+                <div className="mt-4 flex items-center justify-between gap-2 border-t-2 border-night/10 pt-4">
                   <Link href={`/${lang}/universities/${u.slug}`} className="inline-flex items-center gap-1 text-sm font-semibold text-sun-dark">
                     {d.common.learnMore} <ArrowRight className="flip-rtl size-4" aria-hidden />
                   </Link>
@@ -481,12 +480,45 @@ function ScoreRing({ value, rank }: { value: number; rank: number }) {
   return (
     <div className="relative size-16 shrink-0" aria-label={`#${rank}, ${value}%`}>
       <svg viewBox="0 0 64 64" className="size-16 -rotate-90">
-        <circle cx="32" cy="32" r={r} fill="none" stroke="var(--color-sand-200)" strokeWidth="6" />
+        <circle cx="32" cy="32" r={r} fill="white" stroke="var(--color-sand-200)" strokeWidth="6" />
         <circle cx="32" cy="32" r={r} fill="none" stroke={color} strokeWidth="6" strokeLinecap="round" strokeDasharray={`${(value / 100) * c} ${c}`} />
       </svg>
       <span className="absolute inset-0 flex flex-col items-center justify-center leading-none">
         <span className="font-display text-base font-bold">{value}%</span>
       </span>
     </div>
+  );
+}
+
+function TopMatch({ r, u, lang, d }: { r: { score: number }; u: University; lang: string; d: MatcherDict }) {
+  const rank = headlineRank(u.slug, d);
+  const hero = media[u.slug]?.hero;
+  return (
+    <section className="card relative mb-8 overflow-hidden bg-sun text-white" aria-label={d.v2.topMatch}>
+      <div className="grid sm:grid-cols-[1fr_auto]">
+        <div className="relative p-6 sm:p-8">
+          <span className="sticker tilt-l bg-gold text-night">🎉 {d.v2.topMatch}</span>
+          <div className="mt-5 flex items-center gap-4">
+            <UniLogo name={u.name} logo={media[u.slug]?.logo} website={u.website} initials={badgeText(u)} size="lg" />
+            <div>
+              <p className="font-display text-5xl font-extrabold leading-none sm:text-6xl" aria-label={fmt(d.match.matchScore, { n: r.score })}>{r.score}%</p>
+            </div>
+          </div>
+          <h3 className="mt-5 font-display text-3xl font-extrabold leading-tight sm:text-4xl">{u.name}</h3>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <KindSticker kind={kindOf(u)} label={d.v2[`kind_${kindOf(u)}`]} />
+            {rank ? <span className="sticker bg-gold text-night">🏆 {rank.label} {rank.value}</span> : null}
+            <span className="sticker bg-white text-night">📍 {d.emirates[u.emirate]}</span>
+          </div>
+          <Link href={`/${lang}/universities/${u.slug}`} className="btn-pop mt-6 inline-flex h-12 items-center gap-2 rounded-2xl bg-white px-5 font-bold text-night">
+            {d.common.learnMore} <ArrowRight className="flip-rtl size-5" aria-hidden />
+          </Link>
+        </div>
+        {hero ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={hero} alt="" referrerPolicy="no-referrer" className="hidden h-full max-h-96 w-80 border-s-2 border-night object-cover sm:block" onError={(e) => (e.currentTarget.style.display = "none")} />
+        ) : null}
+      </div>
+    </section>
   );
 }

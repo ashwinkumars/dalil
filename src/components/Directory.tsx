@@ -3,7 +3,8 @@
 import { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Search, X } from "lucide-react";
-import type { EmirateId, Level, Mode, SubjectId, University, InstitutionType } from "@/data/types";
+import type { EmirateId, Level, Mode, SubjectId, University } from "@/data/types";
+import { kindOf, kinds } from "@/lib/kind";
 import { UniCard, type CardDict } from "./ui";
 import type { Locale } from "@/i18n/config";
 import { fmt } from "@/i18n/format";
@@ -30,7 +31,7 @@ export function Directory({
   const [emirate, setEmirate] = useState<string>(initial?.emirate ?? "");
   const [level, setLevel] = useState<string>(initial?.level ?? sp?.get("level") ?? "");
   const [subject, setSubject] = useState<string>(initial?.subject ?? sp?.get("subject") ?? "");
-  const [type, setType] = useState<string>("");
+  const [type, setType] = useState<string>(sp?.get("kind") ?? "");
   const [mode, setMode] = useState<string>(initial?.mode ?? "");
   const [federal, setFederal] = useState(false);
 
@@ -44,7 +45,7 @@ export function Directory({
       if (emirate && u.emirate !== emirate) return false;
       if (level && !u.levels.includes(level as Level)) return false;
       if (subject && !u.subjects.includes(subject as SubjectId)) return false;
-      if (type && u.type !== (type as InstitutionType)) return false;
+      if (type && kindOf(u) !== type) return false;
       if (mode && !u.modes.includes(mode as Mode)) return false;
       if (federal && !u.regulators.mohesr) return false;
       return true;
@@ -87,10 +88,10 @@ export function Directory({
               <option key={k} value={k}>{d.subjects[k]}</option>
             ))}
           </select>
-          <select aria-label={d.filterLabels.type} className={sel} value={type} onChange={(e) => setType(e.target.value)}>
-            <option value="">{d.filterLabels.type}: {d.common.all}</option>
-            {(Object.keys(d.types) as InstitutionType[]).map((k) => (
-              <option key={k} value={k}>{d.types[k]}</option>
+          <select aria-label={d.v2.kindFilter} className={sel} value={type} onChange={(e) => setType(e.target.value)}>
+            <option value="">{d.v2.kindFilter}: {d.common.all}</option>
+            {kinds.map((k) => (
+              <option key={k} value={k}>{d.v2[`kind_${k}`]}</option>
             ))}
           </select>
           <select aria-label={d.filterLabels.mode} className={sel} value={mode} onChange={(e) => setMode(e.target.value)}>

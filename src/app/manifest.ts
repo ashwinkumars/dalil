@@ -7,8 +7,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Your honest guide to UAE universities.",
     start_url: "/",
     display: "standalone",
-    background_color: "#FDFAF4",
-    theme_color: "#0B1533",
+    background_color: "#F6F4FF",
+    theme_color: "#1B1340",
     icons: [
       { src: "/icon.svg", sizes: "any", type: "image/svg+xml" },
       { src: "/apple-icon.png", sizes: "180x180", type: "image/png" },

@@ -19,14 +19,14 @@ export default async function MatchPage({ params }: PageProps<"/[lang]/match">) 
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const d = await getDictionary(lang);
-  const { match, levels, subjects, emirates, modes, types, common } = d;
+  const { match, levels, subjects, emirates, modes, types, common, v2 } = d;
   return (
     <Container className="py-6 sm:py-10">
       <Breadcrumbs lang={lang} items={[{ name: common.breadcrumbHome, href: `/${lang}` }, { name: match.title }]} />
       <h1 className="sr-only">{match.title}</h1>
       <div className="mt-6">
         <Suspense fallback={<div className="card mx-auto h-96 max-w-2xl animate-pulse" />}>
-          <Matcher lang={lang} intl={htmlLang[lang]} d={{ match, levels, subjects, emirates, modes, types, common }} unis={slimUniversities()} />
+          <Matcher lang={lang} intl={htmlLang[lang]} d={{ match, levels, subjects, emirates, modes, types, common, v2 }} unis={slimUniversities()} />
         </Suspense>
       </div>
     </Container>

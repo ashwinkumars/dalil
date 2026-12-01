@@ -4,7 +4,8 @@ import { readFileSync, writeFileSync, copyFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const want = {
-  inter: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
+  "bricolage-grotesque": ["latin", "latin-ext"],
+  onest: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
   "readex-pro": ["latin", "latin-ext", "arabic"],
   "noto-sans-devanagari": ["devanagari"],
   "noto-nastaliq-urdu": ["arabic"],

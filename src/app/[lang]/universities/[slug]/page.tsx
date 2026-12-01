@@ -10,7 +10,12 @@ import { siteUrl } from "@/lib/site";
 import { universities, uniBySlug, slim } from "@/data/universities";
 import type { Level } from "@/data/types";
 import { countryName } from "@/data/countries";
-import { AccreditationBadges, Breadcrumbs, Container, JsonLd, Pill, SourceList, UniCard, feeLabel, badgeText } from "@/components/ui";
+import { AccreditationBadges, Breadcrumbs, Container, JsonLd, Pill, SourceList, UniCard, feeLabel, badgeText, KindSticker } from "@/components/ui";
+import { UniLogo } from "@/components/UniLogo";
+import { MediaWall } from "@/components/MediaWall";
+import { media } from "@/data/media";
+import { rankings, rankingEditions, type RankKey } from "@/data/rankings";
+import { kindOf } from "@/lib/kind";
 import { CompareButton } from "@/components/CompareTray";
 import { RecognitionWidget } from "@/components/RecognitionWidget";
 import { LeadForm } from "@/components/LeadForm";
@@ -46,6 +51,17 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
   const intl = intlLocale[lang];
   const p = (s: string) => `/${lang}${s}`;
   const fee = feeLabel(u, lang, d);
+  const m = media[u.slug];
+  const r = rankings[u.slug];
+  const kind = kindOf(u);
+  const socials: [string, string][] = (
+    [
+      ["Instagram", m?.instagram],
+      ["LinkedIn", m?.linkedin],
+      ["YouTube", m?.youtube],
+      ["TikTok", m?.tiktok],
+    ] as [string, string | undefined][]
+  ).filter((x): x is [string, string] => !!x[1]);
   const authority = u.regulators.khda ? "KHDA (Dubai)" : u.regulators.local ?? "";
 
   const similar = universities
@@ -112,40 +128,54 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
   return (
     <>
       <JsonLd data={jsonld} />
-      <section className="border-b border-night/5 bg-white">
-        <Container className="py-6 sm:py-10">
-          <Breadcrumbs
-            lang={lang}
-            items={[
-              { name: d.common.breadcrumbHome, href: p("") },
-              { name: d.nav.universities, href: p("/universities") },
-              { name: d.emirates[u.emirate], href: p(`/emirates/${u.emirate}`) },
-              { name: u.shortName ?? u.name },
-            ]}
-          />
-          <div className="mt-5 flex items-start gap-4">
-            <div className="hidden size-16 shrink-0 items-center justify-center rounded-2xl bg-night font-display text-lg font-bold text-white sm:flex">
-              {badgeText(u)}
-            </div>
-            <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap gap-2">
-                <Pill tone={u.type === "branch" ? "sun" : u.type === "federal" ? "night" : "sand"}>{d.types[u.type]}</Pill>
-                {u.type === "branch" && u.homeCountry !== "AE" ? <Pill>{countryName(u.homeCountry, htmlLang[lang])}</Pill> : null}
-              </div>
-              <h1 className="mt-3 font-display text-3xl font-bold leading-tight sm:text-4xl">{u.name}</h1>
-              {u.nameAr && lang === "ar" ? null : u.nameAr ? (
-                <p className="mt-1 text-lg text-muted" lang="ar" dir="rtl">
-                  {u.nameAr}
-                </p>
-              ) : null}
-              <p className="mt-2 flex items-center gap-1.5 text-muted">
-                <MapPin className="size-4" aria-hidden />
-                {[u.area, u.city !== EMIRATE_EN[u.emirate] ? u.city : null, d.emirates[u.emirate]].filter(Boolean).join(" · ")}
-              </p>
-              <div className="mt-4">
-                <AccreditationBadges u={u} d={d} />
-              </div>
-            </div>
+      <section className="relative overflow-hidden border-b-2 border-night bg-white">
+        {m?.hero ? (
+          <div className="relative h-44 border-b-2 border-night bg-night sm:h-72">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={m.hero} alt="" referrerPolicy="no-referrer" className="size-full object-cover opacity-90" fetchPriority="high" />
+            <div className="absolute inset-0 bg-gradient-to-t from-night/60 to-transparent" />
+          </div>
+        ) : (
+          <div className="dunes h-28 border-b-2 border-night sm:h-40" />
+        )}
+        <Container className="relative pb-6 sm:pb-10">
+          <div className="-mt-12 flex items-end gap-4 sm:-mt-16">
+            <UniLogo name={u.name} logo={m?.logo} website={u.website} initials={badgeText(u)} size="xl" alt={fmt(d.v2.logoAlt, { name: u.name })} />
+            {m?.tour ? (
+              <a href={m.tour} target="_blank" rel="noopener" className="btn-pop mb-1 ms-auto inline-flex h-12 items-center gap-2 rounded-2xl bg-electric px-4 font-bold text-white">
+                🥽 <span className="hidden sm:inline">{d.v2.tour}</span><span className="sm:hidden">360°</span>
+              </a>
+            ) : null}
+          </div>
+          <div className="mt-4">
+            <Breadcrumbs
+              lang={lang}
+              items={[
+                { name: d.common.breadcrumbHome, href: p("") },
+                { name: d.nav.universities, href: p("/universities") },
+                { name: d.emirates[u.emirate], href: p(`/emirates/${u.emirate}`) },
+                { name: u.shortName ?? u.name },
+              ]}
+            />
+          </div>
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            <KindSticker kind={kind} label={d.v2[`kind_${kind}`]} />
+            {u.type === "branch" && u.homeCountry !== "AE" ? <span className="sticker bg-white">{countryName(u.homeCountry, htmlLang[lang])}</span> : null}
+            {r?.qsWorld ? <span className="sticker tilt-l bg-gold">🏆 QS {d.v2.rankWorld} #{r.qsWorld.rank}</span> : null}
+            {r?.qsWorld?.uae ? <span className="sticker bg-white">{fmt(d.v2.rankUae, { n: r.qsWorld.uae })}</span> : null}
+          </div>
+          <h1 className="mt-4 font-display text-4xl font-extrabold leading-[1.02] sm:text-6xl">{u.name}</h1>
+          {u.nameAr && lang === "ar" ? null : u.nameAr ? (
+            <p className="mt-1 text-lg text-muted" lang="ar" dir="rtl">
+              {u.nameAr}
+            </p>
+          ) : null}
+          <p className="mt-2 flex items-center gap-1.5 font-medium text-muted">
+            <MapPin className="size-4" aria-hidden />
+            {[u.area, u.city !== EMIRATE_EN[u.emirate] ? u.city : null, d.emirates[u.emirate]].filter(Boolean).join(", ")}
+          </p>
+          <div className="mt-4">
+            <AccreditationBadges u={u} d={d} />
           </div>
 
           <dl className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -156,16 +186,21 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
           </dl>
 
           <div className="mt-6 flex flex-wrap gap-2">
-            <a href="#ask" className="inline-flex h-11 items-center rounded-xl bg-sun px-5 text-sm font-semibold text-white hover:bg-sun-dark">
+            <a href="#ask" className="btn-pop inline-flex h-11 items-center rounded-xl bg-sun px-5 text-sm font-bold text-white hover:bg-sun-dark">
               {d.uni.applyCta}
             </a>
-            <Link href={p(`/cost-calculator?u=${u.slug}`)} className="inline-flex h-11 items-center rounded-xl bg-white px-4 text-sm font-semibold ring-1 ring-night/15 hover:ring-night/30">
+            <Link href={p(`/cost-calculator?u=${u.slug}`)} className="btn-pop inline-flex h-11 items-center rounded-xl bg-white px-4 text-sm font-bold">
               {d.uni.estimateCta}
             </Link>
             <CompareButton slug={u.slug} label={d.common.compare} />
             <a href={u.website} target="_blank" rel="noopener" className="inline-flex h-11 items-center gap-1.5 rounded-xl px-3 text-sm font-semibold text-palm hover:underline">
               {d.uni.visitWebsite} <ExternalLink className="size-4" aria-hidden />
             </a>
+            {socials.map(([label, href]) => (
+              <a key={label} href={href} target="_blank" rel="noopener" className="inline-flex h-11 items-center gap-1 rounded-xl px-2 text-sm font-semibold text-night/80 hover:underline">
+                {label} <ExternalLink className="size-3.5" aria-hidden />
+              </a>
+            ))}
           </div>
         </Container>
       </section>
@@ -174,10 +209,62 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
         <div className="min-w-0 space-y-8">
           {u.dataQuality === "partial" ? <p className="rounded-2xl bg-warn-soft p-4 text-sm text-warn">{d.uni.partialData}</p> : null}
 
+          {m?.items?.length || m?.tour ? (
+            <section aria-labelledby="media">
+              <h2 id="media" className="font-display text-3xl font-extrabold">{d.v2.mediaTitle}</h2>
+              {m?.tour ? (
+                <a href={m.tour} target="_blank" rel="noopener" className="card mt-4 flex items-center gap-4 bg-electric p-5 text-white">
+                  <span className="text-4xl" aria-hidden>🥽</span>
+                  <span className="flex-1">
+                    <span className="block font-display text-xl font-extrabold">{d.v2.tour}</span>
+                    <span className="block text-sm text-white/85">{d.v2.tourSub}</span>
+                  </span>
+                  <ExternalLink className="size-5" aria-hidden />
+                </a>
+              ) : null}
+              {m?.items?.length ? (
+                <div className="mt-5">
+                  <MediaWall
+                    items={m.items.slice(0, 6)}
+                    uniName={u.name}
+                    labels={{ play: d.v2.play, kinds: { campus_tour: d.v2.vk_campus_tour, student_testimonial: d.v2.vk_student_testimonial, alumni_story: d.v2.vk_alumni_story, overview: d.v2.vk_overview } }}
+                  />
+                </div>
+              ) : null}
+              <p className="mt-3 text-xs text-muted">{d.v2.officialNote}</p>
+            </section>
+          ) : null}
+
+          <section aria-labelledby="rank">
+            <h2 id="rank" className="font-display text-3xl font-extrabold">{d.uni.rankings}</h2>
+            {r ? (
+              <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                {(Object.keys(rankingEditions) as RankKey[])
+                  .filter((k) => r[k])
+                  .map((k, n) => (
+                    <a key={k} href={rankingEditions[k].url} target="_blank" rel="noopener nofollow" className={`card p-4 ${n === 0 ? "bg-gold" : "bg-white"}`}>
+                      <span className="block text-xs font-bold text-night/70">
+                        {rankingEditions[k].short} {rankingEditions[k].edition}
+                      </span>
+                      <span className="mt-1 block font-display text-3xl font-extrabold">#{r[k]!.rank}</span>
+                      {r[k]!.uae ? <span className="mt-1 block text-sm font-semibold">{fmt(d.v2.rankUae, { n: r[k]!.uae! })}</span> : null}
+                    </a>
+                  ))}
+              </div>
+            ) : (
+              <p className="card mt-4 p-5 text-muted">{d.v2.rankNone}</p>
+            )}
+            {u.rankings?.qsWorld && !r?.qsWorld ? <p className="mt-3 text-sm text-muted">{u.parent ? `${u.parent}: ` : ""}{u.rankings.qsWorld}</p> : null}
+          </section>
+
           <section aria-labelledby="acc">
-            <h2 id="acc" className="font-display text-2xl font-bold">{d.uni.accreditation}</h2>
+            <h2 id="acc" className="font-display text-3xl font-extrabold">{d.uni.accreditation}</h2>
             <div className="card mt-4 p-5">
-              <AccreditationBadges u={u} d={d} />
+              <KindSticker kind={kind} label={d.v2[`kind_${kind}`]} tilt={false} />
+              <p className="mt-3 leading-relaxed">{d.v2[`kindD_${kind}`]}</p>
+              <div className="mt-4">
+                <AccreditationBadges u={u} d={d} />
+              </div>
               <h3 className="mt-4 font-semibold">{d.uni.whatThisMeans}</h3>
               <p className="mt-1 leading-relaxed text-muted">{u.regulators.mohesr ? d.uni.meaningFederal : d.uni.meaningFreeZone}</p>
               {u.parent ? (
@@ -189,14 +276,14 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
           </section>
 
           <section aria-labelledby="rec">
-            <h2 id="rec" className="font-display text-2xl font-bold">{d.uni.recognitionFor}…</h2>
+            <h2 id="rec" className="font-display text-3xl font-extrabold">{d.uni.recognitionFor}…</h2>
             <div className="mt-4">
               <RecognitionWidget lang={lang} intl={htmlLang[lang]} d={{ ...d.rec, chooseCountry: d.uni.chooseCountry, anyUni: d.cost.anyUni }} fixedUni={slim(u)} />
             </div>
           </section>
 
           <section aria-labelledby="study">
-            <h2 id="study" className="font-display text-2xl font-bold">{d.uni.levelsOffered}</h2>
+            <h2 id="study" className="font-display text-3xl font-extrabold">{d.uni.levelsOffered}</h2>
             <div className="mt-4 flex flex-wrap gap-2">
               {u.subjects.map((s) => (
                 <Link key={s} href={p(`/subjects/${s}`)} className="rounded-full bg-white px-3 py-1.5 text-sm ring-1 ring-night/10 hover:ring-sun">
@@ -268,7 +355,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
             />
             <Detail icon={<Award className="size-5" />} title={d.uni.scholarships} body={u.scholarships ?? d.common.notPublished} en={!!u.scholarships} />
             {u.englishReq ? <Detail icon={<Languages className="size-5" />} title={d.uni.english} body={u.englishReq} en /> : null}
-            {u.rankings?.qsWorld ? <Detail icon={<BadgeCheck className="size-5" />} title={d.uni.rankings} body={`QS World: ${u.rankings.qsWorld}`} en /> : null}
+            
           </section>
 
           {u.highlights?.length ? (
@@ -282,7 +369,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
           ) : null}
 
           <section aria-labelledby="faq">
-            <h2 id="faq" className="font-display text-2xl font-bold">{d.uni.faq}</h2>
+            <h2 id="faq" className="font-display text-3xl font-extrabold">{d.uni.faq}</h2>
             <div className="mt-4 divide-y divide-night/10 rounded-[var(--radius-card)] bg-white shadow-[var(--shadow-card)]">
               {faqs.map(([q, a]) => (
                 <details key={q} className="group p-5">

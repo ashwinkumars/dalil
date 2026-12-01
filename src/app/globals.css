@@ -2,42 +2,48 @@
 
 /* ───────────── Dalil brand tokens — "Desert Modern" ───────────── */
 @theme {
-  --color-night: #0b1533;        /* primary ink — trust */
-  --color-night-2: #16234d;
-  --color-night-3: #24366e;
-  --color-sand-50: #fdfaf4;      /* page background */
-  --color-sand-100: #f7efe2;
-  --color-sand-200: #ecdcc3;
-  --color-sand-300: #dcc4a0;
-  --color-sun: #f2683c;          /* CTA — sunset saffron */
-  --color-sun-dark: #d4522a;
-  --color-sun-soft: #fde6dc;
-  --color-palm: #0e7c72;         /* accent — palm teal */
-  --color-palm-soft: #dcf1ee;
-  --color-gold: #e8b04a;
-  --color-ok: #1f8a4c;
-  --color-ok-soft: #e1f4e8;
-  --color-warn: #b7791f;
-  --color-warn-soft: #fbf0d9;
-  --color-risk: #c53b3b;
-  --color-risk-soft: #fbe3e3;
-  --color-muted: #5b6480;
+  /* Dalil v2 — "Souq Pop": grape ink, lilac air, flamingo + mango + lagoon pops */
+  --color-night: #1b1340;        /* grape ink — text, borders, sticker shadows */
+  --color-night-2: #2a1f5c;
+  --color-night-3: #3d2f80;
+  --color-sand-50: #f6f4ff;      /* lilac air — page background */
+  --color-sand-100: #ece8ff;
+  --color-sand-200: #d9d2ff;
+  --color-sand-300: #b9adf5;
+  --color-sun: #ff4f7b;          /* flamingo — primary action */
+  --color-sun-dark: #e0305f;
+  --color-sun-soft: #ffe1ea;
+  --color-palm: #00977f;         /* lagoon */
+  --color-palm-soft: #d4f7ef;
+  --color-gold: #ffc21a;         /* mango */
+  --color-mango-soft: #fff1c7;
+  --color-electric: #4b5bff;
+  --color-electric-soft: #e2e5ff;
+  --color-ok: #138a52;
+  --color-ok-soft: #dbf5e7;
+  --color-warn: #a86a00;
+  --color-warn-soft: #fff1c7;
+  --color-risk: #c8283f;
+  --color-risk-soft: #ffe0e5;
+  --color-muted: #5d5880;
 
   --font-sans: var(--font-body), var(--font-script), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-display: var(--font-head), var(--font-body), var(--font-script), ui-sans-serif, system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
 
   --radius-card: 1.25rem;
-  --shadow-card: 0 1px 2px rgb(11 21 51 / 0.06), 0 8px 24px -12px rgb(11 21 51 / 0.18);
-  --shadow-lift: 0 2px 4px rgb(11 21 51 / 0.06), 0 18px 40px -16px rgb(11 21 51 / 0.28);
+  --shadow-card: 4px 4px 0 var(--color-night);
+  --shadow-lift: 7px 7px 0 var(--color-night);
 }
 
 :root {
   color-scheme: light;
-  --font-head: "Readex Pro Variable";
-  --font-body: "Inter Variable";
-  --font-script: "Inter Variable";
+  --font-head: "Bricolage Grotesque Variable";
+  --font-body: "Onest Variable";
+  --font-script: "Onest Variable";
 }
-html[lang="ar"] { --font-body: "Readex Pro Variable"; }
+html[lang="ar"], html[lang="ur"] { --font-body: "Readex Pro Variable"; }
+html[lang="ar"], html[lang="ru"], html[lang="zh-Hans"], html[lang="hi"] { --font-head: "Readex Pro Variable"; }
+html[lang="ru"] { --font-head: "Onest Variable"; }
 html[lang="hi"] { --font-script: "Noto Sans Devanagari Variable"; }
 html[lang="ur"] { --font-head: "Noto Nastaliq Urdu Variable"; --font-script: "Noto Nastaliq Urdu Variable"; }
 
@@ -69,16 +75,36 @@ html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 { letter-spacing: 0; 
 
 /* Dune backdrop used in heroes */
 .dunes {
-  background:
-    radial-gradient(120% 80% at 85% 0%, rgb(242 104 60 / 0.22), transparent 55%),
-    radial-gradient(90% 70% at 0% 10%, rgb(14 124 114 / 0.18), transparent 60%),
-    linear-gradient(180deg, var(--color-night) 0%, var(--color-night-2) 100%);
+  background-color: var(--color-night);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgb(255 255 255 / 0.13) 1.2px, transparent 0);
+  background-size: 22px 22px;
 }
 
+@layer components {
 .card {
   background: white;
   border-radius: var(--radius-card);
+  border: 2px solid var(--color-night);
   box-shadow: var(--shadow-card);
+}
+a.card, .card:has(> a[class*="after:absolute"]), article.card { transition: transform .15s ease, box-shadow .15s ease; }
+article.card:hover, a.card:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-lift); }
+html[dir="rtl"] .card { box-shadow: -4px 4px 0 var(--color-night); }
+html[dir="rtl"] article.card:hover, html[dir="rtl"] a.card:hover { transform: translate(2px, -2px); box-shadow: -7px 7px 0 var(--color-night); }
+
+/* Sticker: tilted pill label */
+.sticker { display: inline-flex; align-items: center; gap: .35rem; border: 2px solid var(--color-night); border-radius: 999px; padding: .2rem .7rem; font-weight: 700; font-size: .8rem; box-shadow: 2px 2px 0 var(--color-night); background: white; }
+.tilt-l { transform: rotate(-3deg); }
+.tilt-r { transform: rotate(2.5deg); }
+.btn-pop { border: 2px solid var(--color-night); box-shadow: 3px 3px 0 var(--color-night); transition: transform .12s ease, box-shadow .12s ease; }
+.btn-pop:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--color-night); }
+.btn-pop:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--color-night); }
+@keyframes wiggle { 0%,100% { transform: rotate(-3deg) } 50% { transform: rotate(3deg) } }
+.wiggle { animation: wiggle 2.4s ease-in-out infinite; }
+@keyframes marquee { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+.marquee { animation: marquee 40s linear infinite; }
+html[dir="rtl"] .marquee { animation-direction: reverse; }
 }
 
 /* Route line — the brand motif, mirrored for RTL */
@@ -96,5 +122,5 @@ html[dir="rtl"] .flip-rtl { transform: scaleX(-1); }
 @media print {
   header, footer, .no-print { display: none !important; }
   body { background: white; }
-  .card { box-shadow: none; border: 1px solid #ddd; }
+  .card { box-shadow: none !important; border: 1px solid #ddd; }
 }

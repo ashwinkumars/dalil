@@ -6,7 +6,11 @@ import { useSearchParams } from "next/navigation";
 import { X } from "lucide-react";
 import type { University, Level } from "@/data/types";
 import { useCompare } from "./CompareTray";
-import { AccreditationBadges, type CardDict } from "./ui";
+import { AccreditationBadges, KindSticker, badgeText, type CardDict } from "./ui";
+import { kindOf } from "@/lib/kind";
+import { rankings } from "@/data/rankings";
+import { media } from "@/data/media";
+import { UniLogo } from "./UniLogo";
 import { money } from "@/i18n/format";
 import type { Dict } from "@/i18n/dictionaries";
 
@@ -35,7 +39,10 @@ export function CompareView({ lang, intl, unis, d }: { lang: string; intl: strin
   }
 
   const rows: [string, (u: University) => React.ReactNode][] = [
-    [d.compare.type, (u) => d.types[u.type]],
+    [d.v2.kindFilter, (u) => <KindSticker kind={kindOf(u)} label={d.v2[`kind_${kindOf(u)}`]} tilt={false} />],
+    [`QS ${d.v2.rankWorld}`, (u) => (rankings[u.slug]?.qsWorld ? `#${rankings[u.slug]!.qsWorld!.rank}` : "—")],
+    [`THE ${d.v2.rankWorld}`, (u) => (rankings[u.slug]?.theWorld ? `#${rankings[u.slug]!.theWorld!.rank}` : "—")],
+    [`QS ${d.v2.rankArab}`, (u) => (rankings[u.slug]?.qsArab ? `#${rankings[u.slug]!.qsArab!.rank}` : "—")],
     [d.compare.location, (u) => `${u.area ? u.area + ", " : ""}${d.emirates[u.emirate]}`],
     [d.compare.accreditation, (u) => <AccreditationBadges u={u} d={d} compact />],
     ...LEVELS.filter((l) => items.some((u) => u.levels.includes(l))).map(
@@ -67,7 +74,8 @@ export function CompareView({ lang, intl, unis, d }: { lang: string; intl: strin
                   <button type="button" onClick={() => toggle(u.slug)} aria-label={d.common.remove} className="absolute end-2 top-2 rounded-full p-1 text-muted hover:bg-sand-100">
                     <X className="size-4" aria-hidden />
                   </button>
-                  <Link href={`/${lang}/universities/${u.slug}`} className="pe-6 font-display text-base font-semibold leading-snug hover:underline">
+                  <UniLogo name={u.name} logo={media[u.slug]?.logo} website={u.website} initials={badgeText(u)} size="sm" />
+                  <Link href={`/${lang}/universities/${u.slug}`} className="mt-2 block pe-6 font-display text-base font-semibold leading-snug hover:underline">
                     {u.name}
                   </Link>
                 </div>
@@ -78,7 +86,7 @@ export function CompareView({ lang, intl, unis, d }: { lang: string; intl: strin
         <tbody>
           {rows.map(([label, fn]) => (
             <tr key={label}>
-              <th scope="row" className="sticky start-0 z-10 border-b border-night/5 bg-sand-50 p-3 text-start text-xs font-semibold uppercase tracking-wide text-muted">
+              <th scope="row" className="sticky start-0 z-10 border-b border-night/5 bg-sand-50 p-3 text-start text-xs font-semibold text-muted">
                 {label}
               </th>
               {items.map((u) => (
