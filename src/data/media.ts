@@ -75,6 +75,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.adu.ac.ae/media/images/abudhabiuniversitylibraries/header-logo/adu-logoffb85638-cdd5-4246-a596-22e0ddaf69e1.svg?sfvrsn=db2ba44d_1",
     "instagram": "https://www.instagram.com/abudhabiuni/"
   },
   "ajman-university": {
@@ -96,6 +97,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.ajman.ac.ae/themes/au2021/images/logo.svg",
     "instagram": "https://www.instagram.com/ajmanuniversity/"
   },
   "al-ain-university": {
@@ -123,6 +125,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://aau.ac.ae/uploads/2019/08/Al-Ain-University-Logo-20190821131436en.svg",
     "instagram": "https://www.instagram.com/aau_uae/"
   },
   "al-qasimia-university": {
@@ -186,6 +189,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://alwasl.ac.ae/wp-content/uploads/2022/07/ALWASL-UNIVERSITY-logo.png",
     "instagram": "https://www.instagram.com/alwasl.university/"
   },
   "american-university-in-dubai": {
@@ -389,6 +393,8 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.bits-pilani.ac.in/wp-content/webp-express/webp-images/uploads/bits-dubai-campus-color-1.png.webp",
+    "tour": "https://www.bits-dubai.ac.ae/dubai-campus-virtual-tour/",
     "instagram": "https://www.instagram.com/bitspilaniofficial/",
     "linkedin": "https://www.linkedin.com/school/birla-institute-of-technology-and-science-pilani/"
   },
@@ -538,6 +544,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "tour": "https://www.eau.ac.ae/virtual-tour/",
     "instagram": "https://www.instagram.com/emiratesaviationuniversity/",
     "linkedin": "https://www.linkedin.com/school/emirates-aviation-university/"
   },
@@ -745,6 +752,7 @@ export const media: Record<string, UniMedia> = {
   "hult-dubai": {
     "hero": "https://a.storyblok.com/f/295419352376836/1440x960/5be7a6e07c/dubai-hero.jpg/m/1440x810",
     "youtube": "https://www.youtube.com/hult",
+    "logo": "https://a.storyblok.com/f/295419352376836/326x179/30a6937d75/hult-logo-black-2025.svg",
     "instagram": "https://www.instagram.com/hultbusinessschool/",
     "linkedin": "https://www.linkedin.com/school/hult/",
     "tiktok": "https://www.tiktok.com/@hultbusinessschool"
@@ -801,6 +809,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.ku.ac.ae/wp-content/uploads/2021/08/cropped-logo.png",
     "instagram": "https://www.instagram.com/khalifauniversity/"
   },
   "liwa-university": {
@@ -848,6 +857,7 @@ export const media: Record<string, UniMedia> = {
         "title": "London Business School: Experiential Learning"
       }
     ],
+    "logo": "https://images.london.edu/hxo16fanegqh/5tNwBwuMozfuwRZlqa9Yng/a5e0d5e2743d05dd4113ed1f5583b35b/logo.svg",
     "instagram": "https://www.instagram.com/londonbschool/",
     "linkedin": "https://www.linkedin.com/company/london-business-school"
   },
@@ -912,6 +922,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://api.mdx.ac.ae/uploads/MDX_LOGO_950e977a04.svg",
     "instagram": "https://www.instagram.com/middlesexdubai/"
   },
   "mbz-university-for-humanities": {
@@ -928,6 +939,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.mbzuh.ac.ae/_next/image?url=%2Fimages%2Flogo-ar.png&w=640&q=75",
     "instagram": "https://www.instagram.com/mbzuh/"
   },
   "mbzuai": {
@@ -1106,7 +1118,8 @@ export const media: Record<string, UniMedia> = {
         "kind": "campus_tour",
         "title": "Campus Tour at SAE Dubai"
       }
-    ]
+    ],
+    "tour": "https://my.matterport.com/show/?m=wRu1yMZQZoR"
   },
   "skema-dubai": {
     "hero": "https://www.skema.edu/sites/default/files/styles/fullscreen/public/2024-03/dubai-uae_0.jpg.webp?itok=keFPJjk6",
@@ -1127,6 +1140,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.skema.edu/sites/default/files/logoskema.svg",
     "instagram": "https://www.instagram.com/skema.dubai/"
   },
   "sorbonne-abu-dhabi": {
@@ -1177,6 +1191,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.strath.ac.uk/media/strathwebui/logos/strath-logo-420x132.png",
     "instagram": "https://www.instagram.com/strathclydeuae/",
     "linkedin": "https://www.linkedin.com/company/strathclyde-business-school-dubai"
   },
@@ -1221,6 +1236,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.buid.ac.ae/wp-content/uploads/2019/07/logo.svg",
     "instagram": "https://www.instagram.com/buid_team/",
     "linkedin": "https://www.linkedin.com/school/buid/"
   },
@@ -1302,6 +1318,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.uca.feuc.ae/logo2.png",
     "instagram": "https://www.instagram.com/uca.uae/",
     "linkedin": "https://www.linkedin.com/company/uca-feuc-ae/"
   },
@@ -1411,6 +1428,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://api.sharjah.ac.ae/-/media/project/uos/sites/uos/others/navigation-logos/brand-logo-black.svg",
     "instagram": "https://www.instagram.com/usharjah/"
   },
   "university-of-the-arts-sharjah": {
@@ -1455,6 +1473,7 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.uowdubai.ac.ae/themes/uowd/images/logo.svg?v=3",
     "instagram": "https://www.instagram.com/uowdubai/"
   },
   "zayed-university": {
@@ -1478,9 +1497,11 @@ export const media: Record<string, UniMedia> = {
         "kind": "overview"
       }
     ],
+    "logo": "https://www.zu.ac.ae/main/files/images/v22/header-icons/zulogo-header.svg",
     "instagram": "https://www.instagram.com/zayedu/"
   },
   "curtin-university-dubai": {
+    "logo": "https://curtindubai.ac.ae/wp-content/themes/mimas/dist/icons/logo-curtin.png",
     "items": [
       {
         "platform": "instagram",
@@ -1501,6 +1522,7 @@ export const media: Record<string, UniMedia> = {
     "instagram": "https://www.instagram.com/curtindubai/"
   },
   "de-montfort-university-dubai": {
+    "logo": "https://www.dmu.ac.uk/siteelements/2020/images/dmu-dubai-logo2.svg",
     "items": [
       {
         "platform": "instagram",
@@ -1520,68 +1542,24 @@ export const media: Record<string, UniMedia> = {
     ],
     "instagram": "https://www.instagram.com/dmudubai/"
   },
-  "grenoble-em-dubai": {
-    "instagram": "https://www.instagram.com/grenoble_em/",
-    "linkedin": "https://www.linkedin.com/school/grenoble-ecole-de-management/",
-    "tiktok": "https://www.tiktok.com/@grenoble_em"
-  },
   "iim-ahmedabad-dubai": {
+    "logo": "https://www.iima.ac.in/themes/iima/images/logo.svg",
     "instagram": "https://www.instagram.com/iimaofficial/",
     "linkedin": "https://www.linkedin.com/school/iimahmedabad/"
   },
-  "iit-delhi-abu-dhabi": {
-    "items": [
-      {
-        "platform": "instagram",
-        "url": "https://www.instagram.com/p/Df_iXunFw2R/",
-        "kind": "overview"
-      },
-      {
-        "platform": "instagram",
-        "url": "https://www.instagram.com/p/Df9gJBcl0ba/",
-        "kind": "overview"
-      },
-      {
-        "platform": "instagram",
-        "url": "https://www.instagram.com/p/Df2OIYGF6py/",
-        "kind": "overview"
-      }
-    ],
-    "instagram": "https://www.instagram.com/iitdelhiabudhabi/",
-    "linkedin": "https://www.linkedin.com/school/iitdelhi/"
-  },
-  "insead-abu-dhabi": {
-    "instagram": "https://www.instagram.com/insead/"
-  },
-  "istituto-marangoni-dubai": {
-    "instagram": "https://www.instagram.com/istitutomarangoni/",
-    "linkedin": "https://www.linkedin.com/school/69186/",
-    "tiktok": "https://www.tiktok.com/@istitutomarangoni"
-  },
   "les-roches-abu-dhabi": {
+    "logo": "https://lesroches.edu/wp-content/uploads/2023/02/Les-Roche-Side-Logo.svg",
     "instagram": "https://www.instagram.com/lesrochesswitzerland/",
     "linkedin": "https://www.linkedin.com/school/les-roches-global-hospitality-education-bluche-switzerland/"
   },
   "luiss-dubai": {
+    "logo": "https://dubai.luiss.it/wp-content/themes/luiss-dubai/img/Luiss.svg",
     "instagram": "https://www.instagram.com/uniluiss/",
     "linkedin": "https://www.linkedin.com/school/luiss-guido-carli-university/"
   },
-  "synergy-dubai": {
-    "items": [
-      {
-        "platform": "instagram",
-        "url": "https://www.instagram.com/p/DdYR6iVDrQ-/",
-        "kind": "overview"
-      },
-      {
-        "platform": "instagram",
-        "url": "https://www.instagram.com/p/DS10bLrjzEU/",
-        "kind": "overview"
-      }
-    ],
-    "instagram": "https://www.instagram.com/synergydubai/"
-  },
   "rakmhsu": {
+    "logo": "https://www.rakmhsu.ac.ae/assets/img/rakmhsu-logo-name.png?v=1783503374",
+    "tour": "https://www.rakmhsu.ac.ae/rakmhsu-campus-tour",
     "items": [
       {
         "platform": "instagram",
@@ -1602,11 +1580,8 @@ export const media: Record<string, UniMedia> = {
     "instagram": "https://www.instagram.com/rakmhsuofficial/",
     "linkedin": "https://ae.linkedin.com/school/rakmhsuofficial/"
   },
-  "saint-joseph-university-dubai": {
-    "instagram": "https://www.instagram.com/usjliban/",
-    "linkedin": "https://www.linkedin.com/school/usjliban/"
-  },
   "sharjah-maritime-academy": {
+    "tour": "https://www.sma.ac.ae/360-tour",
     "items": [
       {
         "platform": "instagram",
@@ -1628,6 +1603,7 @@ export const media: Record<string, UniMedia> = {
     "linkedin": "https://www.linkedin.com/company/sharjahmaritimeacademy"
   },
   "university-of-manchester-dubai": {
+    "logo": "https://cdn.prod.website-files.com/65ca2b60665c8cb78f26fe7f/6601ff2d72dd23f23af14383_logo-university-of-manchester.avif",
     "items": [
       {
         "platform": "instagram",
@@ -1658,7 +1634,11 @@ export const media: Record<string, UniMedia> = {
     "instagram": "https://www.instagram.com/universityofmanchester_dubai/",
     "linkedin": "https://www.linkedin.com/company/theuniversityofmanchestermiddleeastcentre"
   },
+  "umm-al-quwain-university": {
+    "logo": "https://uaqu.ac.ae/images/ECUC_Logo.png"
+  },
   "paris-2-assas-dubai": {
+    "logo": "https://assas-international.com/wp-content/uploads/2023/02/Pantheon-Assas-International-logo-retina.png",
     "items": [
       {
         "platform": "instagram",
@@ -1677,5 +1657,61 @@ export const media: Record<string, UniMedia> = {
       }
     ],
     "instagram": "https://www.instagram.com/assas.dubai/"
+  },
+  "university-of-dubai": {
+    "logo": "https://ud.ac.ae/wp-content/uploads/2020/02/udlogo2-1.png"
+  },
+  "grenoble-em-dubai": {
+    "instagram": "https://www.instagram.com/grenoble_em/",
+    "linkedin": "https://www.linkedin.com/school/grenoble-ecole-de-management/",
+    "tiktok": "https://www.tiktok.com/@grenoble_em"
+  },
+  "iit-delhi-abu-dhabi": {
+    "items": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/p/Df_iXunFw2R/",
+        "kind": "overview"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/p/Df9gJBcl0ba/",
+        "kind": "overview"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/p/Df2OIYGF6py/",
+        "kind": "overview"
+      }
+    ],
+    "instagram": "https://www.instagram.com/iitdelhiabudhabi/",
+    "linkedin": "https://www.linkedin.com/school/iitdelhi/"
+  },
+  "insead-abu-dhabi": {
+    "instagram": "https://www.instagram.com/insead/"
+  },
+  "istituto-marangoni-dubai": {
+    "instagram": "https://www.instagram.com/istitutomarangoni/",
+    "linkedin": "https://www.linkedin.com/school/69186/",
+    "tiktok": "https://www.tiktok.com/@istitutomarangoni"
+  },
+  "synergy-dubai": {
+    "items": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/p/DdYR6iVDrQ-/",
+        "kind": "overview"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/p/DS10bLrjzEU/",
+        "kind": "overview"
+      }
+    ],
+    "instagram": "https://www.instagram.com/synergydubai/"
+  },
+  "saint-joseph-university-dubai": {
+    "instagram": "https://www.instagram.com/usjliban/",
+    "linkedin": "https://www.linkedin.com/school/usjliban/"
   }
 };

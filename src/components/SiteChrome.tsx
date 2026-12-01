@@ -14,21 +14,24 @@ export function Header({ lang, d }: { lang: Locale; d: Dict }) {
   const p = (s: string) => `/${lang}${s}`;
   const primary = [
     { href: p("/universities"), label: d.nav.universities },
-    { href: p("/recognition"), label: d.nav.recognition },
-    { href: p("/cost-calculator"), label: d.nav.cost },
+    { href: p("/virtual-tours"), label: d.v3.nav_tours },
+    { href: p("/scholarships"), label: d.v3.nav_scholarships },
+    { href: p("/careers"), label: d.v3.nav_careers },
     { href: p("/parents"), label: d.nav.parents },
-    { href: p("/professionals"), label: d.nav.professionals },
   ];
   const all = [
     { href: p("/match"), label: d.nav.match },
     ...primary,
+    { href: p("/recognition"), label: d.nav.recognition },
+    { href: p("/cost-calculator"), label: d.nav.cost },
+    { href: p("/professionals"), label: d.nav.professionals },
     { href: p("/deadlines"), label: d.nav.deadlines },
     { href: p("/emirates/dubai"), label: d.nav.emirates },
     { href: p("/about"), label: d.nav.about },
     { href: p("/contact"), label: d.common.talkToHuman },
   ];
   return (
-    <header className="sticky top-0 z-40 border-b border-night/5 bg-sand-50/90 backdrop-blur supports-[backdrop-filter]:bg-sand-50/75">
+    <header className="sticky top-0 z-40 border-b-2 border-night bg-white">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:start-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2">
         {d.nav.skip}
       </a>
@@ -36,9 +39,9 @@ export function Header({ lang, d }: { lang: Locale; d: Dict }) {
         <Link href={p("")} aria-label="Dalil" className="shrink-0">
           <Logo />
         </Link>
-        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Primary">
           {primary.map((i) => (
-            <Link key={i.href} href={i.href} className="rounded-full px-3 py-2 text-[0.93rem] font-medium text-night/80 hover:bg-white hover:text-night">
+            <Link key={i.href} href={i.href} className="rounded-full px-3 py-2 text-[0.93rem] font-semibold text-night/85 hover:bg-gold hover:text-night">
               {i.label}
             </Link>
           ))}
@@ -47,7 +50,7 @@ export function Header({ lang, d }: { lang: Locale; d: Dict }) {
           <LangSwitcher lang={lang} label={d.nav.language} />
           <Link
             href={p("/match")}
-            className="hidden h-10 items-center rounded-full bg-sun px-4 text-sm font-semibold text-white shadow-sm hover:bg-sun-dark sm:inline-flex"
+            className="btn-pop hidden h-10 items-center rounded-full bg-sun px-4 text-sm font-bold text-white hover:bg-sun-dark sm:inline-flex"
           >
             {d.nav.match}
           </Link>
@@ -70,6 +73,9 @@ export function Footer({ lang, d }: { lang: Locale; d: Dict }) {
         </div>
         <FooterCol title={d.footer.tools}>
           <FLink href={p("/match")}>{d.nav.match}</FLink>
+          <FLink href={p("/virtual-tours")}>{d.v3.nav_tours}</FLink>
+          <FLink href={p("/scholarships")}>{d.v3.nav_scholarships}</FLink>
+          <FLink href={p("/careers")}>{d.v3.nav_careers}</FLink>
           <FLink href={p("/recognition")}>{d.nav.recognition}</FLink>
           <FLink href={p("/cost-calculator")}>{d.nav.cost}</FLink>
           <FLink href={p("/compare")}>{d.common.compare}</FLink>

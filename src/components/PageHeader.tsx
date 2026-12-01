@@ -7,8 +7,12 @@ export function PageHeader({
   title,
   intro,
   dark = false,
+  tone,
+  emoji,
   children,
 }: {
+  tone?: "gold" | "sun" | "electric" | "palm";
+  emoji?: string;
   lang: Locale;
   crumbs: { name: string; href?: string }[];
   title: string;
@@ -17,13 +21,22 @@ export function PageHeader({
   children?: React.ReactNode;
 }) {
   return (
-    <section className={dark ? "dunes text-white" : "border-b border-night/5 bg-white"}>
+    <section
+      className={`relative overflow-hidden border-b-2 border-night ${
+        dark ? "dunes text-white" : tone ? { gold: "bg-gold text-night", sun: "bg-sun text-white", electric: "bg-electric text-white", palm: "bg-palm text-white" }[tone] : "bg-white"
+      }`}
+    >
+      {emoji ? (
+        <span aria-hidden className="wiggle pointer-events-none absolute -bottom-4 end-4 hidden select-none sm:block text-[7rem] leading-none opacity-90 sm:end-12 sm:text-[11rem]">
+          {emoji}
+        </span>
+      ) : null}
       <Container className="py-6 sm:py-10">
-        <div className={dark ? "[&_a]:text-sand-200 [&_span]:text-sand-100" : ""}>
+        <div className={dark || (tone && tone !== "gold") ? "[&_a]:text-white/80 [&_span]:text-white" : ""}>
           <Breadcrumbs lang={lang} items={crumbs} />
         </div>
-        <h1 className="mt-4 max-w-3xl font-display text-3xl font-bold leading-tight sm:text-5xl">{title}</h1>
-        {intro ? <p className={`mt-3 max-w-2xl text-lg ${dark ? "text-sand-100/85" : "text-muted"}`}>{intro}</p> : null}
+        <h1 className="relative mt-4 max-w-3xl font-display text-4xl font-extrabold leading-[1.02] sm:text-6xl">{title}</h1>
+        {intro ? <p className={`relative mt-4 max-w-2xl text-lg font-medium ${dark || (tone && tone !== "gold") ? "text-white/90" : tone ? "text-night/85" : "text-muted"}`}>{intro}</p> : null}
         {children}
       </Container>
     </section>

@@ -12,6 +12,9 @@ import { universities } from "@/data/universities";
 import { PageHeader } from "@/components/PageHeader";
 import { Container, JsonLd, SectionTitle, UniCard } from "@/components/ui";
 import { siteUrl } from "@/lib/site";
+import { careers } from "@/data/careers";
+import { EmirateCareersBlock } from "@/components/EmirateCareersBlock";
+import Link from "next/link";
 
 export function generateStaticParams() {
   return emirates.map((e) => ({ emirate: e.id }));
@@ -39,7 +42,7 @@ export default async function EmiratePage({ params }: PageProps<"/[lang]/emirate
   return (
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Place", name, inLanguage: htmlLang[lang], geo: { "@type": "GeoCoordinates", latitude: e.lat, longitude: e.lng }, containedInPlace: { "@type": "Country", name: "United Arab Emirates" }, url: `${siteUrl}/${lang}/emirates/${e.id}` }} />
-      <PageHeader lang={lang} dark crumbs={[{ name: d.common.breadcrumbHome, href: `/${lang}` }, { name: d.nav.emirates }, { name }]} title={fmt(d.emirate.h1, { emirate: name })} intro={d.emirateBlurb[e.id as EmirateId]}>
+      <PageHeader lang={lang} tone="sun" emoji="🏙️" crumbs={[{ name: d.common.breadcrumbHome, href: `/${lang}` }, { name: d.nav.emirates }, { name }]} title={fmt(d.emirate.h1, { emirate: name })} intro={d.emirateBlurb[e.id as EmirateId]}>
         <nav className="no-scrollbar -mx-4 mt-6 flex gap-2 overflow-x-auto px-4" aria-label={d.nav.emirates}>
           {emirates.map((x) => (
             <a key={x.id} href={`/${lang}/emirates/${x.id}`} aria-current={x.id === e.id ? "page" : undefined} className={`shrink-0 rounded-full px-4 py-2 text-sm font-medium ${x.id === e.id ? "bg-white text-night" : "bg-white/10 text-white ring-1 ring-white/20"}`}>
@@ -70,6 +73,20 @@ export default async function EmiratePage({ params }: PageProps<"/[lang]/emirate
           </div>
         ) : null}
       </Container>
+      {careers.emirates[e.id] ? (
+        <Container className="pb-12">
+          {careers.emirates[e.id]!.tagline ? (
+            <p className="mb-6 font-display text-2xl font-extrabold text-palm sm:text-3xl" lang="en">
+              “{careers.emirates[e.id]!.tagline}”
+            </p>
+          ) : null}
+          <EmirateCareersBlock c={careers.emirates[e.id]!} d={d} name={name} />
+          <p className="mt-4 text-xs text-muted">{d.v3.contentEnglish}</p>
+          <Link href={`/${lang}/careers`} className="btn-pop mt-5 inline-flex h-11 items-center rounded-xl bg-white px-4 text-sm font-bold">
+            {d.v3.em_more} →
+          </Link>
+        </Container>
+      ) : null}
       <Container>
         <SectionTitle title={fmt(d.emirate.unis, { emirate: name })} sub={fmt(d.common.results, { n: list.length })} />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

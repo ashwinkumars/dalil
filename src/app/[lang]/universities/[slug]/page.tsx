@@ -12,8 +12,10 @@ import type { Level } from "@/data/types";
 import { countryName } from "@/data/countries";
 import { AccreditationBadges, Breadcrumbs, Container, JsonLd, Pill, SourceList, UniCard, feeLabel, badgeText, KindSticker } from "@/components/ui";
 import { UniLogo } from "@/components/UniLogo";
+import { SafeImg } from "@/components/SafeImg";
 import { MediaWall } from "@/components/MediaWall";
 import { media } from "@/data/media";
+import { details } from "@/data/details";
 import { rankings, rankingEditions, type RankKey } from "@/data/rankings";
 import { kindOf } from "@/lib/kind";
 import { CompareButton } from "@/components/CompareTray";
@@ -52,6 +54,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
   const p = (s: string) => `/${lang}${s}`;
   const fee = feeLabel(u, lang, d);
   const m = media[u.slug];
+  const det = details[u.slug];
   const r = rankings[u.slug];
   const kind = kindOf(u);
   const socials: [string, string][] = (
@@ -115,7 +118,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
       "@context": "https://schema.org",
       "@type": "FAQPage",
       inLanguage: htmlLang[lang],
-      mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+      mainEntity: [...(lang === "en" && det ? det.faqs.map((f) => [f.q, f.a] as [string, string]) : []), ...faqs].map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
     },
   ];
 
@@ -131,8 +134,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
       <section className="relative overflow-hidden border-b-2 border-night bg-white">
         {m?.hero ? (
           <div className="relative h-44 border-b-2 border-night bg-night sm:h-72">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={m.hero} alt="" referrerPolicy="no-referrer" className="size-full object-cover opacity-90" fetchPriority="high" />
+            <SafeImg src={m.hero} alt="" className="size-full object-cover opacity-90" fetchPriority="high" />
             <div className="absolute inset-0 bg-gradient-to-t from-night/60 to-transparent" />
           </div>
         ) : (
@@ -196,11 +198,11 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
             <a href={u.website} target="_blank" rel="noopener" className="inline-flex h-11 items-center gap-1.5 rounded-xl px-3 text-sm font-semibold text-palm hover:underline">
               {d.uni.visitWebsite} <ExternalLink className="size-4" aria-hidden />
             </a>
-            {socials.map(([label, href]) => (
-              <a key={label} href={href} target="_blank" rel="noopener" className="inline-flex h-11 items-center gap-1 rounded-xl px-2 text-sm font-semibold text-night/80 hover:underline">
-                {label} <ExternalLink className="size-3.5" aria-hidden />
+            {det?.brochure ? (
+              <a href={det.brochure} target="_blank" rel="noopener" className="btn-pop inline-flex h-11 items-center gap-1.5 rounded-xl bg-gold px-4 text-sm font-bold">
+                📘 {d.v3.uni_brochure}
               </a>
-            ))}
+            ) : null}
           </div>
         </Container>
       </section>
@@ -209,11 +211,45 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
         <div className="min-w-0 space-y-8">
           {u.dataQuality === "partial" ? <p className="rounded-2xl bg-warn-soft p-4 text-sm text-warn">{d.uni.partialData}</p> : null}
 
-          {m?.items?.length || m?.tour ? (
-            <section aria-labelledby="media">
-              <h2 id="media" className="font-display text-3xl font-extrabold">{d.v2.mediaTitle}</h2>
+          {det?.usp.length ? (
+            <section aria-labelledby="usp">
+              <h2 id="usp" className="font-display text-3xl font-extrabold">{d.v3.uni_usp}</h2>
+              <ul className="mt-4 grid gap-3 sm:grid-cols-2" lang="en">
+                {det.usp.map((x, i) => (
+                  <li key={i} className={`card flex gap-3 p-4 font-semibold ${["bg-gold", "bg-white", "bg-palm-soft", "bg-sun-soft", "bg-electric-soft"][i % 5]}`}>
+                    <span className="text-2xl" aria-hidden>{["⚡", "🎯", "🌍", "🏆", "💡"][i % 5]}</span>
+                    <span>{x}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
+
+          {m?.items?.length || m?.tour || det?.life?.highlights.length ? (
+            <section aria-labelledby="life">
+              <h2 id="life" className="font-display text-3xl font-extrabold">{d.v3.uni_life}</h2>
+              {det?.life?.summary ? (
+                <p className="mt-3 max-w-3xl text-lg leading-relaxed" lang="en">
+                  {det.life.summary}
+                </p>
+              ) : null}
+              {det?.life?.highlights.length ? (
+                <ul className="mt-4 grid gap-2 sm:grid-cols-2" lang="en">
+                  {det.life.highlights.map((h, i) => (
+                    <li key={i} className={`flex gap-2 rounded-xl border-2 border-night p-3 text-sm font-medium ${["bg-gold", "bg-white", "bg-palm-soft", "bg-sun-soft", "bg-electric-soft", "bg-mango-soft"][i % 6]}`}>
+                      <span aria-hidden>{["🎉", "⚽", "🎭", "🧪", "🌍", "🏆", "🎨", "🤝"][i % 8]}</span>
+                      <span>{h}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              {det?.life?.housing ? (
+                <p className="mt-4 text-sm" lang="en">
+                  <span className="font-bold">🛏️ {d.v3.uni_housing}:</span> {det.life.housing}
+                </p>
+              ) : null}
               {m?.tour ? (
-                <a href={m.tour} target="_blank" rel="noopener" className="card mt-4 flex items-center gap-4 bg-electric p-5 text-white">
+                <a href={m.tour} target="_blank" rel="noopener" className="card mt-5 flex items-center gap-4 bg-electric p-5 text-white">
                   <span className="text-4xl" aria-hidden>🥽</span>
                   <span className="flex-1">
                     <span className="block font-display text-xl font-extrabold">{d.v2.tour}</span>
@@ -225,10 +261,20 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
               {m?.items?.length ? (
                 <div className="mt-5">
                   <MediaWall
-                    items={m.items.slice(0, 6)}
+                    items={m.items.slice(0, 7)}
                     uniName={u.name}
                     labels={{ play: d.v2.play, kinds: { campus_tour: d.v2.vk_campus_tour, student_testimonial: d.v2.vk_student_testimonial, alumni_story: d.v2.vk_alumni_story, overview: d.v2.vk_overview } }}
                   />
+                </div>
+              ) : null}
+              {socials.length ? (
+                <div className="mt-5 flex flex-wrap items-center gap-2">
+                  <span className="text-sm font-bold">{d.v3.uni_lifeFollow}:</span>
+                  {socials.map(([label, href]) => (
+                    <a key={label} href={href} target="_blank" rel="noopener" className="btn-pop inline-flex h-10 items-center rounded-full bg-white px-4 text-sm font-bold">
+                      {label}
+                    </a>
+                  ))}
                 </div>
               ) : null}
               <p className="mt-3 text-xs text-muted">{d.v2.officialNote}</p>
@@ -255,6 +301,35 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
               <p className="card mt-4 p-5 text-muted">{d.v2.rankNone}</p>
             )}
             {u.rankings?.qsWorld && !r?.qsWorld ? <p className="mt-3 text-sm text-muted">{u.parent ? `${u.parent}: ` : ""}{u.rankings.qsWorld}</p> : null}
+          </section>
+
+          <section aria-labelledby="scholarships" id="scholarships" className="scroll-mt-24">
+            <h2 id="scholarships-h" className="font-display text-3xl font-extrabold">🏅 {d.v3.nav_scholarships}</h2>
+            {det?.scholarships.length ? (
+              <ul className="mt-4 grid gap-3 sm:grid-cols-2" lang="en">
+                {det.scholarships.map((sc, i) => (
+                  <li key={i} className="card p-4">
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <p className="font-bold">{sc.name}</p>
+                      {sc.value && sc.value.length <= 40 ? <span className="rounded-full bg-gold px-2.5 py-0.5 text-xs font-bold ring-2 ring-night">{sc.value}</span> : null}
+                    </div>
+                    {sc.value && sc.value.length > 40 ? <p className="mt-1 text-sm font-semibold">💰 {sc.value}</p> : null}
+                    {sc.eligibility ? <p className="mt-1 text-sm text-night/80">{sc.eligibility}</p> : null}
+                    <p className="mt-2 flex flex-wrap gap-3 text-xs font-semibold text-muted">
+                      {sc.level ? <span>{sc.level}</span> : null}
+                      {sc.url ?? det.scholarshipsUrl ? (
+                        <a href={sc.url ?? det.scholarshipsUrl} target="_blank" rel="noopener nofollow" className="text-electric hover:underline">
+                          {d.v3.sch_official} ↗
+                        </a>
+                      ) : null}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="card mt-4 p-5 text-muted">{d.v3.sch_none}</p>
+            )}
+            <p className="mt-3 text-xs text-muted">{d.v3.sch_tip}</p>
           </section>
 
           <section aria-labelledby="acc">
@@ -369,8 +444,17 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
           ) : null}
 
           <section aria-labelledby="faq">
-            <h2 id="faq" className="font-display text-3xl font-extrabold">{d.uni.faq}</h2>
-            <div className="mt-4 divide-y divide-night/10 rounded-[var(--radius-card)] bg-white shadow-[var(--shadow-card)]">
+            <h2 id="faq" className="font-display text-3xl font-extrabold">{fmt(d.v3.uni_faqTitle, { name: u.shortName && u.shortName.length < 14 ? u.shortName : u.name })}</h2>
+            <div className="card mt-4 divide-y-2 divide-night/10">
+              {det?.faqs.map((f) => (
+                <details key={f.q} className="group p-5" lang="en">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
+                    {f.q}
+                    <span className="text-xl text-sun transition group-open:rotate-45" aria-hidden>+</span>
+                  </summary>
+                  <p className="mt-2 leading-relaxed text-night/80">{f.a}</p>
+                </details>
+              ))}
               {faqs.map(([q, a]) => (
                 <details key={q} className="group p-5">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
@@ -383,11 +467,46 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
             </div>
           </section>
 
-          <SourceList sources={u.sources} label={d.common.sources} checked={u.lastChecked} checkedLabel={d.common.lastChecked} />
+          {det?.faqs.length ? <p className="-mt-4 text-xs text-muted">{fmt(d.v3.uni_faqSource, { name: u.name })}</p> : null}
+          <SourceList sources={[...u.sources, ...(det?.sources ?? [])].filter((x, i, a) => a.indexOf(x) === i).slice(0, 14)} label={d.common.sources} checked={u.lastChecked} checkedLabel={d.common.lastChecked} />
           <p className="text-xs text-muted">{d.common.dataNote}</p>
         </div>
 
         <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
+          {det?.brochure ? (
+            <a href={det.brochure} target="_blank" rel="noopener" className="card flex items-center gap-3 bg-gold p-4 font-display text-lg font-extrabold">
+              <span className="text-3xl" aria-hidden>📘</span> {d.v3.uni_brochure} <ExternalLink className="ms-auto size-5" aria-hidden />
+            </a>
+          ) : null}
+          {det && (det.openDays.length || det.openDayUrl) ? (
+            <section className="card p-5" aria-labelledby="open">
+              <h2 id="open" className="font-display text-xl font-extrabold">🗓️ {d.v3.uni_openDays}</h2>
+              {det.openDays.length ? (
+                <ul className="mt-3 grid gap-2" lang="en">
+                  {det.openDays.slice(0, 5).map((o, i) => (
+                    <li key={i} className="rounded-xl border-2 border-night/15 bg-sand-50 p-3">
+                      <p className="text-sm font-bold">{o.title}</p>
+                      <p className="mt-0.5 text-xs font-semibold text-muted">
+                        {[o.date, o.format].filter(Boolean).join(" · ")}
+                      </p>
+                      {o.url ? (
+                        <a href={o.url} target="_blank" rel="noopener" className="mt-1 inline-block text-xs font-bold text-electric hover:underline">
+                          {d.v3.sch_official} ↗
+                        </a>
+                      ) : null}
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="mt-2 text-sm text-muted">{d.v3.uni_openNone}</p>
+              )}
+              {det.openDayUrl ? (
+                <a href={det.openDayUrl} target="_blank" rel="noopener" className="btn-pop mt-4 inline-flex h-11 items-center gap-2 rounded-xl bg-electric px-4 text-sm font-bold text-white">
+                  {d.v3.uni_bookVisit} <ExternalLink className="size-4" aria-hidden />
+                </a>
+              ) : null}
+            </section>
+          ) : null}
           <section id="ask" className="card scroll-mt-24 p-5">
             <h2 className="font-display text-xl font-bold">{fmt(d.uni.askAdmission, { name: u.shortName ?? u.name })}</h2>
             <p className="mt-1 text-sm text-muted">{d.lead.sub}</p>

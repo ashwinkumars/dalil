@@ -560,6 +560,266 @@ const fr: Dict = {
     seeAll: "Voir tous mes matchs",
     logoAlt: "Logo {name}",
   },
+  v3: {
+    "nav_tours": "Visites virtuelles",
+    "nav_scholarships": "Bourses",
+    "nav_careers": "Carrières aux Émirats",
+    "more": "Plus",
+    "tours_title": "Visite chaque campus depuis ton canapé",
+    "tours_sub": "{n} visites officielles à 360° et vidéos de campus des universités des Émirats. Choisis et c'est parti.",
+    "tours_360": "Visite 360°",
+    "tours_video": "Visite vidéo",
+    "tours_all": "Tout",
+    "tours_start": "Lancer la visite 360°",
+    "tours_watch": "Voir la vidéo du campus",
+    "tours_type": "Type de visite",
+    "tours_empty": "Aucune visite ne correspond à ces filtres pour l'instant.",
+    "tours_note": "Les visites 360° s'ouvrent sur le site de chaque université. Les vidéos se lisent ici.",
+    "sch_title": "Bourses dans les universités des Émirats",
+    "sch_sub": "{n} bourses, aides et réductions de {u} universités, tirées de leurs sites officiels.",
+    "sch_search": "Chercher par nom : mérite, fratrie, sport…",
+    "sch_level": "Niveau",
+    "sch_value": "Montant",
+    "sch_eligibility": "Qui peut postuler",
+    "sch_official": "Page officielle",
+    "sch_none": "Cette université ne publie pas de bourses sur son site. Demande aux admissions : beaucoup accordent des réductions au mérite.",
+    "sch_allAt": "Toutes les bourses de {name}",
+    "sch_tip": "Montants et règles changent à chaque rentrée. Vérifie toujours la page officielle avant de postuler.",
+    "sch_count": "{n} bourses",
+    "sch_empty": "Aucun résultat. Essaie un autre mot ou niveau.",
+    "uni_usp": "Ce qui la distingue",
+    "uni_life": "Vie étudiante",
+    "uni_lifeFollow": "Suivre la vie du campus",
+    "uni_brochure": "Télécharger la brochure",
+    "uni_openDays": "Journées portes ouvertes et visites",
+    "uni_openNone": "Aucune journée portes ouvertes datée pour le moment. Tu peux réserver une visite ou une séance d'info sur la page officielle.",
+    "uni_bookVisit": "Réserver une visite",
+    "uni_faqTitle": "Questions sur {name}",
+    "uni_faqSource": "Réponses résumées à partir du site officiel de {name}. Vérifie les dernières informations auprès de l'université.",
+    "uni_housing": "Logement",
+    "uni_sources": "D'où viennent ces infos",
+    "careers_title": "Carrières aux Émirats",
+    "careers_sub": "Où sont les emplois, combien ils paient, où va le pays, et comment les diplômés restent après leurs études.",
+    "careers_economy": "L'économie en chiffres",
+    "careers_goals": "Où va le pays",
+    "careers_sectors": "Les secteurs qui recrutent",
+    "careers_jobs": "Métiers recherchés",
+    "careers_salary": "Salaire mensuel typique (AED)",
+    "careers_visas": "Rester après le diplôme",
+    "careers_emirates": "Sept émirats, sept marchés de l'emploi",
+    "careers_videos": "Les projets des Émirats en vidéo",
+    "careers_workforce": "La main-d'œuvre",
+    "careers_target": "Objectif",
+    "careers_role": "Métier",
+    "careers_cta": "Trouver une université pour ce métier",
+    "em_usp": "Pourquoi cet émirat",
+    "em_careers": "Les carrières ici",
+    "em_sectors": "Secteurs clés",
+    "em_zones": "Zones franches et grands employeurs",
+    "em_strategy": "Le plan",
+    "em_life": "La vie ici",
+    "em_more": "Carrières dans les 7 émirats",
+    "contentEnglish": "Cette section provient de sources officielles en anglais."
+  },
+  pg: {
+    "kicker": "Le guide des parents",
+    "challengesTitle": "Ce qui inquiète les parents, et ce qui est vrai",
+    "challengesSub": "Huit inquiétudes que nous entendons dans chaque pays. Pour chacune : les faits, honnêtement, et quoi faire.",
+    "worryLabel": "L'inquiétude",
+    "factLabel": "Ce qui est vrai",
+    "doLabel": "Quoi faire",
+    "challenges": [
+      {
+        "emoji": "🛡️",
+        "t": "Sécurité et bien-être",
+        "worry": "Mon enfant sera seul dans un nouveau pays pour la première fois.",
+        "fact": "Les Émirats figurent régulièrement parmi les pays les plus sûrs au monde. Les campus ont une sécurité, et beaucoup de résidences sont encadrées, avec des bâtiments réservés aux femmes et des règles de visite claires.",
+        "do": [
+          "Demande à l'université les règles du logement, le couvre-feu et le numéro d'urgence 24 h/24.",
+          "Enregistre les numéros d'urgence : 999 police, 998 ambulance, 997 pompiers.",
+          "Inscris ton enfant auprès de l'ambassade ou du consulat de ton pays aux Émirats."
+        ],
+        "link": "/universities",
+        "linkLabel": "Comparer les logements"
+      },
+      {
+        "emoji": "🛂",
+        "t": "Le diplôme sera-t-il reconnu chez nous ?",
+        "worry": "Quatre ans et beaucoup d'argent, pour un diplôme refusé pour un emploi ou la suite des études.",
+        "fact": "La reconnaissance dépend de deux choses : la licence de l'université aux Émirats et les règles de ton pays. Les diplômes accrédités par le Ministère (MoHESR) sont les plus sûrs. Les campus d'universités étrangères délivrent en général le diplôme de l'université mère.",
+        "do": [
+          "Vérifie le type d'université sur sa fiche Dalil : fédérale, soutenue par un émirat, privée émirienne, campus étranger ou zone franche.",
+          "Lance notre vérification de reconnaissance pour ton pays.",
+          "Demande par écrit quel établissement figurera sur le diplôme."
+        ],
+        "link": "/recognition",
+        "linkLabel": "Vérifier la reconnaissance"
+      },
+      {
+        "emoji": "💸",
+        "t": "Le vrai coût",
+        "worry": "Les frais de scolarité semblent corrects, mais on ignore la facture totale.",
+        "fact": "La scolarité ne représente souvent que la moitié du total. Logement, visa de résident, assurance santé, livres, transport et repas peuvent ajouter autant, et les frais augmentent souvent un peu chaque année.",
+        "do": [
+          "Utilise notre calculateur pour voir le total annuel dans ta monnaie.",
+          "Demande le barème complet : acompte, remboursements, hausses annuelles.",
+          "Cherche les bourses et les réductions fratrie ou paiement anticipé."
+        ],
+        "link": "/cost-calculator",
+        "linkLabel": "Calculer le coût total"
+      },
+      {
+        "emoji": "🏠",
+        "t": "Logement et encadrement",
+        "worry": "Où vivra-t-il, qui veillera sur lui, et est-ce adapté ?",
+        "fact": "Certaines universités ont des résidences sur le campus avec des responsables. D'autres travaillent avec des résidences privées. Les règles de visite, de couvre-feu et les étages séparés varient beaucoup.",
+        "do": [
+          "Demande une visite vidéo de la vraie chambre, pas une photo de brochure.",
+          "Vérifie ce qui est inclus : repas, Wi-Fi, laverie, navette.",
+          "Demande qui appeler si ton enfant est malade la nuit."
+        ],
+        "link": "/virtual-tours",
+        "linkLabel": "Visiter un campus en virtuel"
+      },
+      {
+        "emoji": "🕌",
+        "t": "Culture, religion et nourriture",
+        "worry": "Gardera-t-il nos valeurs, et s'intégrera-t-il ?",
+        "fact": "Les Émirats accueillent plus de 200 nationalités. Mosquées, églises et temples fonctionnent librement, la nourriture halal est partout et les régimes végétariens ou autres sont faciles à suivre. Le comportement en public obéit à des règles claires que les étudiants apprennent vite.",
+        "do": [
+          "Demande s'il existe des associations étudiantes de ta communauté.",
+          "Parlez ensemble des lois et usages locaux avant le départ.",
+          "Contacte des familles de ton pays dont les enfants y étudient."
+        ],
+        "link": "/study-from/france",
+        "linkLabel": "Guides par pays"
+      },
+      {
+        "emoji": "💬",
+        "t": "Mal du pays et santé mentale",
+        "worry": "Il sera loin, et nous ne saurons pas s'il va mal.",
+        "fact": "La plupart des universités offrent un soutien psychologique gratuit et confidentiel. Pour beaucoup de familles, les Émirats sont à un vol direct et court, avec peu de décalage horaire.",
+        "do": [
+          "Demande comment prendre rendez-vous avec le service d'écoute, et dans quelle langue.",
+          "Fixez un moment d'appel régulier au premier semestre.",
+          "Prévoyez une visite, dans un sens ou dans l'autre, dès le premier trimestre."
+        ],
+        "link": null,
+        "linkLabel": ""
+      },
+      {
+        "emoji": "📄",
+        "t": "Visa et formalités",
+        "worry": "Visa, examen médical, Emirates ID : ça semble compliqué.",
+        "fact": "L'université parraine généralement le visa de résident étudiant et vous guide pour l'examen médical et l'Emirates ID. Les parents qui vivent aux Émirats peuvent souvent parrainer eux-mêmes leurs enfants.",
+        "do": [
+          "Demande à l'université sa liste et son calendrier pour le visa.",
+          "Garde des copies légalisées des diplômes scolaires ; certaines doivent d'abord être légalisées dans ton pays.",
+          "Ne laisse pas le visa expirer entre deux années."
+        ],
+        "link": null,
+        "linkLabel": ""
+      },
+      {
+        "emoji": "🚀",
+        "t": "Emploi et retour sur investissement",
+        "worry": "Est-ce que ça mènera à un bon emploi, ici ou chez nous ?",
+        "fact": "L'économie des Émirats croît et se diversifie au-delà du pétrole, avec une forte demande en tech, finance, santé, logistique et tourisme. Les meilleurs diplômés peuvent obtenir le Golden Visa de longue durée.",
+        "do": [
+          "Demande à chaque université son taux d'emploi des diplômés et ses employeurs partenaires.",
+          "Vérifie si les stages font partie du cursus.",
+          "Lis notre guide Carrières aux Émirats pour voir les secteurs qui recrutent."
+        ],
+        "link": "/careers",
+        "linkLabel": "Explorer les carrières"
+      }
+    ],
+    "goalsTitle": "Ce que vous cherchez vraiment à réussir",
+    "goalsSub": "La plupart des parents veulent les six mêmes choses. Voici comment Dalil aide pour chacune.",
+    "goals": [
+      {
+        "emoji": "🎓",
+        "t": "Un diplôme reconnu",
+        "d": "Chaque université affiche son type de licence, et la vérification couvre 13 pays."
+      },
+      {
+        "emoji": "🛡️",
+        "t": "Un départ sûr et encadré",
+        "d": "Les fiches montrent le logement, la vie étudiante et les visites virtuelles."
+      },
+      {
+        "emoji": "💼",
+        "t": "Une vraie carrière",
+        "d": "Carrières aux Émirats montre secteurs, métiers, salaires et visas pour diplômés."
+      },
+      {
+        "emoji": "💰",
+        "t": "Un coût prévisible",
+        "d": "Le calculateur donne le total annuel dans ta monnaie, et nous listons toutes les bourses trouvées."
+      },
+      {
+        "emoji": "✈️",
+        "t": "Rester proches",
+        "d": "Pour beaucoup de familles, un vol direct et court, avec peu de décalage horaire."
+      },
+      {
+        "emoji": "🤝",
+        "t": "Une décision prise ensemble",
+        "d": "Le Rapport Parents résume les choix de ton enfant sur une page à partager."
+      }
+    ],
+    "distanceTitle": "C'est loin, vraiment ?",
+    "distanceSub": "Durée approximative d'un vol direct et décalage horaire depuis les capitales. Vérifie les horaires exacts auprès des compagnies.",
+    "distanceFrom": "Depuis",
+    "distanceFlight": "Vol",
+    "distanceTime": "Décalage",
+    "timelineTitle": "L'année avant le départ",
+    "timeline": [
+      {
+        "when": "12 à 9 mois avant",
+        "what": "Sélectionnez 3 à 5 universités. Vérifiez licence et reconnaissance. Faites des visites virtuelles."
+      },
+      {
+        "when": "9 à 6 mois avant",
+        "what": "Réservez les tests d'anglais (IELTS/TOEFL) si besoin. Demandez barèmes complets et bourses."
+      },
+      {
+        "when": "6 à 4 mois avant",
+        "what": "Postulez. Beaucoup d'admissions sont continues, mais les bourses ferment plus tôt."
+      },
+      {
+        "when": "4 à 2 mois avant",
+        "what": "Acceptez une offre, payez l'acompte, réservez le logement. Lancez les légalisations."
+      },
+      {
+        "when": "2 à 1 mois avant",
+        "what": "L'université demande le visa. Réservez le vol, l'assurance et prévoyez le budget du premier mois."
+      },
+      {
+        "when": "À l'arrivée",
+        "what": "Examen médical et Emirates ID, compte bancaire, carte SIM, semaine d'intégration. Fixez vos appels."
+      }
+    ],
+    "askTitle": "Questions à poser à chaque université",
+    "ask": [
+      "Qui délivre le diplôme, et que dira-t-il exactement ?",
+      "Le programme est-il accrédité par le Ministère (MoHESR) et par un organisme professionnel ?",
+      "Quel est le coût total par an avec le logement, et de combien les frais augmentent-ils ?",
+      "À quelles bourses mon enfant peut-il prétendre, et avant quelle date ?",
+      "Qui encadre le logement, et quelles sont les règles de visite et de couvre-feu ?",
+      "Comment obtenir une aide psychologique ou médicale, de jour comme de nuit ?",
+      "Quel pourcentage de diplômés travaille six mois après, et où ?",
+      "Mon enfant peut-il rejoindre le campus principal ou partir un semestre à l'étranger ?"
+    ],
+    "emergencyTitle": "Numéros à enregistrer",
+    "emergency": [
+      "999 : Police",
+      "998 : Ambulance",
+      "997 : Pompiers",
+      "Ton ambassade ou consulat aux Émirats",
+      "La ligne de sécurité 24 h/24 de l'université"
+    ]
+  },
   footer: {
     about: "Dalil est un guide indépendant et gratuit des universités des Émirats arabes unis. Sans lien avec aucune université ni administration.",
     explore: "Explorer",

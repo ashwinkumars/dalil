@@ -48,3 +48,58 @@ export function linkedinUrn(url: string): string | null {
   if (!m) return null;
   return m[1].startsWith("urn:") ? m[1] : `urn:li:activity:${m[1]}`;
 }
+
+export interface Scholarship {
+  name: string;
+  value?: string;
+  eligibility?: string;
+  level?: string;
+  url?: string;
+}
+
+/** Crawled from each university's official website (Dec 2026). English-language source text. */
+export interface UniDetails {
+  usp: string[];
+  scholarships: Scholarship[];
+  scholarshipsUrl?: string;
+  faqs: { q: string; a: string }[];
+  brochure?: string;
+  openDays: { title: string; date?: string; format?: string; url?: string }[];
+  openDayUrl?: string;
+  life?: { summary?: string; highlights: string[]; housing?: string };
+  sources: string[];
+}
+
+export interface Video {
+  url: string;
+  title?: string;
+  channel?: string;
+}
+
+export interface EmirateCareers {
+  tagline: string;
+  usp: string[];
+  economy: string;
+  sectors: string[];
+  zones: string[];
+  strategy?: string;
+  lifestyle?: string;
+  video?: Video;
+  sources: string[];
+}
+
+export interface CareersData {
+  national: {
+    gdpGrowth?: string;
+    nonOilShare?: string;
+    population?: string;
+    workforce: string[];
+    goals: { name: string; description: string; year?: string }[];
+    sectors: { name: string; why: string }[];
+    jobs: { role: string; sector?: string; salary?: string; source?: string }[];
+    visas: { name: string; conditions: string }[];
+    videos: Video[];
+    sources: string[];
+  };
+  emirates: Partial<Record<string, EmirateCareers>>;
+}

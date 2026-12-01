@@ -16,6 +16,7 @@ import { deckLabels } from "@/lib/deck";
 import { UniLogo } from "@/components/UniLogo";
 import { MediaWall } from "@/components/MediaWall";
 import { media } from "@/data/media";
+import { details } from "@/data/details";
 import { rankings, rankingEditions, rankNum } from "@/data/rankings";
 import { kinds, kindOf, kindStyle } from "@/lib/kind";
 import { notFound } from "next/navigation";
@@ -64,6 +65,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     return it && u ? [{ ...it, title: `${u.shortName && u.shortName.length < 14 ? u.shortName : u.name}${it.title ? ": " + it.title : ""}` }] : [];
   }).slice(0, 4);
   const tours = universities.filter((u) => media[u.slug]?.tour);
+  const tourCount = universities.filter((u) => media[u.slug]?.tour || media[u.slug]?.items?.some((x) => x.platform === "youtube")).length;
+  const schUnis = universities.filter((u) => details[u.slug]?.scholarships.length).length;
+  const schCount = universities.reduce((n, u) => n + (details[u.slug]?.scholarships.length ?? 0), 0);
 
   const faqs = [
     [d.parents.q2, d.parents.a2],
@@ -155,6 +159,32 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </Link>
           ))}
         </div>
+      </section>
+
+      {/* EXPLORE TABS */}
+      <section className="pt-14 sm:pt-20">
+        <Container>
+          <ul className="grid gap-4 md:grid-cols-3">
+            {(
+              [
+                ["/virtual-tours", "🥽", d.v3.nav_tours, fmt(d.v3.tours_sub, { n: tourCount }), "bg-electric text-white"],
+                ["/scholarships", "🏅", d.v3.nav_scholarships, fmt(d.v3.sch_sub, { n: schCount, u: schUnis }), "bg-gold"],
+                ["/careers", "🚀", d.v3.nav_careers, d.v3.careers_sub, "bg-sun text-white"],
+              ] as const
+            ).map(([href, e, t, sub, tone], i) => (
+              <li key={href}>
+                <Link href={p(href)} className={`card flex h-full flex-col p-6 ${tone} ${i === 1 ? "md:-rotate-1" : ""}`}>
+                  <span className="text-5xl" aria-hidden>{e}</span>
+                  <h2 className="mt-3 font-display text-3xl font-extrabold">{t}</h2>
+                  <p className="mt-2 flex-1 font-medium opacity-90">{sub}</p>
+                  <span className="mt-4 inline-flex items-center gap-1 font-bold">
+                    {d.common.learnMore} <ArrowRight className="flip-rtl size-4" aria-hidden />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Container>
       </section>
 
       {/* KINDS */}

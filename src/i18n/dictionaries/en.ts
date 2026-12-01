@@ -569,6 +569,266 @@ const en = {
     seeAll: "See all my matches",
     logoAlt: "{name} logo",
   },
+  v3: {
+    "nav_tours": "Virtual tours",
+    "nav_scholarships": "Scholarships",
+    "nav_careers": "Careers in UAE",
+    "more": "More",
+    "tours_title": "Walk every campus from your sofa",
+    "tours_sub": "{n} official 360° tours and campus videos from UAE universities. Pick one and go.",
+    "tours_360": "360° tour",
+    "tours_video": "Video tour",
+    "tours_all": "All",
+    "tours_start": "Start the 360° tour",
+    "tours_watch": "Watch the campus video",
+    "tours_type": "Tour type",
+    "tours_empty": "No tours match these filters yet.",
+    "tours_note": "360° tours open on each university's own website. Videos play right here.",
+    "sch_title": "Scholarships at UAE universities",
+    "sch_sub": "{n} scholarships, grants and discounts from {u} universities, taken from their official websites.",
+    "sch_search": "Search by name, e.g. merit, sibling, sports",
+    "sch_level": "Level",
+    "sch_value": "Value",
+    "sch_eligibility": "Who can apply",
+    "sch_official": "Official page",
+    "sch_none": "This university doesn't list scholarships on its website. Ask admissions: many still offer merit discounts.",
+    "sch_allAt": "All scholarships at {name}",
+    "sch_tip": "Amounts and rules change every intake. Always confirm on the official page before you apply.",
+    "sch_count": "{n} scholarships",
+    "sch_empty": "Nothing matches. Try a different word or level.",
+    "uni_usp": "What makes it different",
+    "uni_life": "College life",
+    "uni_lifeFollow": "Follow campus life",
+    "uni_brochure": "Download the brochure",
+    "uni_openDays": "Open days & campus visits",
+    "uni_openNone": "No dated open day is published right now. You can book a visit or info session on the official page.",
+    "uni_bookVisit": "Book a campus visit",
+    "uni_faqTitle": "Questions about {name}",
+    "uni_faqSource": "Answers are summarised from {name}'s official website. Check the latest details with the university.",
+    "uni_housing": "Housing",
+    "uni_sources": "Where this comes from",
+    "careers_title": "Careers in the UAE",
+    "careers_sub": "Where the jobs are, what they pay, where the country is heading, and how graduates stay on after university.",
+    "careers_economy": "The economy in numbers",
+    "careers_goals": "Where the country is heading",
+    "careers_sectors": "Sectors that are hiring",
+    "careers_jobs": "Jobs in demand",
+    "careers_salary": "Typical monthly salary (AED)",
+    "careers_visas": "Staying on after you graduate",
+    "careers_emirates": "Seven emirates, seven job markets",
+    "careers_videos": "Watch the UAE's plans",
+    "careers_workforce": "The workforce",
+    "careers_target": "Target",
+    "careers_role": "Role",
+    "careers_cta": "Find a university for this career",
+    "em_usp": "Why this emirate",
+    "em_careers": "Careers here",
+    "em_sectors": "Key sectors",
+    "em_zones": "Free zones & big employers",
+    "em_strategy": "The plan",
+    "em_life": "Life here",
+    "em_more": "Careers in all 7 emirates",
+    "contentEnglish": "This section is drawn from official English-language sources."
+  },
+  pg: {
+    "kicker": "The parent's guide",
+    "challengesTitle": "What keeps parents up at night, and what's actually true",
+    "challengesSub": "Eight worries we hear from families in every country. For each one: the honest facts, and what to do about it.",
+    "worryLabel": "The worry",
+    "factLabel": "What's true",
+    "doLabel": "What to do",
+    "challenges": [
+      {
+        "emoji": "🛡️",
+        "t": "Safety and wellbeing",
+        "worry": "My child will be alone in a new country for the first time.",
+        "fact": "The UAE regularly ranks among the safest countries in the world. Campuses have security, and many halls of residence are supervised, with separate buildings for women and set visiting rules.",
+        "do": [
+          "Ask the university for its housing rules, curfew and the 24/7 emergency number.",
+          "Save the UAE emergency numbers: 999 police, 998 ambulance, 997 fire.",
+          "Register your child with your country's embassy or consulate in the UAE."
+        ],
+        "link": "/universities",
+        "linkLabel": "Compare housing options"
+      },
+      {
+        "emoji": "🛂",
+        "t": "Will the degree count back home?",
+        "worry": "We spend four years and the money, and the degree isn't accepted for jobs or further study at home.",
+        "fact": "Recognition depends on two things: how the university is licensed in the UAE, and your home country's rules. Ministry-accredited (MoHESR) degrees are the safest bet. Branch campuses usually award the home university's degree.",
+        "do": [
+          "Check the university's kind on its Dalil profile: Federal, Emirate-backed, UAE private, Global branch or Free-zone.",
+          "Run our Recognition Check for your country.",
+          "Ask in writing which institution's name appears on the degree certificate."
+        ],
+        "link": "/recognition",
+        "linkLabel": "Run the Recognition Check"
+      },
+      {
+        "emoji": "💸",
+        "t": "The real cost",
+        "worry": "The tuition looks fine, but we don't know what the full bill will be.",
+        "fact": "Tuition is often only half of the total. Housing, the residence visa, health insurance, books, transport and food can add as much again, and fees usually rise a little each year.",
+        "do": [
+          "Use our cost calculator to see the full yearly total in your currency.",
+          "Ask for the complete fee schedule, including deposits, refund rules and yearly increases.",
+          "Look for scholarships and sibling or early-payment discounts."
+        ],
+        "link": "/cost-calculator",
+        "linkLabel": "Calculate the full cost"
+      },
+      {
+        "emoji": "🏠",
+        "t": "Housing and supervision",
+        "worry": "Where will they live, who checks on them, and is it suitable?",
+        "fact": "Some universities have on-campus halls with wardens. Others partner with private student residences. Rules on visitors, curfews and gender-separated floors vary a lot.",
+        "do": [
+          "Ask for a video tour of the actual room, not a brochure photo.",
+          "Check what's included: meals, Wi-Fi, laundry, transport to campus.",
+          "Ask who to call if your child is unwell at night."
+        ],
+        "link": "/virtual-tours",
+        "linkLabel": "Take a virtual campus tour"
+      },
+      {
+        "emoji": "🕌",
+        "t": "Culture, faith and food",
+        "worry": "Will my child keep our values, and will they fit in?",
+        "fact": "The UAE is home to more than 200 nationalities. Mosques, churches and temples operate openly, halal food is everywhere, and vegetarian and other diets are easy to find. Public behaviour has clear rules that students learn quickly.",
+        "do": [
+          "Ask whether there are student societies for your community.",
+          "Talk together about local laws and expectations before departure.",
+          "Connect with families from your country who already study there."
+        ],
+        "link": "/study-from/india",
+        "linkLabel": "See guides by home country"
+      },
+      {
+        "emoji": "💬",
+        "t": "Homesickness and mental health",
+        "worry": "They'll be far away, and we won't know if they're struggling.",
+        "fact": "Most universities have free, confidential counselling and student wellbeing teams. For many families the UAE is only a short, direct flight away, and the time difference is small.",
+        "do": [
+          "Ask how to book the counselling service and whether it's offered in your language.",
+          "Agree a regular call time in the first semester.",
+          "Plan a visit home, or your visit to the UAE, in the first term."
+        ],
+        "link": null,
+        "linkLabel": ""
+      },
+      {
+        "emoji": "📄",
+        "t": "Visa and paperwork",
+        "worry": "Visas, medical tests and Emirates ID sound complicated.",
+        "fact": "The university usually sponsors the student residence visa and guides you through the medical test and Emirates ID. Parents who live in the UAE can often sponsor their own children instead.",
+        "do": [
+          "Ask the university for its visa checklist and timeline.",
+          "Keep attested copies of school certificates; some need to be attested in your home country first.",
+          "Don't let the visa expire between academic years."
+        ],
+        "link": null,
+        "linkLabel": ""
+      },
+      {
+        "emoji": "🚀",
+        "t": "Jobs and return on investment",
+        "worry": "Will this lead to a good job, here or at home?",
+        "fact": "The UAE economy is growing and diversifying beyond oil, with demand in tech, finance, healthcare, logistics and tourism. Outstanding graduates can qualify for a long-term Golden Visa.",
+        "do": [
+          "Ask each university for its graduate employment rate and the employers who hire its students.",
+          "Check whether internships are built into the degree.",
+          "Read our Careers in UAE guide for the sectors that are hiring."
+        ],
+        "link": "/careers",
+        "linkLabel": "Explore careers in the UAE"
+      }
+    ],
+    "goalsTitle": "What you're really trying to get right",
+    "goalsSub": "Most parents we talk to want the same six things. Here's how Dalil helps with each.",
+    "goals": [
+      {
+        "emoji": "🎓",
+        "t": "A degree that's recognised",
+        "d": "Every university shows its licence type, and the Recognition Check covers 13 countries."
+      },
+      {
+        "emoji": "🛡️",
+        "t": "A safe, supervised start",
+        "d": "Profiles show housing, campus life and virtual tours, so you can see where they'll live."
+      },
+      {
+        "emoji": "💼",
+        "t": "A real career",
+        "d": "Careers in UAE shows the sectors, roles and salaries, and the visa routes for graduates."
+      },
+      {
+        "emoji": "💰",
+        "t": "A cost you can plan for",
+        "d": "The cost calculator shows the full yearly total in your currency, and we list every scholarship we can find."
+      },
+      {
+        "emoji": "✈️",
+        "t": "Staying close",
+        "d": "For many families the UAE is a short, direct flight away, with only a small time difference."
+      },
+      {
+        "emoji": "🤝",
+        "t": "A decision you make together",
+        "d": "The Parent Report puts your child's matches on one page you can share with the family."
+      }
+    ],
+    "distanceTitle": "How far is it, really?",
+    "distanceSub": "Approximate direct flight time and time difference from capital cities. Check exact times with airlines.",
+    "distanceFrom": "From",
+    "distanceFlight": "Flight",
+    "distanceTime": "Time vs UAE",
+    "timelineTitle": "The year before they leave",
+    "timeline": [
+      {
+        "when": "12–9 months before",
+        "what": "Shortlist 3–5 universities. Check licence and recognition for your country. Take virtual tours."
+      },
+      {
+        "when": "9–6 months before",
+        "what": "Book English tests (IELTS/TOEFL) if needed. Ask each university for its full fee schedule and scholarships."
+      },
+      {
+        "when": "6–4 months before",
+        "what": "Apply. Many universities have rolling admissions, but scholarships close earlier."
+      },
+      {
+        "when": "4–2 months before",
+        "what": "Accept an offer, pay the deposit, and book housing. Start attesting school certificates."
+      },
+      {
+        "when": "2–1 months before",
+        "what": "The university applies for the student visa. Book flights, buy insurance, and plan the first month's budget."
+      },
+      {
+        "when": "Arrival",
+        "what": "Medical test and Emirates ID, bank account, local SIM card, orientation week. Agree a call routine."
+      }
+    ],
+    "askTitle": "Questions to ask every university",
+    "ask": [
+      "Who awards the degree, and what exactly will the certificate say?",
+      "Is the programme accredited by the UAE Ministry (MoHESR), and by any professional body?",
+      "What is the total cost per year, including housing, and how much do fees rise each year?",
+      "What scholarships can my child apply for, and when is the deadline?",
+      "Who supervises the student housing, and what are the visiting and curfew rules?",
+      "How do students get counselling or medical help, day and night?",
+      "What percentage of graduates are employed within six months, and where?",
+      "Can my child transfer to the home campus or study abroad for a semester?"
+    ],
+    "emergencyTitle": "Numbers to save",
+    "emergency": [
+      "999: Police",
+      "998: Ambulance",
+      "997: Fire",
+      "Your embassy or consulate in the UAE",
+      "The university's 24/7 security line"
+    ]
+  },
   footer: {
     about: "Dalil is an independent, free guide to universities in the United Arab Emirates. Not affiliated with any university or government body.",
     explore: "Explore",
