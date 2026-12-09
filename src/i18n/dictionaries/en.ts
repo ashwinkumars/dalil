@@ -907,7 +907,10 @@ const en = {
     "stat_sch": "with scholarships",
     "stat_ranked": "globally ranked",
     "other_countries": "{subject} in other countries",
-    "other_subjects": "Other subjects in {country}"
+    "other_subjects": "Other subjects in {country}",
+    "faqLicensed": "Is {name} licensed in {country}?",
+    "faqLicensedAns": "Yes. {name} is licensed by {authority}. Always confirm that your specific programme is accredited, and check how your home country recognises the degree.",
+    "meaningGulf": "This institution is licensed by {authority}. Recognition in your home country depends on your own country's rules, so check with your ministry of education before you apply."
   }
 };
 

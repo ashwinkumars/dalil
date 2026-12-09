@@ -909,7 +909,10 @@ const fr: Dict = {
     "stat_sch": "avec bourses",
     "stat_ranked": "classées mondialement",
     "other_countries": "{subject} dans d'autres pays",
-    "other_subjects": "Autres matières ({country})"
+    "other_subjects": "Autres matières ({country})",
+    "faqLicensed": "{name} est-elle agréée en/au {country} ?",
+    "faqLicensedAns": "Oui. {name} est agréée par {authority}. Vérifiez toujours l'accréditation de votre programme et la reconnaissance du diplôme dans votre pays.",
+    "meaningGulf": "Cet établissement est agréé par {authority}. La reconnaissance du diplôme dans votre pays dépend de ses règles : renseignez-vous auprès de votre ministère de l'Éducation avant de postuler."
   }
 };
 

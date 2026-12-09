@@ -909,7 +909,10 @@ const zh: Dict = {
     "stat_sch": "提供奖学金",
     "stat_ranked": "进入全球排名",
     "other_countries": "其他国家的{subject}",
-    "other_subjects": "{country}的其他专业"
+    "other_subjects": "{country}的其他专业",
+    "faqLicensed": "{name}在{country}获得许可吗？",
+    "faqLicensedAns": "是的。{name}由{authority}颁发许可。请务必确认你所读的具体专业已获认证，并了解你本国如何认可该学位。",
+    "meaningGulf": "该院校由{authority}颁发许可。学位在你本国能否获得认可取决于本国规定，申请前请向本国教育部门确认。"
   }
 };
 

@@ -18,7 +18,7 @@ import { media } from "@/data/media";
 import { details } from "@/data/details";
 import { rankings, rankingEditions, type RankKey } from "@/data/rankings";
 import { kindOf } from "@/lib/kind";
-import { cOf, curOf } from "@/data/countries-gcc";
+import { cOf, curOf, nationallyLicensed, countryById } from "@/data/countries-gcc";
 import { CompareButton } from "@/components/CompareTray";
 import { RecognitionWidget } from "@/components/RecognitionWidget";
 import { LeadForm } from "@/components/LeadForm";
@@ -74,11 +74,14 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
     .sort((a, b) => b.subjects.filter((s) => u.subjects.includes(s)).length - a.subjects.filter((s) => u.subjects.includes(s)).length)
     .slice(0, 3);
 
+  const isAE = cOf(u) === "AE";
   const faqs: [string, string][] = [
-    [
-      fmt(d.uni.faqAccredited, { name: u.name }),
-      u.regulators.mohesr ? fmt(d.uni.faqAccreditedYes, { name: u.name }) : fmt(d.uni.faqAccreditedFz, { name: u.name, authority }),
-    ],
+    isAE
+      ? [
+          fmt(d.uni.faqAccredited, { name: u.name }),
+          u.regulators.mohesr ? fmt(d.uni.faqAccreditedYes, { name: u.name }) : fmt(d.uni.faqAccreditedFz, { name: u.name, authority }),
+        ]
+      : [fmt(d.v4.faqLicensed, { name: u.name, country: cName }), fmt(d.v4.faqLicensedAns, { name: u.name, authority: u.authority ?? "" })],
     [fmt(d.uni.faqFees, { name: u.name }), fee ? fmt(d.uni.faqFeesAns, { fee: fee.replace(`${d.common.from} `, "") }) : fmt(d.uni.faqFeesNone, { name: u.name })],
     [
       fmt(d.uni.faqLevels, { name: u.name }),
@@ -101,9 +104,9 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
       sameAs: [u.website],
       foundingDate: u.founded ? String(u.founded) : undefined,
       parentOrganization: u.parent ? { "@type": "CollegeOrUniversity", name: u.parent } : undefined,
-      address: { "@type": "PostalAddress", addressLocality: u.city, addressRegion: d.emirates[u.emirate], addressCountry: "AE" },
-      hasCredential: u.regulators.mohesr
-        ? { "@type": "EducationalOccupationalCredential", credentialCategory: "accreditation", recognizedBy: { "@type": "GovernmentOrganization", name: "UAE Ministry of Higher Education and Scientific Research" } }
+      address: { "@type": "PostalAddress", addressLocality: u.city, addressRegion: d.emirates[u.emirate], addressCountry: cOf(u) },
+      hasCredential: nationallyLicensed(u)
+        ? { "@type": "EducationalOccupationalCredential", credentialCategory: "accreditation", recognizedBy: { "@type": "GovernmentOrganization", name: u.regulators.mohesr ? "UAE Ministry of Higher Education and Scientific Research" : u.authority } }
         : undefined,
       mainEntityOfPage: `${siteUrl}/${lang}/universities/${u.slug}`,
     },
@@ -157,7 +160,9 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
               items={[
                 { name: d.common.breadcrumbHome, href: p("") },
                 { name: d.nav.universities, href: p("/universities") },
-                { name: d.emirates[u.emirate], href: p(`/emirates/${u.emirate}`) },
+                isAE
+                  ? { name: d.emirates[u.emirate], href: p(`/emirates/${u.emirate}`) }
+                  : { name: cName, href: p(`/countries/${countryById(cOf(u)).slug}`) },
                 { name: u.shortName ?? u.name },
               ]}
             />
@@ -176,7 +181,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
           ) : null}
           <p className="mt-2 flex items-center gap-1.5 font-medium text-muted">
             <MapPin className="size-4" aria-hidden />
-            {[u.area, u.city !== EMIRATE_EN[u.emirate] ? u.city : null, d.emirates[u.emirate]].filter(Boolean).join(", ")}
+            {(isAE ? [u.area, u.city !== EMIRATE_EN[u.emirate] ? u.city : null, d.emirates[u.emirate]] : [u.area, u.city, u.city.toLowerCase().includes(String(d.emirates[u.emirate]).toLowerCase()) || u.emirate === "qatar" || u.emirate === "bahrain" || u.emirate === "kuwait" ? null : d.emirates[u.emirate], cName]).filter(Boolean).join(", ")}
           </p>
           <div className="mt-4">
             <AccreditationBadges u={u} d={d} />
@@ -343,7 +348,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
                 <AccreditationBadges u={u} d={d} />
               </div>
               <h3 className="mt-4 font-semibold">{d.uni.whatThisMeans}</h3>
-              <p className="mt-1 leading-relaxed text-muted">{u.regulators.mohesr ? d.uni.meaningFederal : d.uni.meaningFreeZone}</p>
+              <p className="mt-1 leading-relaxed text-muted">{!isAE ? fmt(d.v4.meaningGulf, { authority: u.authority ?? "" }) : u.regulators.mohesr ? d.uni.meaningFederal : d.uni.meaningFreeZone}</p>
               {u.parent ? (
                 <p className="mt-3 text-sm">
                   <span className="font-semibold">{d.uni.parent}:</span> {u.parent}

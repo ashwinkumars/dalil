@@ -909,7 +909,10 @@ const ar: Dict = {
     "stat_sch": "لديها منح",
     "stat_ranked": "مصنّفة عالميًا",
     "other_countries": "{subject} في دول أخرى",
-    "other_subjects": "تخصصات أخرى في {country}"
+    "other_subjects": "تخصصات أخرى في {country}",
+    "faqLicensed": "هل {name} مرخّصة في {country}؟",
+    "faqLicensedAns": "نعم. {name} مرخّصة من {authority}. تأكد دائمًا من اعتماد برنامجك تحديدًا، ومن طريقة اعتراف بلدك بهذه الشهادة.",
+    "meaningGulf": "هذه المؤسسة مرخّصة من {authority}. يعتمد الاعتراف بالشهادة في بلدك على قوانين بلدك، لذا راجع وزارة التعليم لديك قبل التقديم."
   }
 };
 
