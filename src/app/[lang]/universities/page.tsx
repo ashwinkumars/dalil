@@ -22,7 +22,7 @@ export default async function UniversitiesPage({ params }: PageProps<"/[lang]/un
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const d = await getDictionary(lang);
-  const labels = { types: d.types, emirates: d.emirates, levels: d.levels, common: d.common, uni: d.uni, v2: d.v2, subjects: d.subjects, modes: d.modes, filterLabels: d.filters };
+  const labels = { types: d.types, emirates: d.emirates, levels: d.levels, common: d.common, uni: d.uni, v2: d.v2, v4: d.v4, subjects: d.subjects, modes: d.modes, filterLabels: d.filters };
   return (
     <Container className="py-6 sm:py-10">
       <JsonLd

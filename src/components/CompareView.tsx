@@ -8,6 +8,7 @@ import type { University, Level } from "@/data/types";
 import { useCompare } from "./CompareTray";
 import { AccreditationBadges, KindSticker, badgeText, type CardDict } from "./ui";
 import { kindOf } from "@/lib/kind";
+import { curOf } from "@/data/countries-gcc";
 import { rankings } from "@/data/rankings";
 import { media } from "@/data/media";
 import { UniLogo } from "./UniLogo";
@@ -52,7 +53,7 @@ export function CompareView({ lang, intl, unis, d }: { lang: string; intl: strin
           (u: University) => {
             if (!u.levels.includes(l)) return "—";
             const f = u.fees?.[l as keyof NonNullable<University["fees"]>];
-            return f ? `${money(f[0], "AED", intl)}${f[1] !== f[0] ? " – " + money(f[1], "AED", intl) : ""}` : d.common.notPublished;
+            return f ? `${money(f[0], curOf(u), intl)}${f[1] !== f[0] ? " – " + money(f[1], curOf(u), intl) : ""}` : d.common.notPublished;
           },
         ] as [string, (u: University) => React.ReactNode],
     ),

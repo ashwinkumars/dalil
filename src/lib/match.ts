@@ -1,3 +1,4 @@
+import { toAED, nationallyLicensed, cOf } from "@/data/countries-gcc";
 import type { EmirateId, Level, Mode, SubjectId, University } from "@/data/types";
 import { recognitionOutlook } from "@/data/recognition";
 
@@ -17,7 +18,8 @@ export interface MatchInput {
   country: string; // ISO2
   level: Level;
   subject: SubjectId | "any";
-  emirate: EmirateId | "any";
+  /** A region id (e.g. "dubai", "riyadh"), a country code ("AE", "SA" …) or "any" */
+  emirate: string;
   budget: number | null; // max AED / year
   mode: Mode | "any";
   priorities: Priority[];
@@ -26,7 +28,7 @@ export interface MatchInput {
 export type Reason =
   | { k: "reasonLevel"; level: Level }
   | { k: "reasonSubject"; subject: SubjectId }
-  | { k: "reasonEmirate"; emirate: EmirateId }
+  | { k: "reasonEmirate"; emirate: string }
   | { k: "reasonBudget" }
   | { k: "reasonFederal" }
   | { k: "reasonRecognition" }
@@ -54,8 +56,10 @@ export interface MatchResult {
 export function feeFor(u: University, level: Level): [number, number] | undefined {
   const f = u.fees;
   if (!f) return undefined;
-  if (level === "mba") return f.mba ?? f.master;
-  return f[level];
+  const band = level === "mba" ? (f.mba ?? f.master) : f[level];
+  if (!band) return undefined;
+  // Always compare in AED, whatever currency the university publishes in
+  return [toAED(u, band[0]), toAED(u, band[1])];
 }
 
 export function offersLevel(u: University, level: Level) {
@@ -95,9 +99,10 @@ export function scoreUniversity(u: University, q: MatchInput): MatchResult | nul
 
   if (q.emirate !== "any") {
     max += 15;
-    if (u.emirate === q.emirate) {
+    const isCountry = /^[A-Z]{2}$/.test(q.emirate);
+    if (isCountry ? cOf(u) === q.emirate : u.emirate === q.emirate) {
       score += 15;
-      reasons.push({ k: "reasonEmirate", emirate: u.emirate });
+      reasons.push({ k: "reasonEmirate", emirate: q.emirate });
     } else {
       score -= 5;
     }
@@ -153,7 +158,7 @@ export function scoreUniversity(u: University, q: MatchInput): MatchResult | nul
     watch.push({ k: "watchRecognition" });
   }
 
-  if (u.regulators.mohesr) {
+  if (nationallyLicensed(u)) {
     if (pr.has("federal")) {
       score += 15;
     }
@@ -198,7 +203,7 @@ export function scoreUniversity(u: University, q: MatchInput): MatchResult | nul
 
   if (pr.has("career")) {
     max += 8;
-    if (isGlobalBrand(u) || u.regulators.mohesr) score += 6;
+    if (isGlobalBrand(u) || nationallyLicensed(u)) score += 6;
     if (u.highlights?.some((h) => /intern|placement|employ|career/i.test(h))) score += 2;
   }
 
@@ -261,7 +266,7 @@ export function decodeAnswers(sp: URLSearchParams): MatchInput | null {
     country: sp.get("c") || "ZZ",
     level: l as Level,
     subject: (sp.get("s") as SubjectId | "any") || "any",
-    emirate: (sp.get("e") as EmirateId | "any") || "any",
+    emirate: sp.get("e") || "any",
     budget: sp.get("b") ? Number(sp.get("b")) : null,
     mode: (sp.get("m") as Mode | "any") || "any",
     priorities: (sp.get("p") || "").split(".").filter(Boolean) as Priority[],

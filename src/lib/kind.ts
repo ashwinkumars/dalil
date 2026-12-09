@@ -9,8 +9,8 @@ import type { University } from "@/data/types";
  *  freezone — licensed only by a free-zone / emirate authority (KHDA, RAK…): fine for many careers abroad,
  *             but check recognition before UAE government jobs or further study in some countries
  */
-export type Kind = "federal" | "emirate" | "private" | "branch" | "freezone";
-export const kinds: Kind[] = ["federal", "emirate", "private", "branch", "freezone"];
+export type Kind = "federal" | "emirate" | "public" | "private" | "branch" | "freezone";
+export const kinds: Kind[] = ["federal", "emirate", "public", "private", "branch", "freezone"];
 
 const EMIRATE_BACKED = new Set([
   "khalifa-university",
@@ -26,7 +26,8 @@ const EMIRATE_BACKED = new Set([
   "hamdan-bin-mohammed-smart-university",
 ]);
 
-export function kindOf(u: Pick<University, "slug" | "type" | "regulators">): Kind {
+export function kindOf(u: Pick<University, "slug" | "type" | "regulators" | "country">): Kind {
+  if (u.country && u.country !== "AE") return u.type === "branch" ? "branch" : u.type === "public" || u.type === "federal" ? "public" : "private";
   if (u.type === "federal") return "federal";
   if (!u.regulators.mohesr) return "freezone";
   if (EMIRATE_BACKED.has(u.slug)) return "emirate";
@@ -38,6 +39,7 @@ export function kindOf(u: Pick<University, "slug" | "type" | "regulators">): Kin
 export const kindStyle: Record<Kind, { bg: string; fg: string; emoji: string }> = {
   federal: { bg: "bg-palm", fg: "text-white", emoji: "🏛️" },
   emirate: { bg: "bg-electric", fg: "text-white", emoji: "🦅" },
+  public: { bg: "bg-palm-soft", fg: "text-night", emoji: "🏛️" },
   private: { bg: "bg-gold", fg: "text-night", emoji: "🎓" },
   branch: { bg: "bg-sun", fg: "text-white", emoji: "✈️" },
   freezone: { bg: "bg-white", fg: "text-night", emoji: "🧭" },

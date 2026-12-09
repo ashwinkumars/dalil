@@ -103,3 +103,20 @@ export interface CareersData {
   };
   emirates: Partial<Record<string, EmirateCareers>>;
 }
+
+export interface CountryGuide {
+  tagline: string;
+  why: string[];
+  visa?: string;
+  scholarships: { name: string; conditions?: string; url?: string }[];
+  postStudy: { name: string; conditions: string }[];
+  cost: { city?: string; shared?: string; studio?: string; transport?: string; visaFees?: string; insurance?: string };
+  safety?: string;
+  economy: { gdp?: string; population?: string; nonOil?: string };
+  vision: { name?: string; year?: string; goal?: string };
+  sectors: string[];
+  jobs: { role: string; salary?: string; source?: string }[];
+  life?: string;
+  videos: Video[];
+  sources: string[];
+}

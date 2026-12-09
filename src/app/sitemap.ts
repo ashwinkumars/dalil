@@ -4,6 +4,8 @@ import { siteUrl } from "@/lib/site";
 import { universities } from "@/data/universities";
 import { emirates } from "@/data/emirates";
 import { hubCountries } from "@/data/countries";
+import { gulf } from "@/data/countries-gcc";
+import { studyCombos } from "@/lib/study";
 
 const SUBJECTS = ["business", "engineering", "computing", "health", "medicine", "law", "design", "media", "hospitality", "education", "science", "humanities", "architecture", "aviation"];
 
@@ -21,6 +23,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/virtual-tours", priority: 0.8, freq: "weekly" },
     { path: "/scholarships", priority: 0.8, freq: "weekly" },
     { path: "/careers", priority: 0.8, freq: "monthly" },
+    { path: "/countries", priority: 0.9, freq: "monthly" },
+    ...gulf.map((g) => ({ path: `/countries/${g.slug}`, priority: 0.9, freq: "monthly" as const })),
+    ...studyCombos().map((c) => ({ path: `/study/${c.country.slug}/${c.subject}`, priority: 0.8, freq: "monthly" as const })),
     { path: "/about", priority: 0.4, freq: "monthly" },
     { path: "/contact", priority: 0.4, freq: "monthly" },
     ...universities.map((u) => ({ path: `/universities/${u.slug}`, priority: 0.8, freq: "monthly" as const })),

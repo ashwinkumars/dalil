@@ -1,9 +1,10 @@
 import type { UniRankings } from "./media-types";
+import { rankingsGcc } from "./rankings-gcc";
 
 /** Official ranking tables, collected from the publishers' own sites (Dec 2026). */
 export const rankingEditions = {
-  qsWorld: { label: "QS World University Rankings", short: "QS World", edition: "2027", url: "https://www.topuniversities.com/world-university-rankings?countries=ae" },
-  qsArab: { label: "QS Arab Region University Rankings", short: "QS Arab", edition: "2027", url: "https://www.topuniversities.com/arab-region-university-rankings?countries=ae" },
+  qsWorld: { label: "QS World University Rankings", short: "QS World", edition: "2027", url: "https://www.topuniversities.com/world-university-rankings" },
+  qsArab: { label: "QS Arab Region University Rankings", short: "QS Arab", edition: "2027", url: "https://www.topuniversities.com/arab-region-university-rankings" },
   theWorld: { label: "THE World University Rankings", short: "THE World", edition: "2027", url: "https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking" },
   theArab: { label: "THE Arab University Rankings", short: "THE Arab", edition: "2027", url: "https://www.timeshighereducation.com/world-university-rankings/2027/arab-university-rankings" },
   arwu: { label: "ShanghaiRanking ARWU", short: "ARWU", edition: "2026", url: "https://www.shanghairanking.com/rankings/arwu/2026" },
@@ -31,6 +32,7 @@ export const rankings: Record<string, UniRankings> = {
   "liwa-university": { qsArab: { rank: "181–190", uae: 18 }, theArab: { rank: "70", uae: 13 } },
   "city-university-ajman": { qsArab: { rank: "201–250", uae: 19 } },
   rakmhsu: { theArab: { rank: "91", uae: 15 } },
+  ...rankingsGcc,
 };
 
 /** Sort key from a published rank like "=258" or "301–325" */

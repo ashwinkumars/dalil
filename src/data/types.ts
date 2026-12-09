@@ -7,6 +7,20 @@ export type EmirateId =
   | "ras-al-khaimah"
   | "fujairah";
 
+export type CountryId = "AE" | "SA" | "QA" | "OM" | "BH" | "KW";
+
+/** Regions inside the six Gulf countries. UAE uses emirates; Saudi its 13 regions; Oman its governorates; QA/BH/KW one region each. */
+export type GulfRegionId =
+  | "riyadh" | "makkah" | "madinah" | "eastern-province" | "qassim" | "asir" | "tabuk" | "hail"
+  | "northern-borders" | "jazan" | "najran" | "al-bahah" | "al-jawf"
+  | "muscat" | "dhofar" | "north-batinah" | "south-batinah" | "dakhiliyah" | "north-sharqiyah"
+  | "south-sharqiyah" | "dhahirah" | "buraimi" | "musandam" | "wusta"
+  | "qatar" | "bahrain" | "kuwait";
+
+export type RegionId = EmirateId | GulfRegionId;
+
+export type Gender = "coed" | "women" | "men" | "separate";
+
 export type Level = "foundation" | "diploma" | "bachelor" | "master" | "mba" | "phd";
 
 export type SubjectId =
@@ -27,7 +41,7 @@ export type SubjectId =
 
 export type Mode = "full-time" | "evening" | "weekend" | "online-hybrid";
 
-export type InstitutionType = "federal" | "private" | "branch";
+export type InstitutionType = "federal" | "private" | "branch" | "public";
 
 export interface Regulators {
   /** Licensed by UAE Ministry of Higher Education & Scientific Research (CAA) */
@@ -53,7 +67,17 @@ export interface University {
   name: string;
   shortName?: string;
   nameAr?: string;
-  emirate: EmirateId;
+  /** Region inside the country (an emirate for the UAE). Field name kept for compatibility. */
+  emirate: RegionId;
+  /** Defaults to "AE" */
+  country?: CountryId;
+  /** Currency of `fees` and programme fees. Defaults to "AED". */
+  currency?: "AED" | "SAR" | "QAR" | "OMR" | "BHD" | "KWD";
+  gender?: Gender;
+  /** Non-UAE: national licensing authority, e.g. "Saudi Ministry of Education" */
+  authority?: string;
+  /** Non-UAE: institutional accreditation, e.g. "NCAAA institutional accreditation (2023)" */
+  accreditation?: string;
   city: string;
   area?: string;
   type: InstitutionType;

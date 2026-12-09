@@ -1,3 +1,4 @@
+import { nationallyLicensed } from "./countries-gcc";
 import type { University } from "./types";
 
 export type Outlook = "strong" | "check" | "caution";
@@ -11,7 +12,7 @@ export type Outlook = "strong" | "check" | "caution";
  *   but federal licensure is the strongest evidence of institutional status.
  */
 export function recognitionOutlook(u: University, iso: string): { status: Outlook } {
-  if (u.regulators.mohesr) return { status: "strong" };
+  if (nationallyLicensed(u)) return { status: "strong" };
   if (iso === "AE") return { status: "caution" };
   return { status: "check" };
 }

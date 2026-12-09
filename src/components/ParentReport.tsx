@@ -67,7 +67,7 @@ export function ParentReport({ lang, intl, unis, d }: { lang: string; intl: stri
                   <dl className="mt-3 grid gap-2 text-sm sm:grid-cols-3">
                     <div>
                       <dt className="text-xs text-muted">{d.uni.accreditation}</dt>
-                      <dd className="font-medium">{u.regulators.mohesr ? "MoHESR ✓" : u.regulators.khda ? "KHDA" : u.regulators.local}</dd>
+                      <dd className="font-medium">{u.authority ? `${u.authority} ✓` : u.regulators.mohesr ? "MoHESR ✓" : u.regulators.khda ? "KHDA" : u.regulators.local}</dd>
                     </div>
                     <div>
                       <dt className="text-xs text-muted">{d.rec.pickCountry}: {cName}</dt>

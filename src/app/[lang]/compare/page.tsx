@@ -20,7 +20,7 @@ export default async function ComparePage({ params }: PageProps<"/[lang]/compare
       <PageHeader lang={lang} crumbs={[{ name: d.common.breadcrumbHome, href: `/${lang}` }, { name: d.compare.title }]} title={d.compare.title} />
       <Container className="py-8">
         <Suspense fallback={null}>
-          <CompareView lang={lang} intl={intlLocale[lang]} unis={slimUniversities()} d={{ types: d.types, emirates: d.emirates, levels: d.levels, common: d.common, uni: d.uni, v2: d.v2, compare: d.compare, modes: d.modes }} />
+          <CompareView lang={lang} intl={intlLocale[lang]} unis={slimUniversities()} d={{ types: d.types, emirates: d.emirates, levels: d.levels, common: d.common, uni: d.uni, v2: d.v2, v4: d.v4, compare: d.compare, modes: d.modes }} />
         </Suspense>
       </Container>
     </>

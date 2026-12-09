@@ -18,7 +18,9 @@ import { MediaWall } from "@/components/MediaWall";
 import { media } from "@/data/media";
 import { details } from "@/data/details";
 import { rankings, rankingEditions, rankNum } from "@/data/rankings";
+import { flag as flagEmoji } from "@/data/countries";
 import { kinds, kindOf, kindStyle } from "@/lib/kind";
+import { gulf, cOf } from "@/data/countries-gcc";
 import { notFound } from "next/navigation";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
@@ -119,7 +121,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <div aria-hidden className="pointer-events-none absolute -bottom-16 -start-16 hidden size-56 rounded-full border-2 border-night bg-palm lg:block" />
         <Container className="relative grid items-center gap-10 py-10 sm:py-14 lg:grid-cols-[1.1fr_1fr] lg:py-20">
           <div>
-            <span className="sticker tilt-l bg-white">{v.kicker}</span>
+            <span className="sticker tilt-l bg-white">{fmt(v.kicker, { n: universities.length })}</span>
             <h1 className="mt-6 font-display text-[2.9rem] font-extrabold leading-[0.95] tracking-tight text-night sm:text-7xl lg:text-[5.5rem]">{v.h1}</h1>
             <p className="mt-6 max-w-xl text-lg font-medium leading-relaxed text-night/85">{v.sub}</p>
             <div className="mt-7 flex flex-wrap gap-3">
@@ -187,11 +189,32 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         </Container>
       </section>
 
+      {/* COUNTRIES */}
+      <section className="pt-14 sm:pt-20">
+        <Container>
+          <SectionTitle title={d.v4.countries_title} sub={d.v4.countries_sub} />
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            {gulf.map((g, i) => {
+              const nm = countryName(g.id, htmlLang[lang]);
+              return (
+                <li key={g.id}>
+                  <Link href={p(`/countries/${g.slug}`)} className={`card flex h-full flex-col items-start p-4 ${g.tone} ${i % 2 ? "tilt-r" : ""}`}>
+                    <span className="text-4xl" aria-hidden>{g.emoji}</span>
+                    <span className="mt-2 font-display text-lg font-extrabold leading-tight">{nm}</span>
+                    <span className="mt-1 text-xs font-bold opacity-90">{fmt(d.v2.kindCount, { n: universities.filter((u) => cOf(u) === g.id).length })}</span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </Container>
+      </section>
+
       {/* KINDS */}
       <section className="py-14 sm:py-20">
         <Container>
           <SectionTitle title={v.kindsTitle} sub={v.kindsSub} />
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {kinds.map((k, n) => {
               const st = kindStyle[k];
               const count = universities.filter((u) => kindOf(u) === k).length;
@@ -199,7 +222,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 <Link
                   key={k}
                   href={p(`/universities?kind=${k}`)}
-                  className={`card flex flex-col p-5 ${st.bg} ${st.fg} ${n % 2 ? "lg:mt-6" : ""}`}
+                  className={`card flex flex-col p-5 ${st.bg} ${st.fg} ${n % 3 === 1 ? "lg:mt-6" : ""}`}
                 >
                   <span className="text-4xl" aria-hidden>{st.emoji}</span>
                   <h3 className="mt-3 font-display text-xl font-extrabold leading-tight">{v[`kind_${k}`]}</h3>
@@ -222,16 +245,16 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <h2 className="mt-3 font-display text-3xl font-extrabold sm:text-5xl">{v.rankTitle}</h2>
             <p className="max-w-2xl text-sand-200">{v.rankSub}</p>
           </div>
-          <ol className="grid gap-3 lg:grid-cols-2">
+          <ol className="grid grid-cols-1 gap-3 lg:grid-cols-2">
             {league.map(({ u, r }, k) => (
-              <li key={u.slug}>
+              <li key={u.slug} className="min-w-0">
                 <Link href={p(`/universities/${u.slug}`)} className="card flex items-center gap-3 p-3 text-night sm:gap-4 sm:p-4">
                   <span className={`flex size-11 shrink-0 items-center justify-center rounded-full border-2 border-night font-display text-lg font-extrabold ${k < 3 ? "bg-gold" : "bg-sand-100"}`}>
                     {k + 1}
                   </span>
                   <UniLogo name={u.name} logo={media[u.slug]?.logo} website={u.website} initials={badgeText(u)} size="sm" alt={fmt(v.logoAlt, { name: u.name })} />
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate font-display font-bold">{u.shortName && u.shortName.length < 12 ? u.shortName : u.name}</span>
+                    <span className="block truncate font-display font-bold"><span aria-hidden>{flagEmoji(cOf(u))}</span> {u.shortName && u.shortName.length < 12 ? u.shortName : u.name}</span>
                     <span className="mt-0.5 flex flex-wrap gap-x-3 text-xs font-semibold text-muted">
                       {r.qsWorld ? <span>QS {v.rankWorld} #{r.qsWorld.rank}</span> : null}
                       {r.theWorld ? <span>THE {v.rankWorld} #{r.theWorld.rank}</span> : null}

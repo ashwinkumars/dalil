@@ -51,7 +51,8 @@ const SUBJECTS: SubjectId[] = [
   "architecture",
   "aviation",
 ];
-const EMIRATES: EmirateId[] = ["dubai", "abu-dhabi", "sharjah", "ajman", "ras-al-khaimah", "umm-al-quwain", "fujairah"];
+const WHERE: string[] = ["AE", "dubai", "abu-dhabi", "sharjah", "SA", "QA", "OM", "BH", "KW"];
+const FLAG: Record<string, string> = { AE: "🇦🇪", SA: "🇸🇦", QA: "🇶🇦", OM: "🇴🇲", BH: "🇧🇭", KW: "🇰🇼" };
 const MODES: Mode[] = ["full-time", "evening", "weekend", "online-hybrid"];
 const PRIORITIES: Priority[] = ["recognition", "federal", "cost", "brand", "housing", "scholarship", "career", "flex"];
 const BUDGETS = [40000, 60000, 80000, 100000, 150000];
@@ -72,6 +73,14 @@ export function Matcher({
 }) {
   const router = useRouter();
   const sp = useSearchParams();
+  const whereLabel = (e: string) => {
+    if (!/^[A-Z]{2}$/.test(e)) return d.emirates[e as keyof typeof d.emirates] ?? e;
+    try {
+      return new Intl.DisplayNames([intl], { type: "region" }).of(e) ?? e;
+    } catch {
+      return e;
+    }
+  };
   const whoParam = sp?.get("who");
   const initialWho: Who | undefined = whoParam === "student" || whoParam === "parent" || whoParam === "pro" ? whoParam : undefined;
   const decoded = useMemo(() => decodeAnswers(new URLSearchParams(sp?.toString() || "")), [sp]);
@@ -240,9 +249,9 @@ export function Matcher({
         {cur === "emirate" && (
           <Q title={m.q_emirate}>
             <div className="grid gap-2 sm:grid-cols-2">
-              {EMIRATES.map((e) => (
+              {WHERE.map((e) => (
                 <button key={e} type="button" className={chip(a.emirate === e) + " min-h-12"} onClick={() => set("emirate", e)}>
-                  {d.emirates[e]}
+                  {FLAG[e] ? <span aria-hidden>{FLAG[e]}</span> : <span aria-hidden className="ps-5" />} {whereLabel(e)}
                 </button>
               ))}
               <button type="button" className={chip(a.emirate === "any") + " min-h-12 sm:col-span-2"} onClick={() => set("emirate", "any")}>
@@ -329,6 +338,7 @@ function Results({
   const rate = fallbackRates[cur] ?? 1;
   const cName = a.country ? countryName(a.country, intl) : "";
   const [copied, setCopied] = useState(false);
+  const whereLabel = (e: string) => (/^[A-Z]{2}$/.test(e) ? countryName(e, intl) : (d.emirates[e as keyof typeof d.emirates] ?? e));
 
   const shareUrl = typeof window !== "undefined" ? `${window.location.origin}/${lang}/parents/report?${encodeAnswers(a)}` : "";
   const resultsUrl = typeof window !== "undefined" ? window.location.href : "";
@@ -340,7 +350,7 @@ function Results({
       case "reasonSubject":
         return fmt(m.reasonSubject, { subject: d.subjects[r.subject] });
       case "reasonEmirate":
-        return fmt(m.reasonEmirate, { emirate: d.emirates[r.emirate] });
+        return fmt(m.reasonEmirate, { emirate: whereLabel(r.emirate) });
       case "reasonMode":
         return fmt(m.reasonMode, { mode: d.modes[r.mode] });
       case "reasonRecognition":

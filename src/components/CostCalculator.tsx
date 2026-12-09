@@ -2,7 +2,9 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import type { EmirateId, Level, University } from "@/data/types";
+import type { RegionId, Level, University } from "@/data/types";
+import { gulf } from "@/data/countries-gcc";
+import { gulfCost } from "@/data/gulf-cost";
 import { estimateCost, type HousingType, type Lifestyle } from "@/lib/cost";
 import { feeFor } from "@/lib/match";
 import { fallbackRates, displayCurrencies, countries } from "@/data/countries";
@@ -15,11 +17,18 @@ const LEVELS: Level[] = ["foundation", "diploma", "bachelor", "master", "mba", "
 const DEFAULT_YEARS: Record<Level, number> = { foundation: 1, diploma: 2, bachelor: 4, master: 2, mba: 1, phd: 4 };
 
 export function CostCalculator({ unis, d, intl, lang }: { unis: University[]; d: D; intl: string; lang: string }) {
+  const countryLabel = (id: string) => {
+    try {
+      return new Intl.DisplayNames([intl], { type: "region" }).of(id) ?? id;
+    } catch {
+      return id;
+    }
+  };
   const sp = useSearchParams();
   const [slug, setSlug] = useState(sp?.get("u") ?? "");
   const uni = unis.find((u) => u.slug === slug);
   const [level, setLevel] = useState<Level>(() => (uni?.levels.includes("bachelor") ? "bachelor" : uni?.levels[0]) ?? "bachelor");
-  const [emirate, setEmirate] = useState<EmirateId>(uni?.emirate ?? "dubai");
+  const [emirate, setEmirate] = useState<RegionId>(uni?.emirate ?? "dubai");
   const fee = uni ? feeFor(uni, level) : undefined;
   const [tuition, setTuition] = useState<number>(fee ? Math.round((fee[0] + fee[1]) / 2) : 60000);
   const [housing, setHousing] = useState<HousingType>(uni?.housing?.onCampus ? "campus" : "shared");
@@ -126,11 +135,15 @@ export function CostCalculator({ unis, d, intl, lang }: { unis: University[]; d:
           </label>
           <label className="grid gap-1 text-sm font-medium">
             {c.emirate}
-            <select className={field} value={emirate} onChange={(e) => setEmirate(e.target.value as EmirateId)} disabled={!!uni}>
-              {(Object.keys(d.emirates) as EmirateId[]).map((k) => (
-                <option key={k} value={k}>
-                  {d.emirates[k]}
-                </option>
+            <select className={field} value={emirate} onChange={(e) => setEmirate(e.target.value as RegionId)} disabled={!!uni}>
+              {gulf.filter((g) => g.id === "AE" || gulfCost[g.id as Exclude<typeof g.id, "AE">].sources.length > 0 || g.regions.includes(emirate)).map((g) => (
+                <optgroup key={g.id} label={`${g.emoji} ${countryLabel(g.id)}`}>
+                  {g.regions.map((k) => (
+                    <option key={k} value={k}>
+                      {d.emirates[k]}
+                    </option>
+                  ))}
+                </optgroup>
               ))}
             </select>
           </label>

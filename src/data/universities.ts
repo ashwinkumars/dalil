@@ -9,6 +9,8 @@ import { abuDhabiB } from "./unis/abu-dhabi-b";
 import { abuDhabiC } from "./unis/abu-dhabi-c";
 import { misc } from "./unis/misc";
 import { freezone } from "./unis/freezone";
+import { gccUniversities } from "./unis/gcc";
+import { applyGccDetails } from "./gcc-details";
 
 export const universities: University[] = [
   ...dubaiPrivate,
@@ -21,6 +23,7 @@ export const universities: University[] = [
   ...abuDhabiC,
   ...misc,
   ...freezone,
+  ...applyGccDetails(gccUniversities),
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 const map = new Map(universities.map((u) => [u.slug, u]));
@@ -33,6 +36,10 @@ export function slim(u: University): University {
     name: u.name,
     shortName: u.shortName,
     emirate: u.emirate,
+    country: u.country,
+    currency: u.currency,
+    gender: u.gender,
+    authority: u.authority,
     city: u.city,
     area: u.area,
     type: u.type,

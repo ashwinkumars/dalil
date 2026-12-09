@@ -11,6 +11,30 @@ import { UniLogo } from "./UniLogo";
 import { media } from "@/data/media";
 import { rankings } from "@/data/rankings";
 import { kindOf, kindStyle, type Kind } from "@/lib/kind";
+import { curOf, cOf } from "@/data/countries-gcc";
+import { countryName, flag as flagEmoji } from "@/data/countries";
+import { htmlLang } from "@/i18n/config";
+const htmlLangOf = (l: Locale) => htmlLang[l];
+
+const GENDER_EMOJI = { coed: "👥", women: "👩‍🎓", men: "👨‍🎓", separate: "🚻" } as const;
+export function GenderBadge({ g, d }: { g?: University["gender"]; d: Pick<Dict, "v4"> }) {
+  if (!g) return null;
+  const label = { coed: d.v4.gender_coed, women: d.v4.gender_women, men: d.v4.gender_men, separate: d.v4.gender_separate }[g];
+  return (
+    <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-xs font-semibold ring-1 ring-night/20">
+      <span aria-hidden>{GENDER_EMOJI[g]}</span> {label}
+    </span>
+  );
+}
+
+export function CountryFlag({ u, lang }: { u: { country?: University["country"] }; lang: Locale }) {
+  const c = cOf(u);
+  return (
+    <span className="inline-flex items-center gap-1 text-xs font-bold">
+      <span aria-hidden>{flagEmoji(c)}</span> {countryName(c, htmlLangOf(lang))}
+    </span>
+  );
+}
 
 export function KindSticker({ kind, label, tilt = true, className = "" }: { kind: Kind; label: string; tilt?: boolean; className?: string }) {
   const st = kindStyle[kind];
@@ -33,7 +57,7 @@ export function headlineRank(slug: string, d: Pick<Dict, "v2">): { label: string
   return null;
 }
 
-export type CardDict = Pick<Dict, "types" | "emirates" | "levels" | "common" | "uni" | "v2">;
+export type CardDict = Pick<Dict, "types" | "emirates" | "levels" | "common" | "uni" | "v2" | "v4">;
 
 export function JsonLd({ data }: { data: unknown }) {
   return (
@@ -98,6 +122,24 @@ export function Pill({ children, tone = "sand" }: { children: React.ReactNode; t
 }
 
 export function AccreditationBadges({ u, d, compact = false }: { u: University; d: Pick<Dict, "uni">; compact?: boolean }) {
+  if (cOf(u) !== "AE") {
+    return (
+      <div className="flex flex-wrap gap-1.5">
+        {u.authority ? (
+          <Pill tone="ok">
+            <ShieldCheck className="size-3.5" aria-hidden />
+            {compact ? abbrev(u.authority) : u.authority}
+          </Pill>
+        ) : null}
+        {u.accreditation && !compact ? (
+          <Pill tone="palm">
+            <Landmark className="size-3.5" aria-hidden />
+            {u.accreditation}
+          </Pill>
+        ) : null}
+      </div>
+    );
+  }
   return (
     <div className="flex flex-wrap gap-1.5">
       {u.regulators.mohesr ? (
@@ -122,12 +164,19 @@ export function AccreditationBadges({ u, d, compact = false }: { u: University; 
   );
 }
 
+/** "Saudi Ministry of Education" -> "MoE" style short label for compact badges */
+function abbrev(s: string) {
+  const m = s.match(/\(([A-Z][A-Za-z]{1,8})\)/);
+  if (m) return m[1];
+  return s.length > 22 ? s.split(/\s+/).filter((w) => /^[A-Z]/.test(w)).map((w) => w[0]).join("") : s;
+}
+
 export function feeLabel(u: University, lang: Locale, d: Pick<Dict, "common">): string | null {
   const f = u.fees;
   if (!f) return null;
   const band = f.bachelor ?? f.master ?? f.mba ?? f.diploma ?? f.foundation ?? f.phd;
   if (!band) return null;
-  return `${d.common.from} ${money(band[0], "AED", intlLocale[lang])}`;
+  return `${d.common.from} ${money(band[0], curOf(u), intlLocale[lang])}`;
 }
 
 export function UniCard({ u, lang, d, extra }: { u: University; lang: Locale; d: CardDict; extra?: React.ReactNode }) {
@@ -149,7 +198,7 @@ export function UniCard({ u, lang, d, extra }: { u: University; lang: Locale; d:
       <p className="mt-1 flex items-center gap-1 text-sm text-muted">
         <MapPin className="size-3.5" aria-hidden />
         {u.area ? `${u.area}, ` : ""}
-        {d.emirates[u.emirate]}
+        {cOf(u) === "AE" ? d.emirates[u.emirate] : `${u.city}, ${flagEmoji(cOf(u))}`}
       </p>
       <div className="mt-3 flex flex-wrap items-center gap-1.5">
         {rank ? (
@@ -157,6 +206,7 @@ export function UniCard({ u, lang, d, extra }: { u: University; lang: Locale; d:
             🏆 {rank.label} {rank.value}
           </span>
         ) : null}
+        {u.gender && u.gender !== "coed" ? <GenderBadge g={u.gender} d={d} /> : null}
         {m?.tour ? <span className="inline-flex items-center gap-1 rounded-full bg-electric-soft px-2.5 py-1 text-xs font-semibold text-electric">360°</span> : null}
         {m?.items?.length ? <span className="inline-flex items-center gap-1 rounded-full bg-sun-soft px-2.5 py-1 text-xs font-semibold text-sun-dark">▶ {m.items.length}</span> : null}
         <AccreditationBadges u={u} d={d} compact />

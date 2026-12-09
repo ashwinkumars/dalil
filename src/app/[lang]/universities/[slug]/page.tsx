@@ -18,6 +18,7 @@ import { media } from "@/data/media";
 import { details } from "@/data/details";
 import { rankings, rankingEditions, type RankKey } from "@/data/rankings";
 import { kindOf } from "@/lib/kind";
+import { cOf, curOf } from "@/data/countries-gcc";
 import { CompareButton } from "@/components/CompareTray";
 import { RecognitionWidget } from "@/components/RecognitionWidget";
 import { LeadForm } from "@/components/LeadForm";
@@ -57,6 +58,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
   const det = details[u.slug];
   const r = rankings[u.slug];
   const kind = kindOf(u);
+  const cName = countryName(cOf(u), htmlLang[lang]);
   const socials: [string, string][] = (
     [
       ["Instagram", m?.instagram],
@@ -164,7 +166,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
             <KindSticker kind={kind} label={d.v2[`kind_${kind}`]} />
             {u.type === "branch" && u.homeCountry !== "AE" ? <span className="sticker bg-white">{countryName(u.homeCountry, htmlLang[lang])}</span> : null}
             {r?.qsWorld ? <span className="sticker tilt-l bg-gold">🏆 QS {d.v2.rankWorld} #{r.qsWorld.rank}</span> : null}
-            {r?.qsWorld?.uae ? <span className="sticker bg-white">{fmt(d.v2.rankUae, { n: r.qsWorld.uae })}</span> : null}
+            {r?.qsWorld?.uae ? <span className="sticker bg-white">{fmt(d.v2.rankUae, { n: r.qsWorld.uae, country: cName })}</span> : null}
           </div>
           <h1 className="mt-4 font-display text-4xl font-extrabold leading-[1.02] sm:text-6xl">{u.name}</h1>
           {u.nameAr && lang === "ar" ? null : u.nameAr ? (
@@ -293,7 +295,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
                         {rankingEditions[k].short} {rankingEditions[k].edition}
                       </span>
                       <span className="mt-1 block font-display text-3xl font-extrabold">#{r[k]!.rank}</span>
-                      {r[k]!.uae ? <span className="mt-1 block text-sm font-semibold">{fmt(d.v2.rankUae, { n: r[k]!.uae! })}</span> : null}
+                      {r[k]!.uae ? <span className="mt-1 block text-sm font-semibold">{fmt(d.v2.rankUae, { n: r[k]!.uae!, country: cName })}</span> : null}
                     </a>
                   ))}
               </div>
@@ -384,8 +386,8 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
                         <tr key={l}>
                           <th scope="row" className="px-4 py-3 text-start font-medium">{d.levels[l]}</th>
                           <td className="px-4 py-3 text-end tabular-nums">
-                            {money(b[0], "AED", intl)}
-                            {b[1] !== b[0] ? ` – ${money(b[1], "AED", intl)}` : ""}
+                            {money(b[0], curOf(u), intl)}
+                            {b[1] !== b[0] ? ` – ${money(b[1], curOf(u), intl)}` : ""}
                           </td>
                         </tr>
                       );

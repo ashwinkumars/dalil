@@ -5,6 +5,8 @@ import { useSearchParams } from "next/navigation";
 import { Search, X } from "lucide-react";
 import type { EmirateId, Level, Mode, SubjectId, University } from "@/data/types";
 import { kindOf, kinds } from "@/lib/kind";
+import { gulf, cOf, nationallyLicensed } from "@/data/countries-gcc";
+import type { CountryId, Gender } from "@/data/types";
 import { UniCard, type CardDict } from "./ui";
 import type { Locale } from "@/i18n/config";
 import { fmt } from "@/i18n/format";
@@ -24,16 +26,27 @@ export function Directory({
   lang: Locale;
   unis: University[];
   d: Labels;
-  initial?: { emirate?: EmirateId; level?: Level; subject?: SubjectId; mode?: Mode };
+  initial?: { emirate?: EmirateId; level?: Level; subject?: SubjectId; mode?: Mode; country?: CountryId };
 }) {
   const sp = useSearchParams();
+  const countryLabel = (id: string) => {
+    try {
+      return new Intl.DisplayNames([lang === "zh" ? "zh-Hans" : lang], { type: "region" }).of(id) ?? id;
+    } catch {
+      return id;
+    }
+  };
   const [q, setQ] = useState(sp?.get("q") ?? "");
-  const [emirate, setEmirate] = useState<string>(initial?.emirate ?? "");
+  const [emirate, setEmirate] = useState<string>(initial?.emirate ?? sp?.get("region") ?? "");
   const [level, setLevel] = useState<string>(initial?.level ?? sp?.get("level") ?? "");
   const [subject, setSubject] = useState<string>(initial?.subject ?? sp?.get("subject") ?? "");
   const [type, setType] = useState<string>(sp?.get("kind") ?? "");
   const [mode, setMode] = useState<string>(initial?.mode ?? "");
   const [federal, setFederal] = useState(false);
+  const [country, setCountry] = useState<string>(initial?.country ?? sp?.get("country") ?? "");
+  const [gender, setGender] = useState<string>(sp?.get("gender") ?? "");
+  const [shown, setShown] = useState(60);
+  const regionOpts = (country ? gulf.filter((g) => g.id === country) : gulf).flatMap((g) => g.regions);
 
   const list = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -42,17 +55,19 @@ export function Directory({
         const hay = `${u.name} ${u.shortName ?? ""} ${u.city} ${u.area ?? ""} ${u.subjects.map((s) => d.subjects[s]).join(" ")}`.toLowerCase();
         if (!hay.includes(needle)) return false;
       }
+      if (country && cOf(u) !== country) return false;
+      if (gender && u.gender !== (gender as Gender) && !(gender === "women" && u.gender === "separate") && !(gender === "men" && u.gender === "separate")) return false;
       if (emirate && u.emirate !== emirate) return false;
       if (level && !u.levels.includes(level as Level)) return false;
       if (subject && !u.subjects.includes(subject as SubjectId)) return false;
       if (type && kindOf(u) !== type) return false;
       if (mode && !u.modes.includes(mode as Mode)) return false;
-      if (federal && !u.regulators.mohesr) return false;
+      if (federal && !nationallyLicensed(u)) return false;
       return true;
     });
-  }, [unis, q, emirate, level, subject, type, mode, federal, d.subjects]);
+  }, [unis, q, country, gender, emirate, level, subject, type, mode, federal, d.subjects]);
 
-  const active = [emirate, level, subject, type, mode].filter(Boolean).length + (federal ? 1 : 0) + (q ? 1 : 0);
+  const active = [country, gender, emirate, level, subject, type, mode].filter(Boolean).length + (federal ? 1 : 0) + (q ? 1 : 0);
   const sel = "h-11 w-44 shrink-0 rounded-xl border border-night/15 bg-white px-3 text-sm sm:w-auto sm:min-w-0";
 
   return (
@@ -69,13 +84,21 @@ export function Directory({
             type="search"
           />
         </label>
-        <div className="no-scrollbar -mx-3 mt-3 flex gap-2 overflow-x-auto px-3 sm:mx-0 sm:grid sm:grid-cols-3 sm:px-0 lg:grid-cols-6">
-          <select aria-label={d.filterLabels.emirate} className={sel} value={emirate} onChange={(e) => setEmirate(e.target.value)}>
-            <option value="">{d.filterLabels.emirate}: {d.common.all}</option>
-            {(Object.keys(d.emirates) as EmirateId[]).map((k) => (
-              <option key={k} value={k}>{d.emirates[k]}</option>
+        <div className="no-scrollbar -mx-3 mt-3 flex gap-2 overflow-x-auto px-3 sm:mx-0 sm:grid sm:grid-cols-3 sm:px-0 lg:grid-cols-4 xl:grid-cols-5">
+          <select aria-label={d.v4.country} className={sel} value={country} onChange={(e) => { setCountry(e.target.value); setEmirate(""); }}>
+            <option value="">{d.v4.all_countries}</option>
+            {gulf.map((g) => (
+              <option key={g.id} value={g.id}>{g.emoji} {countryLabel(g.id)}</option>
             ))}
           </select>
+          {regionOpts.length > 1 ? (
+            <select aria-label={d.filterLabels.emirate} className={sel} value={emirate} onChange={(e) => setEmirate(e.target.value)}>
+              <option value="">{d.filterLabels.emirate}: {d.common.all}</option>
+              {regionOpts.filter((r) => unis.some((u) => u.emirate === r)).map((k) => (
+                <option key={k} value={k}>{d.emirates[k]}</option>
+              ))}
+            </select>
+          ) : null}
           <select aria-label={d.filterLabels.level} className={sel} value={level} onChange={(e) => setLevel(e.target.value)}>
             <option value="">{d.filterLabels.level}: {d.common.all}</option>
             {(Object.keys(d.levels) as Level[]).map((k) => (
@@ -93,6 +116,12 @@ export function Directory({
             {kinds.map((k) => (
               <option key={k} value={k}>{d.v2[`kind_${k}`]}</option>
             ))}
+          </select>
+          <select aria-label={d.v4.gender} className={sel} value={gender} onChange={(e) => setGender(e.target.value)}>
+            <option value="">{d.v4.gender}: {d.v4.gender_any}</option>
+            <option value="coed">{d.v4.gender_coed}</option>
+            <option value="women">{d.v4.gender_women}</option>
+            <option value="men">{d.v4.gender_men}</option>
           </select>
           <select aria-label={d.filterLabels.mode} className={sel} value={mode} onChange={(e) => setMode(e.target.value)}>
             <option value="">{d.filterLabels.mode}: {d.common.all}</option>
@@ -116,7 +145,7 @@ export function Directory({
             type="button"
             className="inline-flex items-center gap-1 text-sm font-medium text-sun-dark"
             onClick={() => {
-              setQ(""); setEmirate(""); setLevel(""); setSubject(""); setType(""); setMode(""); setFederal(false);
+              setQ(""); setCountry(""); setGender(""); setEmirate(""); setLevel(""); setSubject(""); setType(""); setMode(""); setFederal(false);
             }}
           >
             <X className="size-4" aria-hidden /> {d.common.clear}
@@ -128,13 +157,20 @@ export function Directory({
         <p className="card mt-4 p-6 text-muted">{d.common.noResults}</p>
       ) : (
         <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {list.map((u) => (
+          {list.slice(0, shown).map((u) => (
             <li key={u.slug}>
               <UniCard u={u} lang={lang} d={d} />
             </li>
           ))}
         </ul>
       )}
+      {list.length > shown ? (
+        <div className="mt-8 text-center">
+          <button type="button" onClick={() => setShown((n) => n + 60)} className="btn-pop inline-flex h-12 items-center rounded-2xl bg-white px-6 font-bold">
+            {d.v4.show_more} ({list.length - shown})
+          </button>
+        </div>
+      ) : null}
     </div>
   );
 }

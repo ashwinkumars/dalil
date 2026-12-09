@@ -14,6 +14,7 @@ export function Header({ lang, d }: { lang: Locale; d: Dict }) {
   const p = (s: string) => `/${lang}${s}`;
   const primary = [
     { href: p("/universities"), label: d.nav.universities },
+    { href: p("/countries"), label: d.v4.nav_countries },
     { href: p("/virtual-tours"), label: d.v3.nav_tours },
     { href: p("/scholarships"), label: d.v3.nav_scholarships },
     { href: p("/careers"), label: d.v3.nav_careers },
@@ -73,6 +74,7 @@ export function Footer({ lang, d }: { lang: Locale; d: Dict }) {
         </div>
         <FooterCol title={d.footer.tools}>
           <FLink href={p("/match")}>{d.nav.match}</FLink>
+          <FLink href={p("/countries")}>{d.v4.nav_countries}</FLink>
           <FLink href={p("/virtual-tours")}>{d.v3.nav_tours}</FLink>
           <FLink href={p("/scholarships")}>{d.v3.nav_scholarships}</FLink>
           <FLink href={p("/careers")}>{d.v3.nav_careers}</FLink>
