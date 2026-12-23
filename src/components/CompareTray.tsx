@@ -23,6 +23,9 @@ function write(v: string[]) {
   window.dispatchEvent(new Event(EVT));
 }
 
+/** Replace the comparison list, e.g. with the top three matches */
+export const setCompare = (slugs: string[]) => write(slugs.slice(0, MAX));
+
 let cache = "[]";
 function subscribe(cb: () => void) {
   window.addEventListener(EVT, cb);
@@ -62,7 +65,7 @@ export function CompareButton({ slug, label, small = false }: { slug: string; la
       }}
       aria-pressed={on}
       className={`relative z-10 inline-flex items-center gap-1.5 rounded-full border font-medium transition ${
-        small ? "h-9 px-3 text-xs" : "h-11 px-4 text-sm"
+        small ? "h-10 px-3.5 text-sm" : "h-11 px-4 text-sm"
       } ${on ? "border-palm bg-palm-soft text-palm" : "border-night/15 bg-white text-night hover:border-night/30"}`}
     >
       {on ? <Check className="size-4" aria-hidden /> : <Plus className="size-4" aria-hidden />}
@@ -77,7 +80,7 @@ export function CompareTray({ lang, labels }: { lang: string; labels: { compare:
   useEffect(() => setMounted(true), []);
   if (!mounted || list.length === 0) return null;
   return (
-    <div className="no-print fixed inset-x-0 bottom-0 z-30 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+    <div className="no-print fixed inset-x-0 bottom-0 z-30 hidden px-3 md:block pb-[max(0.75rem,env(safe-area-inset-bottom))]">
       <div className="mx-auto flex max-w-md items-center gap-2 rounded-2xl bg-night p-2 ps-4 text-white shadow-[var(--shadow-lift)] sm:me-24">
         <Scale className="size-5 shrink-0 text-gold" aria-hidden />
         <span className="flex-1 truncate text-sm">{list.length} / 3</span>

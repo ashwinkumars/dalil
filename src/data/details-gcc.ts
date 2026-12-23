@@ -9789,7 +9789,7 @@ export const detailsGcc: Record<string, UniDetails> = {
    },
    {
     "q": "How do international applicants apply?",
-    "a": "KSU directs external scholarship applicants to submit applications through the External Scholarships Portal at studyinsaudi.moe.gov.sa. Internal scholarship applicants residing in Saudi Arabia are directed to the same portal, where the admission timeline is provided."
+    "a": "KSU directs external scholarship applicants to submit applications through the External Scholarships Portal at studyinsaudi.sa. Internal scholarship applicants residing in Saudi Arabia are directed to the same portal, where the admission timeline is provided."
    },
    {
     "q": "Does KSU teach Arabic to international students?",
@@ -10456,7 +10456,7 @@ export const detailsGcc: Record<string, UniDetails> = {
     "name": "External scholarships",
     "value": "healthcare; monthly allowance; university housing; equal benefits to Saudi students; annual travel tickets subject to regulations",
     "eligibility": "International students outside Saudi Arabia; undergraduate applicants aged 17–25 and meeting listed requirements",
-    "url": "https://studyinsaudi.moe.gov.sa/"
+    "url": "https://studyinsaudi.sa/"
    },
    {
     "name": "Internal scholarships",
@@ -10475,7 +10475,7 @@ export const detailsGcc: Record<string, UniDetails> = {
    },
    {
     "q": "How do applicants apply for an external scholarship?",
-    "a": "Applicants from outside Saudi Arabia may apply through the official Study in Saudi Arabia portal. The university identifies that portal as https://studyinsaudi.moe.gov.sa/."
+    "a": "Applicants from outside Saudi Arabia may apply through the official Study in Saudi Arabia portal. The university identifies that portal as https://studyinsaudi.sa/."
    },
    {
     "q": "What are key external scholarship requirements?",

@@ -95,7 +95,7 @@ export default async function StudyPage({ params }: PageProps<"/[lang]/study/[co
       </PageHeader>
 
       <Container className="py-8 sm:py-12">
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {list.map((u) => (
             <li key={u.slug}>
               <UniCard u={u} lang={lang} d={d} />
@@ -118,7 +118,7 @@ export default async function StudyPage({ params }: PageProps<"/[lang]/study/[co
           </div>
         </section>
 
-        <nav className="mt-12 grid gap-8 lg:grid-cols-2" aria-label={v.other_subjects}>
+        <nav className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2" aria-label={v.other_subjects}>
           {otherCountries.length ? (
             <div>
               <h2 className="font-display text-xl font-extrabold">{fmt(v.other_countries, vars)}</h2>

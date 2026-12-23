@@ -14,7 +14,6 @@ export function deckLabels(v2: {
   sw_no: string;
   sw_progress: string;
   deckHint: string;
-  deck_recognition: string;
   deck_brand: string;
   deck_cost: string;
   deck_housing: string;
@@ -30,7 +29,6 @@ export function deckLabels(v2: {
     progress: v2.sw_progress,
     hint: v2.deckHint,
     cards: {
-      recognition: v2.deck_recognition,
       brand: v2.deck_brand,
       cost: v2.deck_cost,
       housing: v2.deck_housing,

@@ -67,14 +67,14 @@ export function MediaWall({ items, labels, uniName }: { items: MediaItem[]; labe
   return (
     <div className="grid gap-5">
       {yt.length ? (
-        <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
           {yt.map((it) => (
             <YouTubeCard key={it.url} item={it} labels={labels} uniName={uniName} />
           ))}
         </div>
       ) : null}
       {social.length ? (
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {social.map((it) => {
             if (it.platform === "instagram") {
               const p = instagramPath(it.url);

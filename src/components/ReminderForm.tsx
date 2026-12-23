@@ -14,7 +14,7 @@ export function ReminderForm({ lang, months, labels }: { lang: string; months: s
     );
   return (
     <form
-      className="grid gap-3 sm:grid-cols-[1fr_auto_auto]"
+      className="grid grid-cols-1 gap-3 sm:grid-cols-[1fr_auto_auto]"
       onSubmit={async (e) => {
         e.preventDefault();
         const fd = new FormData(e.currentTarget);

@@ -89,7 +89,7 @@ export default async function EmiratePage({ params }: PageProps<"/[lang]/emirate
       ) : null}
       <Container>
         <SectionTitle title={fmt(d.emirate.unis, { emirate: name })} sub={fmt(d.common.results, { n: list.length })} />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {list.map((u) => <UniCard key={u.slug} u={u} lang={lang} d={d} />)}
         </div>
         <p className="mt-6 text-xs text-muted">{d.cost.assumptions}</p>

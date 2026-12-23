@@ -62,8 +62,56 @@ export interface Program {
   feeAED?: number;
 }
 
+/** One published admission window. Dates are ISO (YYYY-MM-DD) and only present when the university publishes them. */
+export interface AdmissionWindow {
+  /** Label as published, e.g. "Fall 2027" */
+  term: string;
+  /** Month classes start, 1–12 */
+  month: number;
+  year?: number;
+  levels?: Level[];
+  /** Programme or college this window is for; omit = all programmes */
+  programs?: string;
+  opens?: string;
+  closes?: string;
+  starts?: string;
+}
+
+export interface Admissions {
+  windows: AdmissionWindow[];
+  /** Official page the dates come from */
+  url?: string;
+}
+
+/** Published entry thresholds (minimums, usually for bachelor's entry) */
+export interface EntryReq {
+  /** Minimum school average, % */
+  grade?: number;
+  /** Minimum IELTS Academic overall */
+  ielts?: number;
+}
+
+/** Light display data attached to every university so client bundles never import the full media/rankings files */
+export interface CardData {
+  logo?: string;
+  hero?: string;
+  tour?: boolean;
+  videos?: number;
+  rank?: { t: "qsWorld" | "theWorld" | "qsArab" | "theArab"; r: string };
+  /** Best numeric world rank for sorting and scoring */
+  rankN?: number;
+  schol?: number;
+}
+
 export interface University {
   slug: string;
+  card?: CardData;
+  /** Months (1–12) in which new students start, normalised */
+  startMonths?: number[];
+  admissions?: Admissions;
+  req?: EntryReq;
+  /** Programme names only, for search in client bundles */
+  progNames?: string[];
   name: string;
   shortName?: string;
   nameAr?: string;

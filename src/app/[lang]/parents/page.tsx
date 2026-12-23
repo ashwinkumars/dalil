@@ -4,7 +4,10 @@ import { CheckSquare, FileText, ArrowRight, ShieldCheck, Phone } from "lucide-re
 import { htmlLang } from "@/i18n/config";
 import { ctx } from "@/lib/page";
 import { pageMeta } from "@/lib/seo";
-import { keyFacts } from "@/data/facts";
+import { fmt } from "@/i18n/format";
+import { gulf, cOf } from "@/data/countries-gcc";
+import { parentInfo } from "@/data/parents-gulf";
+import { universities } from "@/data/universities";
 import { countries, countryName, flag } from "@/data/countries";
 import { PageHeader } from "@/components/PageHeader";
 import { Container, JsonLd, PrimaryLink, SectionTitle } from "@/components/ui";
@@ -68,14 +71,31 @@ export default async function ParentsPage({ params }: PageProps<"/[lang]/parents
         </div>
       </PageHeader>
 
+      {/* BY COUNTRY */}
+      <section className="border-b-2 border-night bg-gold py-8 sm:py-12">
+        <Container>
+          <SectionTitle title={d.v5.p_pick} sub={d.v5.p_pickSub} />
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {gulf.map((x) => (
+              <li key={x.id}>
+                <Link href={p(`/parents/${x.slug}`)} className={`card flex h-full items-center justify-between gap-3 p-4 font-display text-xl font-extrabold ${x.tone}`}>
+                  <span>{x.emoji} {countryName(x.id, htmlLang[lang])}<span className="block text-sm font-semibold opacity-90">🚨 <span dir="ltr">{parentInfo[x.id].emergency[0].n}</span> · 🎓 {fmt(d.v5.j_unis, { n: universities.filter((u) => cOf(u) === x.id).length })}</span></span>
+                  <ArrowRight className="flip-rtl size-5 shrink-0" aria-hidden />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
       {/* GOALS */}
-      <section className="py-12 sm:py-16">
+      <section className="py-8 sm:py-14">
         <Container>
           <span className="sticker tilt-l bg-gold">{g.kicker}</span>
           <div className="mt-4">
             <SectionTitle title={g.goalsTitle} sub={g.goalsSub} />
           </div>
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {g.goals.map((x, i) => (
               <li key={i} className={`card p-5 ${["bg-gold", "bg-white", "bg-palm-soft", "bg-sun-soft", "bg-electric-soft", "bg-white"][i]}`}>
                 <span className="text-4xl" aria-hidden>{x.emoji}</span>
@@ -92,7 +112,7 @@ export default async function ParentsPage({ params }: PageProps<"/[lang]/parents
         <Container>
           <h2 className="font-display text-3xl font-extrabold leading-tight sm:text-5xl">{g.challengesTitle}</h2>
           <p className="mt-3 max-w-2xl text-lg text-sand-200">{g.challengesSub}</p>
-          <div className="mt-10 grid gap-6 lg:grid-cols-2">
+          <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
             {g.challenges.map((c, i) => (
               <article key={i} className={`card p-5 text-night sm:p-6 ${TONES[i]}`}>
                 <div className="flex items-start gap-3">
@@ -127,7 +147,7 @@ export default async function ParentsPage({ params }: PageProps<"/[lang]/parents
       </section>
 
       {/* DISTANCE + TIMELINE */}
-      <Container className="grid grid-cols-1 gap-8 py-12 sm:py-16 lg:grid-cols-2">
+      <Container className="grid grid-cols-1 gap-8 py-8 sm:py-14 lg:grid-cols-2">
         <section>
           <h2 className="font-display text-3xl font-extrabold">✈️ {g.distanceTitle}</h2>
           <p className="mt-2 text-muted">{g.distanceSub}</p>
@@ -233,24 +253,16 @@ export default async function ParentsPage({ params }: PageProps<"/[lang]/parents
               <Phone className="size-5 text-risk" aria-hidden /> {g.emergencyTitle}
             </h2>
             <ul className="mt-3 space-y-2 font-semibold">
-              {g.emergency.map((x) => (
-                <li key={x}>{x}</li>
+              {gulf.map((x) => (
+                <li key={x.id}>
+                  <Link href={p(`/parents/${x.slug}`)} className="flex min-h-9 items-center justify-between hover:underline">
+                    <span>{x.emoji} {countryName(x.id, htmlLang[lang])}</span>
+                    <span dir="ltr">{parentInfo[x.id].emergency.slice(0, 3).map((e) => e.n).join(" / ")}</span>
+                  </Link>
+                </li>
               ))}
             </ul>
           </div>
-          <p className="text-xs text-muted">
-            <a href={keyFacts.safestCities.source} target="_blank" rel="noopener nofollow" className="underline">
-              u.ae
-            </a>{" "}
-            ·{" "}
-            <a href={keyFacts.studentVisa.source} target="_blank" rel="noopener nofollow" className="underline">
-              u.ae student visa
-            </a>{" "}
-            ·{" "}
-            <a href={keyFacts.goldenVisaTopGraduates.source} target="_blank" rel="noopener nofollow" className="underline">
-              Golden Visa
-            </a>
-          </p>
         </aside>
       </Container>
     </>

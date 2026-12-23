@@ -17,22 +17,29 @@ export function pageMeta(opts: {
   description: string;
   siteName: string;
   noindex?: boolean;
+  /** The route has its own opengraph-image file */
+  ownImage?: boolean;
 }): Metadata {
   const url = `${siteUrl}/${opts.lang}${opts.path}`;
+  // One brand mention, and only when the whole title still fits in a search result.
+  const base = opts.title.replace(new RegExp(`\\s*[|·]\\s*${opts.siteName}$`), "");
+  const title = base.includes(opts.siteName) || base.length > 56 ? base : `${base} | ${opts.siteName}`;
+  const image = opts.ownImage ? {} : { images: [{ url: `${siteUrl}/${opts.lang}/opengraph-image`, width: 1200, height: 630 }] };
   return {
-    title: opts.title,
+    title: { absolute: title },
     description: opts.description,
     alternates: alternates(opts.lang, opts.path),
     robots: opts.noindex ? { index: false, follow: true } : undefined,
     openGraph: {
       type: "website",
       url,
-      title: opts.title,
+      title: base,
       description: opts.description,
+      ...image,
       siteName: opts.siteName,
       locale: ogLocale[opts.lang],
       alternateLocale: locales.filter((l) => l !== opts.lang).map((l) => ogLocale[l]),
     },
-    twitter: { card: "summary_large_image", title: opts.title, description: opts.description },
+    twitter: { card: "summary_large_image", title: base, description: opts.description, ...image },
   };
 }

@@ -38,6 +38,84 @@ export async function ensureSchema() {
       universities TEXT[],
       sent_at TIMESTAMPTZ
     )`;
-  })();
+    // Application manager. `data`, `snapshot`, `body` and document bytes are encrypted before they get here.
+    await db`CREATE TABLE IF NOT EXISTS app_profiles (
+      id UUID PRIMARY KEY,
+      user_id TEXT NOT NULL,
+      label TEXT NOT NULL,
+      data TEXT,
+      progress INT NOT NULL DEFAULT 0,
+      created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+    )`;
+    await db`CREATE INDEX IF NOT EXISTS app_profiles_user_idx ON app_profiles (user_id)`;
+    await db`CREATE TABLE IF NOT EXISTS app_shares (
+      profile_id UUID NOT NULL REFERENCES app_profiles(id) ON DELETE CASCADE,
+      email TEXT NOT NULL,
+      created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      PRIMARY KEY (profile_id, email)
+    )`;
+    await db`CREATE INDEX IF NOT EXISTS app_shares_email_idx ON app_shares (email)`;
+    await db`CREATE TABLE IF NOT EXISTS app_docs (
+      id UUID PRIMARY KEY,
+      profile_id UUID NOT NULL REFERENCES app_profiles(id) ON DELETE CASCADE,
+      kind TEXT NOT NULL,
+      name TEXT NOT NULL,
+      mime TEXT NOT NULL,
+      size INT NOT NULL,
+      bytes BYTEA NOT NULL,
+      created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+    )`;
+    await db`CREATE INDEX IF NOT EXISTS app_docs_profile_idx ON app_docs (profile_id)`;
+    await db`CREATE TABLE IF NOT EXISTS app_targets (
+      id UUID PRIMARY KEY,
+      profile_id UUID NOT NULL REFERENCES app_profiles(id) ON DELETE CASCADE,
+      uni_slug TEXT NOT NULL,
+      programme TEXT NOT NULL,
+      route TEXT,
+      status TEXT,
+      snapshot TEXT,
+      doc_ids UUID[] NOT NULL DEFAULT '{}',
+      consent_at TIMESTAMPTZ,
+      sent_at TIMESTAMPTZ,
+      created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      UNIQUE (profile_id, uni_slug, programme)
+    )`;
+    await db`CREATE INDEX IF NOT EXISTS app_targets_uni_idx ON app_targets (uni_slug, sent_at DESC)`;
+    await db`CREATE TABLE IF NOT EXISTS app_events (
+      id BIGSERIAL PRIMARY KEY,
+      target_id UUID NOT NULL REFERENCES app_targets(id) ON DELETE CASCADE,
+      at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      actor TEXT NOT NULL,
+      status TEXT,
+      body TEXT
+    )`;
+    await db`CREATE INDEX IF NOT EXISTS app_events_target_idx ON app_events (target_id, at)`;
+    await db`CREATE TABLE IF NOT EXISTS uni_members (
+      id UUID PRIMARY KEY,
+      user_id TEXT NOT NULL,
+      email TEXT NOT NULL,
+      name TEXT NOT NULL,
+      job TEXT,
+      uni_slug TEXT NOT NULL,
+      status TEXT NOT NULL DEFAULT 'pending',
+      created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      decided_at TIMESTAMPTZ,
+      decided_by TEXT,
+      UNIQUE (user_id, uni_slug)
+    )`;
+    await db`CREATE INDEX IF NOT EXISTS uni_members_uni_idx ON uni_members (uni_slug, status)`;
+    await db`CREATE TABLE IF NOT EXISTS app_audit (
+      id BIGSERIAL PRIMARY KEY,
+      at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      user_id TEXT NOT NULL,
+      action TEXT NOT NULL,
+      ref TEXT
+    )`;
+  })().catch((e) => {
+    ready = null;
+    throw e;
+  });
   return ready;
 }

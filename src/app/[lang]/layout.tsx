@@ -6,6 +6,7 @@ import { hasLocale, htmlLang, isRtl, locales, type Locale } from "@/i18n/config"
 import { getDictionary } from "@/i18n/dictionaries";
 import { Header, Footer, WhatsAppFab } from "@/components/SiteChrome";
 import { CompareTray } from "@/components/CompareTray";
+import { BottomNav } from "@/components/BottomNav";
 import { siteUrl } from "@/lib/site";
 import { alternates } from "@/lib/seo";
 
@@ -27,6 +28,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     alternates: alternates(lang, ""),
     formatDetection: { telephone: false },
     icons: { icon: "/icon.svg" },
+    verification: { google: process.env.GOOGLE_SITE_VERIFICATION, other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined },
   };
 }
 
@@ -54,6 +56,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         </main>
         <Footer lang={lang} d={d} />
         <CompareTray lang={lang as Locale} labels={{ compare: d.common.compareN, clear: d.common.clear }} />
+        <BottomNav lang={lang} labels={{ match: d.r2.navShort, unis: d.nav.universities, countries: d.v4.nav_countries, compare: d.common.compare, menu: d.nav.menu }} />
         <WhatsAppFab text={`${d.meta.siteName}: `} label={d.common.whatsappUs} />
       </body>
     </html>

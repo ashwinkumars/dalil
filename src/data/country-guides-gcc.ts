@@ -91,7 +91,7 @@ export const gccGuides: Partial<Record<CountryId, CountryGuide>> = {
    "shared": "KWD 115–175 per month (room in a shared 3-bed flat)",
    "studio": "KWD 180–350 per month",
    "transport": "KWD 15 per month",
-   "insurance": "About KWD 50 a year"
+   "insurance": "KWD 100 a year (raised from KWD 50 in December 2025)"
   },
   "safety": "Kuwait ranked joint 59th in the 2025 Global Peace Index (score 1.642), a measure of peacefulness rather than crime alone.",
   "economy": {

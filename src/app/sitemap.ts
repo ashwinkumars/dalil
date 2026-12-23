@@ -6,26 +6,39 @@ import { emirates } from "@/data/emirates";
 import { hubCountries } from "@/data/countries";
 import { gulf } from "@/data/countries-gcc";
 import { studyCombos } from "@/lib/study";
+import { pairs } from "@/lib/versus";
+import { loans } from "@/data/loans";
+import { countries } from "@/data/countries";
+import { DATA_CHECKED } from "@/data/updated";
 
 const SUBJECTS = ["business", "engineering", "computing", "health", "medicine", "law", "design", "media", "hospitality", "education", "science", "humanities", "architecture", "aviation"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const now = new Date(DATA_CHECKED);
   const paths: { path: string; priority: number; freq: "weekly" | "monthly" }[] = [
     { path: "", priority: 1, freq: "weekly" },
     { path: "/match", priority: 0.9, freq: "monthly" },
     { path: "/universities", priority: 0.9, freq: "weekly" },
-    { path: "/recognition", priority: 0.9, freq: "monthly" },
     { path: "/cost-calculator", priority: 0.8, freq: "monthly" },
     { path: "/parents", priority: 0.8, freq: "monthly" },
-    { path: "/professionals", priority: 0.8, freq: "monthly" },
     { path: "/deadlines", priority: 0.7, freq: "weekly" },
     { path: "/virtual-tours", priority: 0.8, freq: "weekly" },
     { path: "/scholarships", priority: 0.8, freq: "weekly" },
     { path: "/careers", priority: 0.8, freq: "monthly" },
     { path: "/countries", priority: 0.9, freq: "monthly" },
     ...gulf.map((g) => ({ path: `/countries/${g.slug}`, priority: 0.9, freq: "monthly" as const })),
+    { path: "/compare", priority: 0.7, freq: "monthly" },
+    ...gulf.map((g) => ({ path: `/careers/${g.slug}`, priority: 0.8, freq: "monthly" as const })),
+    ...gulf.map((g) => ({ path: `/parents/${g.slug}`, priority: 0.8, freq: "monthly" as const })),
     ...studyCombos().map((c) => ({ path: `/study/${c.country.slug}/${c.subject}`, priority: 0.8, freq: "monthly" as const })),
+    { path: "/apply", priority: 0.9, freq: "monthly" },
+    { path: "/checklist", priority: 0.8, freq: "monthly" },
+    { path: "/student-loans", priority: 0.8, freq: "monthly" },
+    { path: "/employer-sponsorship", priority: 0.7, freq: "monthly" },
+    { path: "/privacy", priority: 0.2, freq: "monthly" },
+    ...loans.map((l) => ({ path: `/student-loans/${countries.find((c) => c.iso === l.iso)!.slug}`, priority: 0.8, freq: "monthly" as const })),
+    ...gulf.flatMap((g) => [`/scholarships/${g.slug}`, `/cost/${g.slug}`].map((path) => ({ path, priority: 0.8, freq: "monthly" as const }))),
+    ...pairs().map((x) => ({ path: `/compare/${x.slug}`, priority: 0.7, freq: "monthly" as const })),
     { path: "/about", priority: 0.4, freq: "monthly" },
     { path: "/contact", priority: 0.4, freq: "monthly" },
     ...universities.map((u) => ({ path: `/universities/${u.slug}`, priority: 0.8, freq: "monthly" as const })),

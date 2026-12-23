@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Dalil — your honest guide to UAE universities";
+export const alt = "Dalil, your honest guide to universities in the Gulf";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -29,8 +29,8 @@ export default async function OG() {
           <div style={{ fontSize: 56, fontWeight: 700 }}>Dalil</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 66, fontWeight: 700, lineHeight: 1.1, maxWidth: 950 }}>Find the UAE university that&apos;s right for you — and know why.</div>
-          <div style={{ marginTop: 24, fontSize: 30, color: "#FFC21A" }}>All 7 emirates · Degree recognition · Real costs · 7 languages</div>
+          <div style={{ fontSize: 66, fontWeight: 700, lineHeight: 1.1, maxWidth: 950 }}>Find, compare and apply to universities across the Gulf.</div>
+          <div style={{ marginTop: 24, fontSize: 30, color: "#FFC21A" }}>UAE · Saudi Arabia · Qatar · Oman · Bahrain · Kuwait</div>
         </div>
         <div style={{ display: "flex", height: 10, width: 260, background: "#FF4F7B", borderRadius: 10 }} />
       </div>

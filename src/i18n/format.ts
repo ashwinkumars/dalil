@@ -1,6 +1,9 @@
 /** Replace {placeholders} in a template string. */
 export function fmt(template: string, vars: Record<string, string | number> = {}): string {
-  return template.replace(/\{(\w+)\}/g, (_, k) => (k in vars ? String(vars[k]) : `{${k}}`));
+  return template
+    .replace(/\{(\w+)\}/g, (_, k) => (k in vars ? String(vars[k]) : `{${k}}`))
+    // English only: "in UAE" reads as "in the UAE"
+    .replace(/\b(in|to|of|for|from|with|across|outside|leaving|Why|than) (UAE|UK|USA)\b/g, "$1 the $2");
 }
 
 export function money(amount: number, currency: string, intl: string, compact = false): string {

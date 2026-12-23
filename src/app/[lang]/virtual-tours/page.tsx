@@ -3,7 +3,9 @@ import { ctx } from "@/lib/page";
 import { pageMeta } from "@/lib/seo";
 import { fmt } from "@/i18n/format";
 import { universities } from "@/data/universities";
-import { emirates } from "@/data/emirates";
+import { cOf } from "@/data/countries-gcc";
+import { filterLabels } from "@/lib/filter-labels";
+import { htmlLang } from "@/i18n/config";
 import { media } from "@/data/media";
 import { kindOf } from "@/lib/kind";
 import { PageHeader } from "@/components/PageHeader";
@@ -11,13 +13,12 @@ import { Container, JsonLd, badgeText } from "@/components/ui";
 import { ToursGrid, type TourCard } from "@/components/ToursGrid";
 import { siteUrl } from "@/lib/site";
 
-function tourCards(d: Awaited<ReturnType<typeof ctx>>["d"]): TourCard[] {
+const ORDER = { campus_tour: 0, student_testimonial: 1, alumni_story: 2, overview: 3 } as const;
+
+function tourCards(): TourCard[] {
   return universities
     .map((u) => {
       const m = media[u.slug];
-      const yt = m?.items?.filter((i) => i.platform === "youtube") ?? [];
-      const video = yt.find((i) => i.kind === "campus_tour") ?? yt.find((i) => i.kind === "student_testimonial") ?? yt[0];
-      const k = kindOf(u);
       return {
         slug: u.slug,
         name: u.name,
@@ -25,27 +26,32 @@ function tourCards(d: Awaited<ReturnType<typeof ctx>>["d"]): TourCard[] {
         website: u.website,
         logo: m?.logo,
         hero: m?.hero,
-        emirate: u.emirate,
-        emirateLabel: d.emirates[u.emirate],
-        kind: k,
-        kindLabel: d.v2[`kind_${k}`],
+        country: cOf(u),
+        region: u.emirate,
+        city: u.city,
+        kind: kindOf(u),
+        subjects: u.subjects,
         tour: m?.tour,
-        video: video ? { url: video.url, title: video.title } : undefined,
+        videos: (m?.items ?? [])
+          .filter((i) => i.platform === "youtube")
+          .sort((a, b) => ORDER[a.kind] - ORDER[b.kind])
+          .slice(0, 3)
+          .map((i) => ({ url: i.url, title: i.title, kind: i.kind })),
       } satisfies TourCard;
     })
-    .filter((c) => c.tour || c.video)
-    .sort((a, b) => Number(!!b.tour) - Number(!!a.tour) || Number(!!b.video) - Number(!!a.video));
+    .filter((c) => c.tour || c.videos.length)
+    .sort((a, b) => Number(!!b.tour) - Number(!!a.tour) || b.videos.length - a.videos.length || a.name.localeCompare(b.name));
 }
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/virtual-tours">): Promise<Metadata> {
   const { lang, d } = await ctx(params);
-  const n = tourCards(d).length;
+  const n = tourCards().length;
   return pageMeta({ lang, path: "/virtual-tours", title: `${d.v3.nav_tours} | ${d.meta.siteName}`, description: fmt(d.v3.tours_sub, { n }), siteName: d.meta.siteName });
 }
 
 export default async function ToursPage({ params }: PageProps<"/[lang]/virtual-tours">) {
   const { lang, d } = await ctx(params);
-  const cards = tourCards(d);
+  const cards = tourCards();
   const v = d.v3;
   return (
     <>
@@ -65,12 +71,13 @@ export default async function ToursPage({ params }: PageProps<"/[lang]/virtual-t
         title={v.tours_title}
         intro={fmt(v.tours_sub, { n: cards.length })}
       />
-      <Container className="py-8 sm:py-12">
+      <Container className="py-5 sm:py-12">
         <ToursGrid
           lang={lang}
+          intl={htmlLang[lang]}
           cards={cards}
-          emirates={emirates.map((e) => [e.id, d.emirates[e.id]] as [string, string]).filter(([id]) => cards.some((c) => c.emirate === id))}
-          labels={{ all: v.tours_all, t360: v.tours_360, tVideo: v.tours_video, type: v.tours_type, start: v.tours_start, watch: v.tours_watch, empty: v.tours_empty, close: d.nav.close, emirate: d.filters.emirate }}
+          fl={filterLabels(d, d.v5.t_search)}
+          d={{ v5: d.v5, v3: v, v2: d.v2, emirates: d.emirates, subjects: d.subjects, more: d.v4.show_more, region: d.filters.emirate, subject: d.filters.subject, close: d.nav.close }}
         />
         <p className="mt-8 text-sm text-muted">{v.tours_note}</p>
       </Container>

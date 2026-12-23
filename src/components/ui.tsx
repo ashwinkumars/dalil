@@ -8,8 +8,6 @@ import { fmt, money } from "@/i18n/format";
 import { CompareButton } from "./CompareTray";
 import { siteUrl } from "@/lib/site";
 import { UniLogo } from "./UniLogo";
-import { media } from "@/data/media";
-import { rankings } from "@/data/rankings";
 import { kindOf, kindStyle, type Kind } from "@/lib/kind";
 import { curOf, cOf } from "@/data/countries-gcc";
 import { countryName, flag as flagEmoji } from "@/data/countries";
@@ -47,17 +45,14 @@ export function KindSticker({ kind, label, tilt = true, className = "" }: { kind
 }
 
 /** Best headline rank for cards: QS World, then THE World, then QS Arab */
-export function headlineRank(slug: string, d: Pick<Dict, "v2">): { label: string; value: string } | null {
-  const r = rankings[slug];
+export function headlineRank(u: Pick<University, "card">, d: Pick<Dict, "v2">): { label: string; value: string } | null {
+  const r = u.card?.rank;
   if (!r) return null;
-  if (r.qsWorld) return { label: "QS " + d.v2.rankWorld, value: "#" + r.qsWorld.rank };
-  if (r.theWorld) return { label: "THE " + d.v2.rankWorld, value: "#" + r.theWorld.rank };
-  if (r.qsArab) return { label: "QS " + d.v2.rankArab, value: "#" + r.qsArab.rank };
-  if (r.theArab) return { label: "THE " + d.v2.rankArab, value: "#" + r.theArab.rank };
-  return null;
+  const label = { qsWorld: `QS ${d.v2.rankWorld}`, theWorld: `THE ${d.v2.rankWorld}`, qsArab: `QS ${d.v2.rankArab}`, theArab: `THE ${d.v2.rankArab}` }[r.t];
+  return { label, value: "#" + r.r };
 }
 
-export type CardDict = Pick<Dict, "types" | "emirates" | "levels" | "common" | "uni" | "v2" | "v4">;
+export type CardDict = Pick<Dict, "types" | "emirates" | "levels" | "common" | "uni" | "v2" | "v4" | "v5">;
 
 export function JsonLd({ data }: { data: unknown }) {
   return (
@@ -86,10 +81,10 @@ export function Breadcrumbs({ lang, items }: { lang: Locale; items: { name: stri
   };
   return (
     <nav aria-label="Breadcrumb" className="no-scrollbar overflow-x-auto">
-      <ol className="flex items-center gap-1 whitespace-nowrap text-xs text-muted">
+      <ol className="flex items-center gap-1 whitespace-nowrap text-xs text-muted [.on-color_&]:text-white">
         {items.map((it, i) => (
           <li key={i} className="flex items-center gap-1">
-            {i > 0 ? <ChevronRight className="flip-rtl size-3.5 opacity-60" aria-hidden /> : null}
+            {i > 0 ? <ChevronRight className="flip-rtl size-3.5 text-current opacity-60" aria-hidden /> : null}
             {it.href && i < items.length - 1 ? (
               <Link href={it.href} className="hover:text-night">
                 {it.name}
@@ -103,7 +98,6 @@ export function Breadcrumbs({ lang, items }: { lang: Locale; items: { name: stri
         ))}
       </ol>
       <JsonLd data={data} />
-      <span className="sr-only">{lang}</span>
     </nav>
   );
 }
@@ -182,51 +176,52 @@ export function feeLabel(u: University, lang: Locale, d: Pick<Dict, "common">): 
 export function UniCard({ u, lang, d, extra }: { u: University; lang: Locale; d: CardDict; extra?: React.ReactNode }) {
   const fee = feeLabel(u, lang, d);
   const kind = kindOf(u);
-  const rank = headlineRank(u.slug, d);
-  const m = media[u.slug];
+  const rank = headlineRank(u, d);
+  const c = u.card;
   return (
-    <article className="card group relative flex h-full flex-col p-5">
-      <div className="flex items-start justify-between gap-3">
-        <UniLogo name={u.name} logo={m?.logo} website={u.website} initials={badgeText(u)} alt={fmt(d.v2.logoAlt, { name: u.name })} />
-        <KindSticker kind={kind} label={d.v2[`kind_${kind}`]} />
+    <article className="card group relative flex h-full min-w-0 flex-col p-4 sm:p-5">
+      <div className="flex items-start gap-3">
+        <UniLogo name={u.name} logo={c?.logo} website={u.website} initials={badgeText(u)} alt={fmt(d.v2.logoAlt, { name: u.name })} />
+        <div className="min-w-0 flex-1">
+          <h3 className="font-display text-lg font-bold leading-tight sm:text-xl">
+            <Link href={`/${lang}/universities/${u.slug}`} className="after:absolute after:inset-0 after:rounded-[var(--radius-card)]">
+              {u.name}
+            </Link>
+          </h3>
+          <p className="mt-1 flex items-center gap-1 text-sm text-muted">
+            <MapPin className="size-3.5 shrink-0" aria-hidden />
+            <span className="truncate">
+              {flagEmoji(cOf(u))} {u.area ? `${u.area}, ` : ""}
+              {cOf(u) === "AE" ? d.emirates[u.emirate] : u.city}
+            </span>
+          </p>
+        </div>
       </div>
-      <h3 className="mt-4 font-display text-xl font-bold leading-tight">
-        <Link href={`/${lang}/universities/${u.slug}`} className="after:absolute after:inset-0 after:rounded-[var(--radius-card)]">
-          {u.name}
-        </Link>
-      </h3>
-      <p className="mt-1 flex items-center gap-1 text-sm text-muted">
-        <MapPin className="size-3.5" aria-hidden />
-        {u.area ? `${u.area}, ` : ""}
-        {cOf(u) === "AE" ? d.emirates[u.emirate] : `${u.city}, ${flagEmoji(cOf(u))}`}
-      </p>
       <div className="mt-3 flex flex-wrap items-center gap-1.5">
+        <KindSticker kind={kind} label={d.v2[`kind_${kind}`]} tilt={false} className="!py-0.5 !text-xs" />
         {rank ? (
-          <span className="inline-flex items-center gap-1 rounded-full bg-gold px-2.5 py-1 text-xs font-bold text-night ring-2 ring-night">
+          <span className="inline-flex items-center gap-1 rounded-full bg-gold px-2.5 py-1 text-xs font-bold text-night ring-1 ring-night">
             🏆 {rank.label} {rank.value}
           </span>
         ) : null}
         {u.gender && u.gender !== "coed" ? <GenderBadge g={u.gender} d={d} /> : null}
-        {m?.tour ? <span className="inline-flex items-center gap-1 rounded-full bg-electric-soft px-2.5 py-1 text-xs font-semibold text-electric">360°</span> : null}
-        {m?.items?.length ? <span className="inline-flex items-center gap-1 rounded-full bg-sun-soft px-2.5 py-1 text-xs font-semibold text-sun-dark">▶ {m.items.length}</span> : null}
-        <AccreditationBadges u={u} d={d} compact />
+        {c?.schol ? <span className="inline-flex items-center gap-1 rounded-full bg-mango-soft px-2.5 py-1 text-xs font-semibold">🏅 {c.schol}</span> : null}
+        {c?.tour ? <span className="inline-flex items-center gap-1 rounded-full bg-electric-soft px-2.5 py-1 text-xs font-semibold text-electric">360°</span> : null}
+        {c?.videos ? <span className="inline-flex items-center gap-1 rounded-full bg-sun-soft px-2.5 py-1 text-xs font-semibold text-sun-dark">▶ {c.videos}</span> : null}
+        <span className="hidden sm:contents">
+          <AccreditationBadges u={u} d={d} compact />
+        </span>
       </div>
-      <div className="mt-3 flex flex-wrap gap-1">
-        {u.levels.map((l) => (
-          <span key={l} className="rounded-md bg-sand-50 px-2 py-0.5 text-[0.7rem] font-medium text-night/75 ring-1 ring-night/15">
-            {d.levels[l]}
-          </span>
-        ))}
-      </div>
+      <p className="mt-2.5 text-xs font-medium text-night/75">{u.levels.map((l) => d.levels[l]).join(" · ")}</p>
       {extra}
-      <div className="mt-auto flex items-end justify-between gap-2 pt-4">
+      <div className="mt-auto flex items-center justify-between gap-2 pt-3 sm:pt-4">
         <p className="text-sm">
           {fee ? (
             <>
               <span className="font-bold">{fee}</span> <span className="text-muted">{d.common.perYear}</span>
             </>
           ) : (
-            <span className="text-muted">{d.common.notPublished}</span>
+            <span className="text-muted">{d.v5.feesNotPublished}</span>
           )}
         </p>
         <CompareButton slug={u.slug} label={d.common.compare} small />
@@ -253,10 +248,10 @@ export function initials(name: string) {
 
 export function SectionTitle({ title, sub, action }: { title: string; sub?: string; action?: React.ReactNode }) {
   return (
-    <div className="mb-8 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+    <div className="mb-5 flex flex-col gap-2 sm:mb-8 sm:flex-row sm:items-end sm:justify-between">
       <div>
-        <h2 className="font-display text-3xl font-extrabold leading-[1.05] sm:text-5xl">{title}</h2>
-        {sub ? <p className="mt-3 max-w-2xl text-lg text-muted">{sub}</p> : null}
+        <h2 className="font-display text-2xl font-extrabold leading-[1.1] sm:text-4xl lg:text-5xl">{title}</h2>
+        {sub ? <p className="mt-2 max-w-2xl text-base text-muted sm:mt-3 sm:text-lg">{sub}</p> : null}
       </div>
       {action}
     </div>
@@ -267,7 +262,7 @@ export function PrimaryLink({ href, children, className = "" }: { href: string; 
   return (
     <Link
       href={href}
-      className={`inline-flex h-12 items-center justify-center gap-2 btn-pop rounded-2xl bg-sun px-6 font-bold text-white hover:bg-sun-dark ${className}`}
+      className={`inline-flex min-h-12 items-center justify-center gap-2 btn-pop py-2 rounded-2xl bg-sun px-6 font-bold text-white hover:bg-sun-dark ${className}`}
     >
       {children}
     </Link>

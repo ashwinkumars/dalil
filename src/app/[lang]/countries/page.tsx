@@ -34,7 +34,7 @@ export default async function CountriesPage({ params }: PageProps<"/[lang]/count
       />
       <PageHeader lang={lang} tone="gold" emoji="🗺️" crumbs={[{ name: d.common.breadcrumbHome, href: p("") }, { name: v.nav_countries }]} title={v.countries_title} intro={v.countries_sub} />
       <Container className="py-10 sm:py-14">
-        <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {gulf.map((g, i) => {
             const n = universities.filter((u) => cOf(u) === g.id).length;
             const gd = guides[g.id];

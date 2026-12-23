@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { EmirateGrid } from "@/components/EmirateGrid";
 import { notFound } from "next/navigation";
 import { ArrowRight, ExternalLink } from "lucide-react";
-import { htmlLang, locales } from "@/i18n/config";
+import { htmlLang, intlLocale, locales } from "@/i18n/config";
 import { ctx } from "@/lib/page";
 import { pageMeta } from "@/lib/seo";
 import { fmt } from "@/i18n/format";
@@ -15,6 +16,9 @@ import { PageHeader } from "@/components/PageHeader";
 import { Container, JsonLd, PrimaryLink, SectionTitle, UniCard } from "@/components/ui";
 import { MediaWall } from "@/components/MediaWall";
 import { siteUrl } from "@/lib/site";
+import { Big4Table } from "@/components/Big4Table";
+import { big4 } from "@/data/big4";
+import { big4Col, big4Labels, big4Slug, gulfCol } from "@/lib/big4";
 
 export function generateStaticParams() {
   return locales.flatMap((lang) => gulf.map((g) => ({ lang, country: g.slug })));
@@ -34,8 +38,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/countries/
   return pageMeta({
     lang,
     path: `/countries/${g.slug}`,
-    title: `${fmt(d.v4.why, { country: name })} ${fmt(d.v4.unis_in, { n, country: name })} | ${d.meta.siteName}`,
-    description: guides[g.id]?.tagline ? `${guides[g.id]!.tagline} ${fmt(d.v4.unis_in, { n, country: name })}.` : d.v4.countries_sub,
+    title: fmt(d.seo.ctryT, { country: name }),
+    description: fmt(d.seo.ctryD, { n, country: name }),
     siteName: d.meta.siteName,
   });
 }
@@ -105,7 +109,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
           {/* WHY */}
           <section className="py-12 sm:py-16">
             <Container>
-              <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" lang="en">
+              <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3" lang="en">
                 {gd.why.map((w, i) => (
                   <li key={i} className={`card flex gap-3 p-5 font-semibold ${TONES[i % TONES.length]} ${i % 3 === 1 ? "lg:mt-4" : ""}`}>
                     <span className="text-2xl" aria-hidden>{["✨", "🎓", "💼", "🛡️", "🌍", "💰", "🏙️"][i % 7]}</span>
@@ -120,7 +124,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
           {gd.economy.gdp || gd.economy.population || gd.safety ? (
             <section className="border-y-2 border-night bg-gold py-10">
               <Container>
-                <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" lang="en">
+                <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4" lang="en">
                   {(
                     [
                       ["📈", v.gdp, gd.economy.gdp],
@@ -176,7 +180,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
               </ul>
             </div>
           ) : null}
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {top.map((u) => (
               <li key={u.slug}>
                 <UniCard u={u} lang={lang} d={d} />
@@ -189,16 +193,10 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
             </PrimaryLink>
           </div>
           {g.id === "AE" ? (
-            <p className="mt-6 text-sm">
-              {v.uae_note}{" "}
-              <Link href={p("/emirates/dubai")} className="font-bold text-electric underline">
-                {d.nav.emirates}
-              </Link>{" "}
-              ·{" "}
-              <Link href={p("/careers")} className="font-bold text-electric underline">
-                {d.v3.careers_title}
-              </Link>
-            </p>
+            <div className="mt-12">
+              <SectionTitle title={d.home.emiratesTitle} sub={d.home.emiratesSub} />
+              <EmirateGrid lang={lang} d={d} />
+            </div>
           ) : null}
         </Container>
       </section>
@@ -253,6 +251,23 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
             </Container>
           </section>
 
+          <section className="py-12 sm:py-16" id="vs">
+            <Container>
+              <SectionTitle title={fmt(d.r2.b4T, { country: name })} sub={d.r2.b4D} />
+              <Big4Table labels={big4Labels(d)} cols={[gulfCol(g.id, lang, d), ...big4.map((b) => big4Col(b, lang))]} intl={intlLocale[lang]} approx="≈" source={d.r2.srcOpen} />
+              <p className="mt-3 text-sm text-muted">{d.r2.b4Note}</p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {big4.map((b) => (
+                  <li key={b.id}>
+                    <Link href={p(`/compare/${g.slug}-vs-${big4Slug[b.id]}`)} className="btn-pop inline-flex min-h-11 items-center rounded-full bg-white px-4 text-sm font-bold">
+                      {fmt(d.r2.b4More, { a: name, b: countryName(b.id, htmlLang[lang]) })}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </Container>
+          </section>
+
           {/* COST + CAREERS */}
           <Container className="grid grid-cols-1 gap-8 py-12 sm:py-16 lg:grid-cols-2">
             <section>
@@ -282,9 +297,11 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
                 </table>
               </div>
               {gd.cost.city ? <p className="mt-2 text-xs text-muted">{gd.cost.city}</p> : null}
-              <Link href={p("/cost-calculator")} className="btn-pop mt-4 inline-flex h-11 items-center rounded-xl bg-white px-4 text-sm font-bold">
-                {d.nav.cost} →
-              </Link>
+              <div className="mt-4 flex flex-wrap gap-2">
+                {([[`/cost/${g.slug}`, fmt(d.r2.coT, { country: name })], ["/cost-calculator", d.nav.cost], [`/scholarships/${g.slug}`, d.v3.nav_scholarships], [`/checklist?country=${g.id}`, d.r2.navChecklist]] as const).map(([h, l]) => (
+                  <Link key={h} href={p(h)} className="btn-pop inline-flex min-h-11 items-center rounded-xl bg-white px-4 text-sm font-bold">{l}</Link>
+                ))}
+              </div>
               {gd.life ? (
                 <div className="card mt-6 p-5">
                   <h3 className="font-display text-xl font-extrabold">🌴 {v.life}</h3>

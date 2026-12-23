@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Dalil — UAE University Matcher",
+    name: "Dalil: Gulf university guide",
     short_name: "Dalil",
-    description: "Your honest guide to UAE universities.",
+    description: "Find, compare and apply to universities in the UAE, Saudi Arabia, Qatar, Oman, Bahrain and Kuwait.",
     start_url: "/",
     display: "standalone",
     background_color: "#F6F4FF",

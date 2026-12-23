@@ -6,7 +6,7 @@ import { gccGuides } from "./country-guides-gcc";
 
 /** UAE guide is assembled from Dalil's existing verified UAE data; the other five from the country research crawl. */
 const uae: CountryGuide = {
-  tagline: "The Gulf's most international study hub: 100+ licensed campuses, global branch universities and zero income tax.",
+  tagline: "The Gulf's most international study hub: global branch universities, its own national universities and no personal income tax.",
   why: [
     "Global universities in one place: the UK, Australia, the US, India, France and more have branch campuses here.",
     "Five UAE cities appear in Numbeo's top 10 safest cities in the world, as cited by the UAE Government.",
@@ -16,7 +16,7 @@ const uae: CountryGuide = {
     "Short, direct flights to India, Pakistan, Europe, Africa and Asia.",
   ],
   visa: "Your university (or a parent living in the UAE) sponsors a student residence visa. You'll need a medical test and an Emirates ID; students can also get a permit for part-time work.",
-  scholarships: [{ name: "University merit scholarships", conditions: "Most UAE universities offer merit discounts of 10%–100%. See the Scholarships tab for 300+ listed awards." }],
+  scholarships: [{ name: "University merit scholarships", conditions: "Most UAE universities offer merit discounts of 10%–100%." }],
   postStudy: [
     { name: "180-day stay after graduation", conditions: "Stay in the UAE for up to 180 days after your studies end to look for a job." },
     ...careers.national.visas,

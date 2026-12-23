@@ -1,15 +1,15 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, ShieldCheck, Wallet, HeartHandshake, MapPin, Compass } from "lucide-react";
+import { ArrowRight, ShieldCheck, Wallet, HeartHandshake, Compass } from "lucide-react";
 import { hasLocale, htmlLang, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { fmt } from "@/i18n/format";
 import { pageMeta } from "@/lib/seo";
 import { siteUrl } from "@/lib/site";
 import { universities } from "@/data/universities";
-import { emirates } from "@/data/emirates";
-import { hubCountries, countryName, flag } from "@/data/countries";
-import { keyFacts } from "@/data/facts";
+import { countries, hubCountries, countryName, flag } from "@/data/countries";
+import { loans } from "@/data/loans";
+import { pairBySlug } from "@/lib/versus";
 import { Container, JsonLd, SectionTitle, UniCard, PrimaryLink, KindSticker, badgeText } from "@/components/ui";
 import { HomeDeck } from "@/components/HomeDeck";
 import { deckLabels } from "@/lib/deck";
@@ -34,12 +34,12 @@ export async function generateMetadata({ params }: PageProps<"/[lang]">): Promis
 }
 
 const FEATURED = [
-  "university-of-birmingham-dubai",
   "khalifa-university",
-  "american-university-of-sharjah",
-  "bits-pilani-dubai",
-  "heriot-watt-university-dubai",
-  "zayed-university",
+  "king-fahd-university-of-petroleum-and-minerals",
+  "qatar-university",
+  "sultan-qaboos-university",
+  "american-university-of-bahrain",
+  "american-university-of-kuwait",
 ];
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
@@ -52,7 +52,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   const intl = htmlLang[lang];
   const featured = FEATURED.map((s) => universities.find((u) => u.slug === s)).filter(Boolean) as typeof universities;
   const feat = featured.length >= 3 ? featured : universities.slice(0, 6);
-  const countByEmirate = (id: string) => universities.filter((u) => u.emirate === id).length;
   const v = d.v2;
   const withLogo = universities.filter((u) => media[u.slug]?.logo);
   const league = universities
@@ -60,7 +59,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     .map((u) => ({ u, r: rankings[u.slug]! }))
     .sort((a, b) => rankNum(a.r.qsWorld?.rank) - rankNum(b.r.qsWorld?.rank) || rankNum(a.r.qsArab?.rank) - rankNum(b.r.qsArab?.rank))
     .slice(0, 12);
-  const SHOW = ["sae-dubai", "manipal-dubai", "murdoch-university-dubai", "university-of-khorfakkan", "nyu-abu-dhabi", "esmod-dubai"];
+  const SHOW = ["mie-sppu-higher-education-institute", "manipal-dubai", "effat-university", "american-university-of-kuwait", "american-university-of-bahrain", "sae-dubai"];
   const showcase = SHOW.flatMap((s) => {
     const it = media[s]?.items?.find((x) => x.platform === "youtube");
     const u = universities.find((x) => x.slug === s);
@@ -92,7 +91,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             url: siteUrl,
             logo: `${siteUrl}/icon.svg`,
             description: d.meta.homeDescription,
-            areaServed: "AE",
+            areaServed: gulf.map((g) => ({ "@type": "Country", name: countryName(g.id, "en") })),
+            knowsLanguage: ["en", "ar", "hi", "ur", "ru", "zh", "fr"],
+            publishingPrinciples: `${siteUrl}/${lang}/about`,
           },
           {
             "@context": "https://schema.org",
@@ -164,9 +165,9 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* EXPLORE TABS */}
-      <section className="pt-14 sm:pt-20">
+      <section className="pt-10 sm:pt-20">
         <Container>
-          <ul className="grid gap-4 md:grid-cols-3">
+          <ul className="no-scrollbar -mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-3 sm:mx-0 sm:grid sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 md:grid-cols-3">
             {(
               [
                 ["/virtual-tours", "🥽", d.v3.nav_tours, fmt(d.v3.tours_sub, { n: tourCount }), "bg-electric text-white"],
@@ -174,7 +175,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 ["/careers", "🚀", d.v3.nav_careers, d.v3.careers_sub, "bg-sun text-white"],
               ] as const
             ).map(([href, e, t, sub, tone], i) => (
-              <li key={href}>
+              <li key={href} className="min-w-[78%] snap-start sm:min-w-0">
                 <Link href={p(href)} className={`card flex h-full flex-col p-6 ${tone} ${i === 1 ? "md:-rotate-1" : ""}`}>
                   <span className="text-5xl" aria-hidden>{e}</span>
                   <h2 className="mt-3 font-display text-3xl font-extrabold">{t}</h2>
@@ -190,7 +191,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* COUNTRIES */}
-      <section className="pt-14 sm:pt-20">
+      <section className="pt-10 sm:pt-20">
         <Container>
           <SectionTitle title={d.v4.countries_title} sub={d.v4.countries_sub} />
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
@@ -211,10 +212,10 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* KINDS */}
-      <section className="py-14 sm:py-20">
+      <section className="py-10 sm:py-20">
         <Container>
           <SectionTitle title={v.kindsTitle} sub={v.kindsSub} />
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="no-scrollbar -mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-3 sm:mx-0 sm:grid sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 sm:grid-cols-2 lg:grid-cols-3">
             {kinds.map((k, n) => {
               const st = kindStyle[k];
               const count = universities.filter((u) => kindOf(u) === k).length;
@@ -222,7 +223,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 <Link
                   key={k}
                   href={p(`/universities?kind=${k}`)}
-                  className={`card flex flex-col p-5 ${st.bg} ${st.fg} ${n % 3 === 1 ? "lg:mt-6" : ""}`}
+                  className={`card flex min-w-[78%] snap-start flex-col p-5 sm:min-w-0 ${st.bg} ${st.fg} ${n % 3 === 1 ? "lg:mt-6" : ""}`}
                 >
                   <span className="text-4xl" aria-hidden>{st.emoji}</span>
                   <h3 className="mt-3 font-display text-xl font-extrabold leading-tight">{v[`kind_${k}`]}</h3>
@@ -247,14 +248,14 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
           <ol className="grid grid-cols-1 gap-3 lg:grid-cols-2">
             {league.map(({ u, r }, k) => (
-              <li key={u.slug} className="min-w-0">
+              <li key={u.slug} className={`min-w-0 ${k > 5 ? "max-sm:hidden" : ""}`}>
                 <Link href={p(`/universities/${u.slug}`)} className="card flex items-center gap-3 p-3 text-night sm:gap-4 sm:p-4">
                   <span className={`flex size-11 shrink-0 items-center justify-center rounded-full border-2 border-night font-display text-lg font-extrabold ${k < 3 ? "bg-gold" : "bg-sand-100"}`}>
                     {k + 1}
                   </span>
                   <UniLogo name={u.name} logo={media[u.slug]?.logo} website={u.website} initials={badgeText(u)} size="sm" alt={fmt(v.logoAlt, { name: u.name })} />
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate font-display font-bold"><span aria-hidden>{flagEmoji(cOf(u))}</span> {u.shortName && u.shortName.length < 12 ? u.shortName : u.name}</span>
+                    <span className="block truncate font-display font-bold rtl:text-right" dir="ltr"><span aria-hidden>{flagEmoji(cOf(u))}</span> {u.shortName && u.shortName.length < 12 ? u.shortName : u.name}</span>
                     <span className="mt-0.5 flex flex-wrap gap-x-3 text-xs font-semibold text-muted">
                       {r.qsWorld ? <span>QS {v.rankWorld} #{r.qsWorld.rank}</span> : null}
                       {r.theWorld ? <span>THE {v.rankWorld} #{r.theWorld.rank}</span> : null}
@@ -280,7 +281,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* VIDEOS + TOURS */}
-      <section className="py-14 sm:py-20">
+      <section className="py-10 sm:py-20">
         <Container>
           <SectionTitle title={v.videosTitle} sub={v.videosSub} />
           <MediaWall items={showcase} labels={{ play: v.play, kinds: { campus_tour: v.vk_campus_tour, student_testimonial: v.vk_student_testimonial, alumni_story: v.vk_alumni_story, overview: v.vk_overview } }} uniName="" />
@@ -289,25 +290,28 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <p className="mt-1 text-muted">{v.tourSub}</p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {tours.map((u, k) => (
-                <li key={u.slug}>
+                <li key={u.slug} className={k > 8 ? "max-sm:hidden" : ""}>
                   <a href={media[u.slug]!.tour} target="_blank" rel="noopener" className={`sticker bg-white hover:bg-electric-soft ${k % 3 === 1 ? "tilt-r" : k % 3 === 2 ? "tilt-l" : ""}`}>
                     <Compass className="size-4 text-electric" aria-hidden /> {u.shortName && u.shortName.length < 12 ? u.shortName : u.name}
                   </a>
                 </li>
               ))}
             </ul>
+            <Link href={p("/virtual-tours")} className="mt-3 inline-flex min-h-11 items-center gap-1 font-semibold text-sun-dark">
+              {d.common.seeAll} <ArrowRight className="flip-rtl size-4" aria-hidden />
+            </Link>
           </div>
         </Container>
       </section>
 
       {/* PILLARS */}
-      <section className="py-14 sm:py-20">
+      <section className="py-10 sm:py-20">
         <Container>
           <SectionTitle title={h.pillarsTitle} />
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
             {(
               [
-                [ShieldCheck, h.p1Title, h.p1Body, h.p1Cta, "/recognition", "bg-palm text-white"],
+                [ShieldCheck, h.p1Title, h.p1Body, h.p1Cta, "/compare", "bg-palm text-white"],
                 [Wallet, h.p2Title, h.p2Body, h.p2Cta, "/cost-calculator", "bg-sun text-white"],
                 [HeartHandshake, h.p3Title, h.p3Body, h.p3Cta, "/match", "bg-electric text-white"],
               ] as const
@@ -330,14 +334,14 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       {/* STATS */}
       <section className="border-y-2 border-night bg-sun py-12 text-white">
         <Container>
-          <h2 className="sr-only">{h.statsTitle}</h2>
+          <h2 className="sr-only">Dalil</h2>
           <dl className="grid grid-cols-2 gap-6 lg:grid-cols-4">
             {(
               [
                 [String(universities.length), h.stat1],
-                ["7", h.stat2],
-                [h.stat3Value, h.stat3],
-                [h.stat4Value, h.stat4],
+                [String(gulf.length), d.v4.nav_countries],
+                [new Intl.NumberFormat(intl).format(universities.reduce((n, u) => n + (u.programs?.length ?? 0), 0)), d.v5.c_nprogs],
+                [new Intl.NumberFormat(intl).format(universities.reduce((n, u) => n + (u.card?.schol ?? 0), 0)), d.v3.nav_scholarships],
               ] as const
             ).map(([val, label]) => (
               <div key={label}>
@@ -347,41 +351,11 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               </div>
             ))}
           </dl>
-          <p className="mt-6 text-xs text-white/75">
-            KHDA Higher Education Landscape 2025–26 ·{" "}
-            <a href={keyFacts.dubaiIntlTarget.source} className="underline" rel="noopener nofollow" target="_blank">
-              KHDA Education 33
-            </a>
-          </p>
-        </Container>
-      </section>
-
-      {/* EMIRATES */}
-      <section className="py-14 sm:py-20">
-        <Container>
-          <SectionTitle title={h.emiratesTitle} sub={h.emiratesSub} />
-          <div className="no-scrollbar -mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 lg:grid-cols-4">
-            {emirates.map((e, i) => (
-              <Link
-                key={e.id}
-                href={p(`/emirates/${e.id}`)}
-                className={`card group relative flex min-w-[70%] snap-start flex-col justify-end overflow-hidden p-5 sm:min-w-0 ${i === 0 ? "lg:col-span-2 lg:row-span-2" : ""}`}
-                style={{ minHeight: i === 0 ? 220 : 150 }}
-              >
-                <EmirateArt idx={i} />
-                <span className="relative font-display text-2xl font-extrabold">{d.emirates[e.id]}</span>
-                <span className="relative mt-1 flex items-center gap-1 text-sm font-semibold text-night">
-                  <MapPin className="size-3.5" aria-hidden />
-                  {fmt(d.common.results, { n: countByEmirate(e.id) })}
-                </span>
-              </Link>
-            ))}
-          </div>
         </Container>
       </section>
 
       {/* COUNTRIES */}
-      <section className="border-y-2 border-night bg-palm-soft py-14 sm:py-20">
+      <section className="border-y-2 border-night bg-palm-soft py-10 sm:py-20">
         <Container>
           <SectionTitle title={h.countriesTitle} sub={h.countriesSub} />
           <ul className="flex flex-wrap gap-2">
@@ -392,7 +366,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                   className="btn-pop inline-flex h-11 items-center gap-2 rounded-full bg-white px-4 text-sm font-semibold"
                 >
                   <span aria-hidden>{flag(c.iso)}</span>
-                  {countryName(c.iso, intl)}
+                  {c.iso === "AE" ? d.countryHub.residentsTitle : countryName(c.iso, intl)}
                 </Link>
               </li>
             ))}
@@ -401,7 +375,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* FEATURED */}
-      <section className="py-14 sm:py-20">
+      <section className="py-10 sm:py-20">
         <Container>
           <SectionTitle
             title={h.featuredTitle}
@@ -411,9 +385,29 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               </Link>
             }
           />
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="no-scrollbar -mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-3 sm:mx-0 sm:grid sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 sm:grid-cols-2 lg:grid-cols-3">
             {feat.map((u) => (
-              <UniCard key={u.slug} u={u} lang={lang} d={d} />
+              <div key={u.slug} className="w-[82%] shrink-0 snap-start sm:w-auto"><UniCard u={u} lang={lang} d={d} /></div>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* POPULAR GUIDES */}
+      <section className="py-10 sm:py-16">
+        <Container>
+          <SectionTitle title={d.seo.popT} />
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {([
+              [d.seo.popCost, gulf.map((g) => [`/cost/${g.slug}`, fmt(d.r2.coT, { country: countryName(g.id, intl) })])],
+              [d.seo.popSch, gulf.map((g) => [`/scholarships/${g.slug}`, `${d.v3.nav_scholarships}: ${countryName(g.id, intl)}`])],
+              [d.seo.popVs, ["uae-vs-uk", "uae-vs-canada", "qatar-vs-uae", "uae-vs-qatar", "saudi-arabia-vs-usa", "heriot-watt-university-dubai-vs-middlesex-university-dubai", "nyu-abu-dhabi-vs-khalifa-university", "amity-university-dubai-vs-bits-pilani-dubai", "american-university-in-dubai-vs-american-university-of-sharjah"].flatMap((x) => { const q = pairBySlug(x); return q ? [[`/compare/${x}`, [q.a, q.b].map((y) => (y.kind === "uni" ? (y.u.shortName ?? y.u.name) : countryName(y.id, intl))).join(" / ")]] : []; }).slice(0, 7)],
+              [d.seo.popLoan, loans.slice(0, 7).map((x) => [`/student-loans/${countries.find((c) => c.iso === x.iso)!.slug}`, countryName(x.iso, intl)])],
+            ] as [string, string[][]][]).map(([t, ls]) => (
+              <div key={t}>
+                <h3 className="font-display text-xl font-extrabold">{t}</h3>
+                <ul className="mt-2 max-sm:grid max-sm:grid-cols-2 max-sm:gap-x-4">{ls.map(([h, n]) => <li key={h}><Link href={p(h)} className="inline-flex min-h-11 items-center font-semibold text-palm underline underline-offset-4">{n}</Link></li>)}</ul>
+              </div>
             ))}
           </div>
         </Container>
@@ -456,24 +450,3 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
 }
 
 /** Abstract dune/sky art per emirate — no photos needed, tiny, on-brand. */
-function EmirateArt({ idx }: { idx: number }) {
-  const palettes = [
-    ["#FF4F7B", "#FFC21A"],
-    ["#00977F", "#FFC21A"],
-    ["#4B5BFF", "#FF4F7B"],
-    ["#FFC21A", "#00977F"],
-    ["#00977F", "#FF4F7B"],
-    ["#FF4F7B", "#4B5BFF"],
-    ["#4B5BFF", "#00977F"],
-  ];
-  const [a, b] = palettes[idx % palettes.length];
-  return (
-    <svg className="absolute inset-0 size-full" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden>
-      <rect width="300" height="200" fill="#FFFFFF" />
-      <circle cx={230 - idx * 12} cy={50 + (idx % 3) * 6} r="26" fill={b} opacity="0.85" />
-      <path d={`M0 ${120 + (idx % 2) * 10} C 80 ${90 + idx * 3} 160 ${140 - idx * 2} 300 ${105 + (idx % 3) * 8} L300 200 L0 200Z`} fill={a} opacity="0.35" />
-      <path d={`M0 ${150 - (idx % 3) * 5} C 100 ${125 + idx * 2} 200 ${170 - idx} 300 ${140 + (idx % 2) * 6} L300 200 L0 200Z`} fill={a} opacity="0.6" />
-      <path d="M0 200 L300 200 L300 175 C 200 160 100 190 0 172Z" fill="#fff" opacity="0.9" />
-    </svg>
-  );
-}

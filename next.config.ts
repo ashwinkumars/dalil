@@ -12,6 +12,12 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      { source: "/:lang(en|ar|hi|ur|ru|zh|fr)/recognition", destination: "/:lang/universities", permanent: true },
+      { source: "/:lang(en|ar|hi|ur|ru|zh|fr)/professionals", destination: "/:lang/match", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

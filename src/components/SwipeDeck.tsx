@@ -9,7 +9,6 @@ import type { DeckLabels } from "@/lib/deck";
 export type { DeckLabels };
 
 export const DECK: { p: Priority; emoji: string; bg: string; fg: string }[] = [
-  { p: "recognition", emoji: "🛂", bg: "bg-white", fg: "text-night" },
   { p: "brand", emoji: "🌍", bg: "bg-electric", fg: "text-white" },
   { p: "cost", emoji: "💸", bg: "bg-palm", fg: "text-white" },
   { p: "housing", emoji: "🛏️", bg: "bg-sun", fg: "text-white" },

@@ -76,7 +76,7 @@ export function LeadForm({
   const input =
     "h-12 w-full rounded-xl border border-night/15 bg-white px-4 text-base outline-none transition focus:border-sun focus:ring-2 focus:ring-sun/30";
   return (
-    <form onSubmit={onSubmit} className="grid gap-3 sm:grid-cols-2">
+    <form onSubmit={onSubmit} className="grid grid-cols-1 gap-3 sm:grid-cols-2">
       <label className="grid gap-1 text-sm font-medium">
         {labels.name}
         <input name="name" required autoComplete="name" className={input} />

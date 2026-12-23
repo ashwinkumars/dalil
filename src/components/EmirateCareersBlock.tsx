@@ -11,7 +11,7 @@ export function EmirateCareersBlock({ c, d, name }: { c: EmirateCareers; d: Dict
           <h2 id="em-usp" className="font-display text-3xl font-extrabold">
             ✨ {v.em_usp}
           </h2>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3" lang="en">
+          <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3" lang="en">
             {c.usp.map((x, i) => (
               <li key={i} className={`card p-4 font-semibold ${["bg-gold", "bg-white", "bg-palm-soft", "bg-sun-soft", "bg-electric-soft", "bg-white"][i % 6]}`}>
                 {x}
@@ -24,7 +24,7 @@ export function EmirateCareersBlock({ c, d, name }: { c: EmirateCareers; d: Dict
         <h2 id="em-careers" className="font-display text-3xl font-extrabold">
           🚀 {v.em_careers}
         </h2>
-        <div className="mt-4 grid gap-5 lg:grid-cols-[1.3fr_1fr]">
+        <div className="mt-4 grid grid-cols-1 gap-5 lg:grid-cols-[1.3fr_1fr]">
           <div className="card p-5" lang="en">
             <p className="text-lg leading-relaxed">{c.economy}</p>
             {c.strategy ? (

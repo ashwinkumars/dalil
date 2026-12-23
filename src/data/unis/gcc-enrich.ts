@@ -659,12 +659,8 @@ export const gccEnrich: Record<string, Partial<University>> = {
   "currency": "KWD",
   "fees": {
    "bachelor": [
-    175,
-    175
-   ],
-   "foundation": [
-    600,
-    600
+    5250,
+    5250
    ]
   },
   "intakes": [
@@ -1490,12 +1486,6 @@ export const gccEnrich: Record<string, Partial<University>> = {
   ],
   "gender": "coed",
   "currency": "OMR",
-  "fees": {
-   "foundation": [
-    675,
-    950
-   ]
-  },
   "intakes": [
    "fall",
    "spring"

@@ -46,7 +46,10 @@ export const countryByIso = (iso: string) => countries.find((c) => c.iso === iso
 export const hubCountries = countries.filter((c) => c.hub);
 
 /** Localised country name using the platform's ICU data. */
+const EN_SHORT: Record<string, string> = { AE: "UAE", GB: "UK", US: "USA" };
 export function countryName(iso: string, locale: string): string {
+  // What people say and search for in English
+  if (locale.startsWith("en") && iso in EN_SHORT) return EN_SHORT[iso];
   if (iso === "ZZ") return locale.startsWith("ar") ? "دولة أخرى" : "Other";
   try {
     return new Intl.DisplayNames([locale], { type: "region" }).of(iso) ?? iso;

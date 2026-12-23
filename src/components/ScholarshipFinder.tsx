@@ -1,127 +1,102 @@
 "use client";
 
-import { useMemo, useState } from "react";
 import Link from "next/link";
-import { ExternalLink, Search } from "lucide-react";
-import { UniLogo } from "./UniLogo";
-import type { Scholarship } from "@/data/media-types";
+import { useMemo, useState } from "react";
+import { ExternalLink } from "lucide-react";
+import type { SchRow } from "@/lib/scholarships";
+import { countryOptions, regionName, regionOptions, type GeoItem } from "@/lib/geo";
+import { FilterBar, useUrlFilters, type FilterLabels } from "./FilterBar";
+import { flag } from "@/data/countries";
 import { fmt } from "@/i18n/format";
+import type { Dict } from "@/i18n/dictionaries";
 
-export type SchUni = {
-  slug: string;
-  name: string;
-  initials: string;
-  website: string;
-  logo?: string;
-  emirate: string;
-  emirateLabel: string;
-  pageUrl?: string;
-  items: Scholarship[];
-};
+type D = { v5: Dict["v5"]; emirates: Dict["emirates"]; levels: Dict["levels"]; official: string; empty: string; more: string; region: string; level: string };
+const PAGE = 20;
 
-export type SchLabels = {
-  search: string;
-  level: string;
-  value: string;
-  eligibility: string;
-  official: string;
-  all: string;
-  ug: string;
-  pg: string;
-  empty: string;
-  count: string;
-  emirate: string;
-};
+export function ScholarshipFinder({ lang, intl, rows, d, fl }: { lang: string; intl: string; rows: SchRow[]; d: D; fl: FilterLabels }) {
+  const v = d.v5;
+  const [f, set, clear] = useUrlFilters({ q: "", country: "", region: "", level: "", who: "", cover: "", type: "" });
+  const [shown, setShown] = useState(PAGE);
 
-function levelOf(s: Scholarship): "ug" | "pg" | "all" {
-  const l = (s.level ?? "").toLowerCase();
-  const ug = /ug|under|bachelor|foundation|school/.test(l);
-  const pg = /pg|post|master|mba|phd|doctor|graduate(?!.*under)/.test(l);
-  if (ug && !pg) return "ug";
-  if (pg && !ug) return "pg";
-  return "all";
-}
-
-export function ScholarshipFinder({ lang, unis, emirates, labels }: { lang: string; unis: SchUni[]; emirates: [string, string][]; labels: SchLabels }) {
-  const [q, setQ] = useState("");
-  const [lvl, setLvl] = useState<"" | "ug" | "pg">("");
-  const [em, setEm] = useState("");
-
-  const list = useMemo(() => {
-    const needle = q.trim().toLowerCase();
-    return unis
-      .filter((u) => !em || u.emirate === em)
-      .map((u) => ({
-        ...u,
-        items: u.items.filter((s) => {
-          if (lvl && levelOf(s) !== lvl && levelOf(s) !== "all") return false;
-          if (!needle) return true;
-          return [s.name, s.eligibility, s.value, u.name].some((x) => x?.toLowerCase().includes(needle));
-        }),
-      }))
-      .filter((u) => u.items.length);
-  }, [unis, q, lvl, em]);
-
-  const chip = (on: boolean) =>
-    `inline-flex h-10 shrink-0 items-center rounded-full border-2 border-night px-4 text-sm font-bold ${on ? "bg-night text-white" : "bg-white hover:bg-sand-100"}`;
+  const match = (r: SchRow, skip = "") => {
+    if (skip !== "country" && f.country && r.country !== f.country) return false;
+    if (skip !== "region" && f.region && r.region !== f.region) return false;
+    if (f.level && r.level !== f.level && r.level !== "all") return false;
+    if (f.who && r.forWhom !== f.who && !(f.who === "intl" && r.forWhom === "open")) return false;
+    if (f.cover && r.cover !== f.cover) return false;
+    if (f.type && r.kind !== f.type) return false;
+    const n = f.q.trim().toLowerCase();
+    return !n || `${r.name} ${r.uni} ${r.value ?? ""} ${r.who}`.toLowerCase().includes(n);
+  };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const list = useMemo(() => rows.filter((r) => match(r)), [rows, f]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const cOpts = useMemo(() => countryOptions(rows.filter((r) => match(r, "country")) as unknown as GeoItem[], intl), [rows, f]);
+  const rOpts = useMemo(() => regionOptions(rows as unknown as GeoItem[], f.country, d.emirates), [rows, f.country, d.emirates]);
+  const pick = (k: string) => (x: string) => {
+    setShown(PAGE);
+    set(k === "country" ? { country: x, region: "" } : ({ [k]: x } as Partial<typeof f>));
+  };
 
   return (
     <div>
-      <div className="card flex flex-col gap-3 p-4">
-        <label className="flex h-12 items-center gap-2 rounded-xl border-2 border-night bg-white px-3">
-          <Search className="size-5 text-muted" aria-hidden />
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={labels.search} aria-label={labels.search} className="h-full w-full bg-transparent outline-none" />
-        </label>
-        <div className="flex flex-wrap gap-2" role="group" aria-label={labels.level}>
-          <button type="button" className={chip(lvl === "")} onClick={() => setLvl("")}>{labels.all}</button>
-          <button type="button" className={chip(lvl === "ug")} onClick={() => setLvl("ug")}>🎒 {labels.ug}</button>
-          <button type="button" className={chip(lvl === "pg")} onClick={() => setLvl("pg")}>🎓 {labels.pg}</button>
-        </div>
-        <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4" role="group" aria-label={labels.emirate}>
-          <button type="button" className={chip(em === "")} onClick={() => setEm("")}>{labels.all}</button>
-          {emirates.map(([id, l]) => (
-            <button key={id} type="button" className={chip(em === id)} onClick={() => setEm(id)}>{l}</button>
-          ))}
-        </div>
-      </div>
-
-      {list.length === 0 ? <p className="card mt-6 p-6 text-muted">{labels.empty}</p> : null}
-
-      <div className="mt-8 grid gap-6 lg:grid-cols-2">
-        {list.map((u) => (
-          <section key={u.slug} className="card p-5">
-            <div className="flex items-center gap-3">
-              <UniLogo name={u.name} logo={u.logo} website={u.website} initials={u.initials} size="sm" />
-              <div className="min-w-0 flex-1">
-                <h2 className="font-display text-lg font-extrabold leading-tight">
-                  <Link href={`/${lang}/universities/${u.slug}#scholarships`} className="hover:underline">{u.name}</Link>
-                </h2>
-                <p className="text-xs font-semibold text-muted">📍 {u.emirateLabel} · {fmt(labels.count, { n: u.items.length })}</p>
-              </div>
+      <FilterBar
+        labels={fl}
+        q={f.q}
+        setQ={pick("q")}
+        count={list.length}
+        countText={fmt(v.s_count, { n: list.length })}
+        onClear={() => { clear(); setShown(PAGE); }}
+        country={{ key: "country", label: v.country, value: f.country, options: cOpts, set: pick("country") }}
+        facets={[
+          { key: "region", label: d.region, value: f.region, options: rOpts, set: pick("region") },
+          { key: "who", label: v.s_who, value: f.who, options: [{ v: "intl", l: v.s_whoIntl }, { v: "local", l: v.s_whoLocal }], set: pick("who") },
+          { key: "level", label: d.level, value: f.level, options: [{ v: "ug", l: v.s_ug }, { v: "pg", l: v.s_pg }], set: pick("level") },
+          { key: "cover", label: v.s_cover, value: f.cover, options: [{ v: "full", l: v.s_full }, { v: "part", l: v.s_part }, { v: "other", l: v.s_otherCover }], set: pick("cover") },
+          { key: "type", label: v.s_type, value: f.type, options: (["gov", "merit", "need", "research", "family", "work", "sport", "other"] as const).map((k) => ({ v: k, l: v[`sk_${k}`] })), set: pick("type") },
+        ]}
+      />
+      {list.length === 0 ? <p className="card mt-2 p-6 text-muted">{d.empty}</p> : null}
+      <ul className="mt-2 grid grid-cols-1 gap-3 md:grid-cols-2">
+        {list.slice(0, shown).map((r) => (
+          <li key={r.id} className={`card flex flex-col p-4 ${r.kind === "gov" ? "bg-mango-soft" : ""}`}>
+            <div className="flex items-start justify-between gap-3">
+              <h2 className="font-display text-base font-extrabold leading-snug" lang="en">{r.name}</h2>
+              {r.pct ? <span className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-extrabold ring-2 ring-night ${r.cover === "full" ? "bg-ok text-white" : "bg-gold"}`}>{r.cover === "full" ? v.s_full : fmt(v.s_upTo, { n: r.pct })}</span> : r.cover === "full" ? <span className="shrink-0 rounded-full bg-ok px-2.5 py-1 text-xs font-extrabold text-white ring-2 ring-night">{v.s_full}</span> : null}
             </div>
-            <ul className="mt-4 grid gap-3">
-              {u.items.map((s, i) => (
-                <li key={i} className="rounded-xl border-2 border-night/15 bg-sand-50 p-3" lang="en">
-                  <div className="flex flex-wrap items-start justify-between gap-2">
-                    <p className="font-bold">{s.name}</p>
-                    {s.value && s.value.length <= 40 ? <span className="rounded-full bg-gold px-2.5 py-0.5 text-xs font-bold ring-2 ring-night">{s.value}</span> : null}
-                  </div>
-                  {s.value && s.value.length > 40 ? <p className="mt-1 text-sm font-semibold">💰 {s.value}</p> : null}
-                  {s.eligibility ? <p className="mt-1 text-sm text-night/80">{s.eligibility}</p> : null}
-                  <div className="mt-2 flex flex-wrap items-center gap-3 text-xs font-semibold text-muted">
-                    {s.level ? <span>{s.level}</span> : null}
-                    {s.url || u.pageUrl ? (
-                      <a href={s.url ?? u.pageUrl} target="_blank" rel="noopener nofollow" className="inline-flex items-center gap-1 text-electric hover:underline">
-                        {labels.official} <ExternalLink className="size-3" aria-hidden />
-                      </a>
-                    ) : null}
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </section>
+            <p className="mt-1 text-sm font-semibold text-muted">
+              {flag(r.country)}{" "}
+              {r.slug ? <Link href={`/${lang}/universities/${r.slug}#scholarships`} className="underline-offset-2 hover:underline">{r.uni}</Link> : `${v.sk_gov} · ${regionName(r.country, intl)}`}
+            </p>
+            {r.value ? <p className="mt-2 text-sm font-semibold" lang="en">💰 {r.value}</p> : null}
+            {r.who ? <p className="mt-1.5 text-sm leading-relaxed text-night/80" lang="en">{r.who}</p> : null}
+            <div className="mt-auto flex flex-wrap items-center gap-1.5 pt-3">
+              {r.level !== "all" ? <Tag>{r.level === "ug" ? v.s_ug : v.s_pg}</Tag> : null}
+              {r.forWhom !== "open" ? <Tag>{r.forWhom === "intl" ? v.s_whoIntl : v.s_whoLocal}</Tag> : null}
+              {r.kind !== "other" ? <Tag>{v[`sk_${r.kind}`]}</Tag> : null}
+              {r.url ? (
+                <a href={r.url} target="_blank" rel="noopener nofollow" className="ms-auto inline-flex h-11 items-center gap-1 text-sm font-bold text-electric">
+                  {d.official} <ExternalLink className="size-4" aria-hidden />
+                </a>
+              ) : null}
+            </div>
+          </li>
         ))}
-      </div>
+      </ul>
+      <More n={list.length - shown} onClick={() => setShown(shown + PAGE)} label={d.more} />
+    </div>
+  );
+}
+
+const Tag = ({ children }: { children: React.ReactNode }) => <span className="rounded-full bg-sand-100 px-2.5 py-1 text-xs font-semibold">{children}</span>;
+
+export function More({ n, onClick, label }: { n: number; onClick: () => void; label: string }) {
+  if (n <= 0) return null;
+  return (
+    <div className="mt-6 text-center">
+      <button type="button" onClick={onClick} className="btn-pop h-12 rounded-2xl bg-white px-6 font-bold">
+        {label} ({n})
+      </button>
     </div>
   );
 }

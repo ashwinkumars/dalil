@@ -124,3 +124,12 @@ html[dir="rtl"] .flip-rtl { transform: scaleX(-1); }
   body { background: white; }
   .card { box-shadow: none !important; border: 1px solid #ddd; }
 }
+
+/* English passages inside Arabic and Urdu pages: keep their own reading order, aligned to the page */
+@layer base {
+  [dir="rtl"] [lang="en"],
+  [dir="rtl"] [lang="en"] * {
+    unicode-bidi: plaintext;
+    text-align: right;
+  }
+}
