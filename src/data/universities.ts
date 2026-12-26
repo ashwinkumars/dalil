@@ -16,6 +16,7 @@ import { rankings, rankNum } from "./rankings";
 import { details } from "./details";
 import { programsGcc } from "./programs-gcc";
 import { admissions, entryReq, ieltsOf } from "./admissions";
+import { feeUpdates, reqUpdates } from "./fee-updates";
 import { intakeMonths } from "@/lib/intakes";
 import type { CardData, Level, SubjectId } from "./types";
 
@@ -40,7 +41,8 @@ const LEVEL_ORDER: Level[] = ["foundation", "diploma", "bachelor", "master", "mb
 function reqOf(u: University) {
   const ielts = ieltsOf(u.englishReq);
   const e = entryReq[u.slug];
-  return ielts || e ? { ...(ielts ? { ielts } : {}), ...e } : undefined;
+  const x = reqUpdates[u.slug];
+  return ielts || e || x ? { ...(ielts ? { ielts } : {}), ...e, ...x } : undefined;
 }
 
 /** Attach programmes, admission windows and display data; widen levels/subjects with what the programme list proves. */
@@ -50,8 +52,10 @@ function enrich(u: University): University {
   const levels = new Set<Level>([...u.levels, ...(programs ?? []).map((p) => p.level)]);
   const subjects = new Set<SubjectId>([...u.subjects, ...(programs ?? []).map((p) => p.subject)]);
   const months = new Set<number>([...intakeMonths(u.intakes), ...(adm?.windows ?? []).map((w) => w.month)]);
+  const fu = feeUpdates[u.slug];
   return {
     ...u,
+    ...(fu ? { fees: { ...u.fees, ...fu.fees }, sources: [...u.sources.filter((x) => x !== fu.source), fu.source] } : {}),
     programs,
     levels: LEVEL_ORDER.filter((l) => levels.has(l)),
     subjects: [...subjects],

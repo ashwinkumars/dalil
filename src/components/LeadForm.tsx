@@ -8,6 +8,8 @@ export interface LeadLabels {
   email: string;
   phone: string;
   country: string;
+  /** When set, asks for an organisation instead of a country */
+  org?: string;
   role: string;
   message: string;
   consent: string;
@@ -49,11 +51,11 @@ export function LeadForm({
           phone: fd.get("phone"),
           country: fd.get("country"),
           role: fd.get("role"),
-          message: fd.get("message"),
+          message: [fd.get("org"), fd.get("message")].filter(Boolean).join("\n"),
           company: fd.get("company"),
           locale: lang,
           page: typeof window !== "undefined" ? window.location.href : "",
-          meta,
+          meta: fd.get("org") ? { ...meta, org: fd.get("org") } : meta,
           t: started.current,
         }),
       });
@@ -100,8 +102,8 @@ export function LeadForm({
         <input name="phone" type="tel" autoComplete="tel" inputMode="tel" className={input} dir="ltr" placeholder="+" />
       </label>
       <label className="grid gap-1 text-sm font-medium sm:col-span-2">
-        {labels.country}
-        <input name="country" autoComplete="country-name" className={input} />
+        {labels.org ?? labels.country}
+        {labels.org ? <input name="org" required autoComplete="organization" className={input} /> : <input name="country" autoComplete="country-name" className={input} />}
       </label>
       <label className="grid gap-1 text-sm font-medium sm:col-span-2">
         {labels.message}

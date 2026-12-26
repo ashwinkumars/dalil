@@ -1,0 +1,168 @@
+# oman | Oman | 🇴🇲 | Universities, scholarships, costs and daily life in Oman.
+M: c=OM topic=unis
+=== universities-in-oman | universities in oman | 1900 | 🇴🇲
+T: Universities in Oman: list, fees and who can apply
+D: Every university and college in Oman by city, with Sultan Qaboos University, private fees in rials, entry and advice for foreigners.
+M: pillar
+A: Oman has 32 degree-awarding universities and colleges on Dalil. Sultan Qaboos University is the national leader. Private universities such as Nizwa, Sohar, Dhofar and GUtech admit international students, and many private colleges give British degrees through partners.
+[[unis c=OM n=32]]
+## How the system works
+Omani students apply through a national centre, HEAC, and most study with state support. Foreigners apply directly to private universities, which teach mainly in English and charge about OMR 2,000 to 4,500 a year. Medicine and dentistry cost more.
+## Good matches
+- **Engineering and architecture, German style:** GUtech in Halban, near Muscat
+- **Wide choice at a fair price:** University of Nizwa and Sohar University
+- **The green south:** Dhofar University in Salalah
+- **Dentistry:** Oman Dental College, OMR 6,890 to 9,080 a year
+- **IT and business with a UK link:** Middle East College, Majan, Muscat College
+## Foundation year
+Most students spend up to a year on English, maths and IT before the degree. Good test scores let you skip parts of it. Ask for the exemption table, because each course skipped saves money.
+## Why students like Oman
+People are kind, nature is on the doorstep and life is calm. There are fewer jobs and less night life than in Dubai.
+?? Can foreigners study at Sultan Qaboos University?
+Yes, in small numbers, mainly at graduate level or through scholarships.
+S: Ministry of Higher Education, Research and Innovation, Oman | https://www.moheri.gov.om
+S: Higher Education Admission Center | https://www.heac.gov.om
+=== colleges-in-muscat | colleges in muscat | 9900 | 🏫
+T: Colleges in Muscat: universities and private colleges
+D: Where to study in Muscat, from Sultan Qaboos University to private colleges with UK degrees, with fees, areas and tips.
+M: city=muscat
+A: Muscat has more than twenty universities and colleges. The best known are Sultan Qaboos University, GUtech, the National University of Science and Technology, Muscat University and Middle East College. Private bachelor's fees are mostly between OMR 2,000 and 4,500 a year.
+[[unis c=OM city=muscat n=25]]
+## Public or private?
+Public places are mainly for Omanis with high marks. Private colleges take everyone who meets the entry rule, and many give a degree from a partner in the UK. Ask to see the certificate: whose name is on it?
+## By interest
+- **Medicine and pharmacy:** the National University
+- **Dentistry:** Oman Dental College
+- **Design:** Scientific College of Design
+- **Banking:** College of Banking and Financial Studies
+- **Tourism:** Oman Tourism College
+- **Women only:** Al Zahra College
+- **An Indian programme:** Waljat College, linked to BIT Mesra
+## Getting around
+Muscat is long and thin, and buses don't reach every campus. Choose your room after your college. Al Khoudh, Al Mawaleh and Al Khuwair are the usual student areas.
+?? Which college in Muscat has the lowest fees?
+Of those that publish them, Muscat University, Waljat and Majan start between about OMR 2,100 and 2,360 a year.
+S: Oman Authority for Academic Accreditation | https://oaaaqa.gov.om
+=== best-universities-in-oman | best universities in oman | 210 | 🥇
+T: Best universities in Oman for 2027
+D: Sultan Qaboos, Nizwa, Dhofar, Sohar and GUtech in the 2027 QS and THE rankings, and what each is good at.
+A: Sultan Qaboos University is Oman's best, at 306th in QS World 2027. Next come the University of Nizwa and Dhofar University (both 901–950), Sohar University (951–1000), and then GUtech, A'Sharqiyah and the National University in the 1201–1400 band.
+[[rank c=OM n=10]]
+## Beyond the table
+- **Sultan Qaboos:** research, medicine, engineering, agriculture and marine science
+- **Nizwa:** large, non-profit, strong in natural medicine and pharmacy
+- **Dhofar:** the only full university in the south, with new buildings
+- **GUtech:** linked to RWTH Aachen in Germany, small and technical
+- **Sohar:** close to a port and industrial zone, which helps with internships
+## How to decide
+A student paying their own fees should compare Nizwa, Sohar and GUtech in person. Ask each one for the share of courses taught by full-time professors and the exam results in professional subjects.
+?? Is Sultan Qaboos University good?
+Yes. It is among the ten best universities in the QS Arab Region, at seventh place.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+=== study-in-oman | study in oman | 170 | 🧭
+T: Study in Oman as an international student: a short guide
+D: Visas, costs, language and choosing a university in Oman, plus who this quiet country suits best.
+M: topic=study
+A: To study in Oman you apply directly to a private university, which then sponsors your student visa. Teaching is mostly in English, bachelor's fees are about OMR 2,000 to 4,500 a year and a careful student can live on OMR 300 to 450 a month.
+[[cost c=OM]]
+## Steps
+1. Shortlist three universities and check their licence with the ministry.
+2. Send certificates, passport and English score.
+3. Take placement tests for the foundation year.
+4. Pay the deposit. The university applies for the visa.
+5. Do the medical test and get your resident card.
+## Is Oman for you?
+**Yes** if you like nature, quiet study and friendly people, or want lower costs than in the UAE.
+**Maybe not** if you need many part-time jobs, English-speaking night life or a big choice of master's degrees.
+## Equivalency
+Ask your own country if it accepts the exact degree, and whether a foreign partner's name helps. Do it before you pay.
+?? Can students work in Oman?
+Work needs a permit, and many jobs are reserved for Omanis. Plan your budget without a salary.
+S: Royal Oman Police: visas | https://www.rop.gov.om
+=== oman-scholarship | oman scholarship for international students | 320 | 🎁
+T: Oman scholarships for international students
+D: Scholarships at Sultan Qaboos University and the Omani cooperation programme, what they pay and who can apply.
+M: topic=scholarship
+A: Oman offers a small number of scholarships to international students. The main ones are the Omani Programme for Cultural and Scientific Cooperation, which places students from partner countries at Omani universities, and graduate scholarships at Sultan Qaboos University with tuition, an allowance and a yearly ticket.
+[[sch c=OM n=10 cap=Scholarships_in_Oman]]
+## Sultan Qaboos University
+Full graduate scholarships can include free tuition, a monthly allowance and an annual economy ticket for students from abroad. In return you help with teaching or administration for up to 10 hours a week. A fee-only scholarship asks for 5 hours.
+## The cooperation programme
+It covers bachelor's study for citizens of selected countries, usually with fees, a stipend, housing support and a ticket. The call normally opens in summer. Check that your country is on this year's list.
+## Discounts at private universities
+Nizwa, Dhofar, GUtech and others reduce fees for high marks, siblings or need. These are easier to win than a national scholarship.
+?? Does Oman give fully funded scholarships?
+Yes, though few. Apply to other Gulf countries at the same time.
+S: Sultan Qaboos University scholarships | https://www.squ.edu.om/ps/en-us/scholarships
+S: Ministry of Higher Education, Research and Innovation | https://www.moheri.gov.om
+=== sultan-qaboos-university-ranking | sultan qaboos university ranking | 260 | 🌙
+T: Sultan Qaboos University ranking and admission for 2027
+D: SQU's rank in QS and THE, its strongest colleges, and how Omanis and international students get in.
+M: uni=sultan-qaboos-university city=muscat
+A: Sultan Qaboos University (SQU) is 306th in QS World 2027 and seventh in the QS Arab Region. In THE World 2027 it is in the 501–550 band. It is Oman's first national university, opened in 1986 in Al Khoudh, near Muscat.
+[[uni s=sultan-qaboos-university]]
+## Strong colleges
+Medicine and nursing (with its own hospital), engineering, agriculture and marine sciences, education, science, and Arabic. Research on dates, water, fisheries and genetics is known in the region.
+## Getting in
+**Omani students** apply through HEAC with their General Diploma. Medicine and engineering need marks above 90%.
+**International students** have a few places at bachelor's level through agreements, and more at master's and PhD level. Teaching assistant scholarships help with costs.
+## Campus
+One of the prettiest in the Gulf: white arches, gardens and separate walkways that keep the sun off. Most students are Omani, so a little Arabic goes far.
+?? Is SQU free?
+For admitted Omanis, yes, with allowances for many. Others pay or win a scholarship.
+S: Sultan Qaboos University | https://www.squ.edu.om
+=== cost-of-living-in-oman | cost of living in oman | 1900 | 💰
+T: Cost of living in Oman and Muscat for students
+D: Rent, food and transport in Oman in rials, a monthly student budget and how Muscat compares with other cities.
+M: topic=cost
+A: A student in Muscat needs about OMR 350 to 550 a month without tuition. A shared room costs OMR 67 to 150, a studio OMR 162 to 287, and food, phone and fun around OMR 200 to 340. Smaller cities such as Nizwa and Sohar cost less.
+[[cost city=muscat,dubai,manama,kuwait-city cap=Muscat_and_its_neighbours]]
+## A month in Muscat
+- Shared room: OMR 100
+- Food: OMR 90, cooking at home
+- Transport: OMR 30 by bus, much more with taxis
+- Phone and data: OMR 12
+- Fun and extras: OMR 40
+**About OMR 270 for a careful student**
+## The car question
+Oman is made for driving. Four friends sharing one old car often pay less than four people using taxis. Fuel is cheap. Insurance for young drivers isn't.
+## Free fun
+Beaches, wadis, forts for a small entry fee, and camping almost anywhere. A weekend trip can cost OMR 10 each.
+?? Is Oman cheaper than the UAE?
+Rent and simple food are clearly cheaper. Imported goods cost about the same.
+S: Numbeo: Muscat | https://www.numbeo.com/cost-of-living/in/Muscat
+=== average-salary-in-oman | average salary in oman | 1600 | 💼
+T: Average salary in Oman by job, in rials
+D: What accountants, engineers, nurses and managers earn in Oman, the minimum wage for Omanis and how Omanisation works.
+M: topic=work
+A: Advertised jobs in Oman averaged about OMR 6,900 a year in autumn 2026, or OMR 575 a month. Jobseeker data shows OMR 432 a month for accountants, OMR 655 for civil engineers and OMR 1,490 for project managers. Omani citizens have a minimum wage of OMR 325.
+[[pay c=OM n=17]]
+## Omanisation
+The state wants more citizens in private jobs. Some roles are closed to foreigners, and the list changes. Check that your job title is allowed before you accept.
+## Where the work is
+Oil, gas and hydrogen, ports at Sohar, Duqm and Salalah, tourism, health and construction. English is common in these fields, though Arabic lifts you quickly.
+## Is it enough?
+OMR 600 covers a comfortable single life outside the expensive parts of Muscat, with some savings. Families need housing and school support in the package.
+?? Is there income tax in Oman?
+Not on normal salaries today. A personal income tax on high incomes is planned for 2028.
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+=== is-oman-safe | is oman safe | 9900 | 🛡️
+T: Is Oman safe to live and study in? 2026 update
+D: Crime, nature, driving and the regional conflict: what current travel advice says about Oman and how students can prepare.
+M: topic=safety aud=parent
+A: Oman has very little crime and a reputation for kindness. In December 2026 the UK doesn't advise against travel to Oman, but warns that the wider region is unpredictable and that flights or airspace can close at short notice. The US says to reconsider travel. Check your own government's page before you go.
+## Everyday life
+Doors stay unlocked in many villages, and strangers will help you change a tyre. Women students usually report feeling comfortable. Dress modestly, and avoid loud arguments or insults in public or online, because both can be offences.
+## Nature is the real everyday risk
+- **Flash floods:** never cross a wadi when rain is forecast, or camp in its bed
+- **Roads:** long, fast and dark, with camels and goats
+- **Heat:** summer hikes have killed fit people. Start before sunrise, or don't start
+- **Sea:** strong currents in the south during the khareef season
+## The regional situation
+Keep a bit of money for a sudden ticket, know two routes out (the UAE by road, and Salalah's airport as well as Muscat's), register with your embassy and read official channels, not rumours. Some areas near the Yemen border have their own warnings.
+## For parents
+Private universities often arrange women's hostels with buses and a warden. Ask to speak to her by phone.
+?? Is Muscat safer than Dubai?
+Both have very low crime. The difference is size and speed: Muscat is smaller and quieter.
+S: UK travel advice: Oman | https://www.gov.uk/foreign-travel-advice/oman
+S: Numbeo safety index | https://www.numbeo.com/crime/rankings_by_country.jsp

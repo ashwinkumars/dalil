@@ -1,0 +1,305 @@
+# uae-scholarships | Scholarships and entry tests in the UAE | 🏅 | Full and partial scholarships, plus SAT, IELTS and what replaced EmSAT.
+M: c=AE topic=scholarship
+=== scholarships-in-dubai | scholarships in dubai | 1000 | 🏅
+T: Scholarships in Dubai: who gives them and how to win one
+D: Real scholarships at Dubai universities, from 15% merit awards to full waivers, with conditions and the mistakes that lose them.
+M: pillar city=dubai
+A: Most scholarships in Dubai are merit discounts of 15 to 50% for good school grades, and many are automatic when you apply. Full scholarships exist but are few. The largest awards for international students are in Abu Dhabi, at MBZUAI, Khalifa University and NYU Abu Dhabi.
+## Scholarships at Dubai universities
+- **Wollongong Dubai:** 15 to 50% for new bachelor's students, by grade
+- **Murdoch Dubai:** 50% off the foundation year, 25% off diplomas, and 15 to 40% for merit
+- **Canadian University Dubai:** 20 to 50% for UAE school results from 85 to 100%
+- **Birmingham Dubai:** up to 30%, checked automatically once you accept
+- **BITS Pilani Dubai:** merit awards of up to 75%
+- **AUD:** the Mohammed Bin Rashid scholarship, a partial or full waiver for averages of 90% and need
+- **DIDI:** up to 50% on grades and need, plus full awards for creative students
+[[sch c=AE type=merit n=12 cap=More_merit_awards]]
+## How to win one
+1. Apply early. Budgets run out by spring.
+2. Send predicted grades and ask, "Which award do these reach?"
+3. Ask if awards can be combined with sibling or early-payment discounts.
+4. Read the renewal rule. Many need a GPA of 3.0 or more each year.
+## Read the small print
+A 50% award that needs a GPA you may lose in the first term is worth less than a safe 25%. Work out both cases before you accept.
+?? Can I get a full scholarship in Dubai?
+It is rare at bachelor's level. Look at AUD's named awards, DIDI and, above all, the [funded universities in Abu Dhabi](@scholarships-in-uae).
+S: UOWD scholarships | https://www.uowdubai.ac.ae
+S: Birmingham Dubai | https://www.birmingham.ac.uk/dubai
+R: scholarships-in-uae, scholarships-for-international-students-in-uae
+=== scholarships-in-uae | scholarships in uae | 260 | 🎁
+T: Fully funded scholarships in the UAE: the honest list
+D: Which UAE scholarships really cover everything, who can win them and what "full scholarship" often leaves out.
+A: Only a few UAE scholarships are truly full. MBZUAI covers tuition, living costs and travel. NYU Abu Dhabi meets the financial need of admitted students. Khalifa University and UAE University can waive all tuition. Everything else is a discount.
+[[sch c=AE cover=full n=14 cap=Scholarships_that_cover_all_tuition_or_more]]
+## What "full" can leave out
+Housing, visa, insurance, books, flights and VAT. Khalifa University's current bachelor's scheme for international students, for example, covers part or all of tuition and pays no monthly stipend. Ask for a one-page list of what is and isn't covered.
+## Choose by your profile
+- **Top grades, any subject:** NYU Abu Dhabi
+- **Maths, coding, AI:** MBZUAI, now at bachelor's level too
+- **Engineering, science:** Khalifa University
+- **Emirati citizens:** government and employer schemes. [See them](@uae-government-scholarships)
+- **85 to 90% average:** AUS, Sharjah and Abu Dhabi University awards of 15 to 50%
+## Timeline
+August to December: tests and essays. January to March: main deadlines. April: decisions. If you start in May, plan for the year after.
+?? Are there scholarships in the UAE without IELTS?
+You may not need IELTS if you studied in English. The university decides.
+S: MBZUAI fees and funding | https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships
+=== scholarships-for-international-students-in-uae | scholarships for international students in uae | 720 | 🌍
+T: UAE scholarships for international students in 2027
+D: Scholarships in the UAE that accept applicants from abroad, with level, cover and what makes an application strong.
+A: International students can win funding in the UAE at MBZUAI, Khalifa University, NYU Abu Dhabi, UAE University, Zayed University, Al Qasimia University and AUS. Some awards that you see online are only for people already living in the UAE, so read "who can apply" first.
+[[sch c=AE who=intl n=14 cap=Open_to_international_students]]
+## Awards people forget
+- **Zayed University:** 50% or 100% tuition for a limited number of international students. The full award asks for 97%, or 95% in CBSE, plus strong maths and activities. The 50% award starts at 90%, or 85% in CBSE.
+- **Al Qasimia University, Sharjah:** full scholarships for students from many countries, with Arabic-taught programmes.
+- **IIT Delhi – Abu Dhabi:** a 75% tuition waiver for international students and Indian students living abroad.
+## What makes an application strong
+Selection teams read hundreds of forms with the same words. Give them one true thing you did, one number that proves it and one reason you need this university. Ask a teacher who knows you well for the letter, not the most senior person in the school.
+## Avoid scholarship scams
+You never pay a "processing fee" to receive a scholarship. Real ones are on the university's own website.
+?? Which UAE scholarship is easiest to get?
+Automatic merit discounts at Dubai's branch campuses. They are smaller, and much more certain.
+S: Zayed University scholarships | https://www.zu.ac.ae/main/en/undergraduate-programs/_images/tuition-scholarship
+S: IIT Delhi – Abu Dhabi fees | https://iitdabudhabi.ac.ae/undergraduate-fee-scholarship
+=== uae-government-scholarships | uae government scholarship | 480 | 🏛️
+T: UAE government scholarships: for citizens and others
+D: Government and employer scholarships for Emiratis, what non-citizens can apply for, and how the money and commitment work.
+A: Most UAE government scholarships are for Emirati citizens and, in some cases, children of Emirati mothers. They pay for study in the UAE or at top universities abroad. Non-citizens can't normally use them, but can apply to government-funded universities such as MBZUAI.
+## For Emiratis
+- **Ministry scholarships** for study abroad in priority subjects
+- **ADEK scholarships** for Abu Dhabi students. [ADEK scholarship guide](@adek-scholarship)
+- **Presidential and royal schemes** for outstanding school leavers
+- **Employer scholarships** from energy, aviation, health and defence groups, usually with a job and a work commitment afterwards
+- **Federal universities** without tuition fees for eligible citizens
+## Read the commitment
+Many sponsors ask you to work for them for as long as they paid for you. That can be a great start or a poor fit. Ask what happens if you change your major, repeat a year or resign.
+## For everyone else
+Look at the universities the government funds. [Khalifa University](@khalifa-university-scholarship), [MBZUAI](@mbzuai-scholarship) and [UAE University](@uaeu-scholarship) all admit international students with support.
+?? Does the UAE government give scholarships to foreign students?
+Not through one general scheme. The support comes from the universities it funds.
+S: Ministry of Higher Education and Scientific Research | https://www.mohesr.gov.ae
+S: ADEK | https://www.adek.gov.ae
+=== khalifa-university-scholarship | khalifa university scholarship | 3600 | ⚡
+T: Khalifa University scholarship: levels, cover and entry
+D: What Khalifa University scholarships pay at bachelor's, master's and PhD level, who can apply and how to prepare from abroad.
+M: uni=khalifa-university city=abu-dhabi
+A: Khalifa University gives international bachelor's students tuition support in tiers: strong applicants pay 0, 50 or 75% of the fee, with no monthly stipend. Graduate students can get far more: a full scholarship with a stipend, or a teaching scholarship with a 75% waiver and AED 20,000 a month for PhD students.
+[[sch uni=khalifa-university n=6 cap=Khalifa_University_awards]]
+## Bachelor's
+Tuition is AED 81,250 a year. You need at least 80% in maths and in one science (90% in the UAE's General stream), with IELTS 6.0 or TOEFL 79. The scholarship tier depends on your grades and test results, so aim well above the minimum.
+## Master's and PhD
+Research scholarships cover tuition, a monthly stipend, books and insurance. The Graduate Research Teaching Scholarship is for international PhD students who help teach. You need a strong bachelor's or master's, IELTS 6.5, and for many programmes a research match with a professor.
+## Your plan
+1. **September to November:** pick two professors and read their latest papers.
+2. **December:** write to them, take IELTS and collect references.
+3. **January to March:** apply, before the main deadlines.
+4. **April to May:** interview. Prepare to explain one project for five minutes without slides.
+?? Is Khalifa University free for international students?
+For some, yes: the top bachelor's tier pays no tuition, and funded graduate students are paid. Others pay part or all.
+S: Khalifa University admissions | https://www.ku.ac.ae/undergraduate-admissions
+R: khalifa-university-fees, khalifa-university-acceptance-rate
+=== mbzuai-scholarship | mbzuai scholarship | 1600 | 🤖
+T: MBZUAI scholarship: what it covers and how to get in
+D: Funding at Mohamed bin Zayed University of Artificial Intelligence for bachelor's, master's and PhD students, with entry advice.
+M: uni=mbzuai city=abu-dhabi sub=computing
+A: MBZUAI in Abu Dhabi funds most of its students. Research master's and PhD students get free tuition, a stipend, airfare and health insurance. For the autumn 2027 bachelor's intake, scholarships cover tuition and the cost of living. The applied master's in AI is a paying programme.
+## What to know at each level
+- **Bachelor's in AI:** list price AED 165,260 a year, with merit scholarships that cover it for those selected
+- **MSc:** computer vision, machine learning, language processing, robotics and more, fully funded
+- **PhD:** the largest stipend and the longest contract
+- **Master's in Applied AI (MAAI):** for professionals, with a fee
+## What they look for
+Maths and programming at a high level. For the MSc, expect an online exam in linear algebra, probability, calculus and Python. Work from a public code page, a competition or a small paper counts more than a list of courses.
+## Prepare in three months
+1. Revise linear algebra and probability with past problems.
+2. Build one project from data to a written report.
+3. Ask for two references early.
+4. Write a statement about one problem you want to solve, and why there.
+## Life there
+The campus is in Masdar City, near the airport, with housing for students. Classes are small, and most classmates come from abroad. [Acceptance rate](@mbzuai-acceptance-rate) and [ranking](@mbzuai-ranking) have their own pages.
+?? Do I need a computer science degree for MBZUAI?
+No. Maths, physics and engineering graduates get in if their programming is strong.
+S: MBZUAI fees and funding | https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships
+=== nyu-abu-dhabi-scholarship | nyu abu dhabi scholarship | 590 | 🗽
+T: NYU Abu Dhabi scholarship and financial aid explained
+D: How need-based aid works at NYU Abu Dhabi, what it can cover, which forms you need and what to write about your family income.
+M: uni=nyu-abu-dhabi city=abu-dhabi
+A: NYU Abu Dhabi mainly gives need-based aid, not merit scholarships. After it admits you, it looks at what your family can pay and helps with the rest, for students of any nationality. For some families that means almost the full cost, including housing and flights.
+## What it costs without aid
+Tuition is about AED 251,800 a year (roughly US$68,600), plus housing, meals, travel and insurance. Few families pay that in full, so don't let the price stop you from applying.
+## How to apply for aid
+1. Tick the financial aid box in your application.
+2. Complete the CSS Profile with your family's income and assets.
+3. Send tax papers or employer letters, translated if needed.
+4. Explain anything unusual in a short note: a lost job, a family illness, several children in university.
+Be exact. The numbers are checked.
+## For Emirati students
+There is a separate Sheikh Mohamed bin Zayed scholarship for exceptional Emirati students and children of an Emirati parent.
+## Getting in comes first
+Admission is very selective. Strong grades matter, and so do essays, activities and the Candidate Weekend, when finalists visit campus. [Acceptance rate](@nyu-abu-dhabi-acceptance-rate) and [requirements](@nyu-abu-dhabi-requirements).
+?? Does asking for aid hurt my chances?
+Read the current policy on the NYUAD site. Always state your real need, because you usually can't add it later.
+S: NYU Abu Dhabi: financial support | https://nyuad.nyu.edu/en/admissions/undergraduate/financial-support.html
+=== uaeu-scholarship | uaeu scholarship | 390 | 🌴
+T: UAEU scholarships for international and Emirati students
+D: The Chancellor's Scholarships at UAE University: 100, 75 and 50% awards, the grades you need and what they don't cover.
+M: uni=uae-university city=al-ain
+A: UAE University's main awards are the Chancellor's Scholarships. The highest one gives a 100% discount on tuition to new students with at least 98% in Grade 12. Others give 75 or 50%. They cover tuition only, so you still pay for housing and the application.
+[[sch uni=uae-university n=10 cap=UAE_University_awards]]
+## What is left to pay
+Tuition for new students in 2026-27 is AED 2,661 per credit hour. With a 100% award that becomes zero, but a room, food, visa and insurance still cost around AED 30,000 a year in Al Ain.
+## Your options by grade
+- **98% or more:** the full award
+- **Mid 90s:** ask about the 75% award
+- **A special talent** in sport, science or art: there is an award for talented students
+- **Below that:** compare the total with [Al Ain University](@al-ain-university-fees), where credit hours start at AED 1,200
+## Graduate students
+Research and teaching assistant posts cover fees for good master's and PhD applicants. Write to the college and not only to admissions.
+?? Do I keep the UAEU scholarship every year?
+Only if you keep the GPA and credit hours in the contract. Ask for that rule before you accept.
+S: UAEU scholarships | https://www.uaeu.ac.ae
+=== aus-scholarship | american university of sharjah scholarship | 210 | 🎓
+T: American University of Sharjah scholarships: how they work
+D: Merit scholarships and need-based grants at AUS, what grades they need and how to apply with your admission.
+M: uni=american-university-of-sharjah city=sharjah
+A: AUS offers merit scholarships, named Chancellor's and President's awards, need-based grants and help for families with several children there. Full awards are few. Most students who get support receive a share of the tuition, which starts around AED 110,900 a year.
+[[sch uni=american-university-of-sharjah n=8 cap=AUS_awards]]
+## Merit or need?
+**Merit awards** look at your last three school years and test scores. **Need-based grants** look at family income and usually open after you have started, so don't count on them for the first year.
+## Raise your chances
+- Apply for the autumn intake, not spring, when most awards are decided
+- Send SAT scores even if they are optional, if they are good
+- Aim well above the 85% minimum. Competitive applicants are in the 90s
+- For architecture and design, treat the portfolio as your main exam
+## Work on campus
+Students can also earn hours as assistants in labs, libraries and offices. It is a small income, but it is safe and close to class.
+?? Does AUS give a 100% scholarship?
+A small number of students receive full support. Plan your budget without it and treat it as good news if it comes.
+S: AUS admissions | https://www.aus.edu/admissions/bachelors-degrees/application-requirements
+=== university-of-sharjah-scholarship | university of sharjah scholarship | 210 | 📚
+T: University of Sharjah scholarships and discounts
+D: Discounts for high grades, siblings, hardship and staff at the University of Sharjah, and how to ask for them.
+M: uni=university-of-sharjah city=sharjah
+A: The University of Sharjah reduces fees through scholarships of 50% and more for undergraduates with top results, a 25% hardship discount for Emiratis and smaller discounts for families. Awards apply to tuition, and each has its own rules for renewal.
+[[sch uni=university-of-sharjah n=8 cap=University_of_Sharjah_awards]]
+## Who should look here
+Students with excellent grades in health, engineering or law who want a large, traditional campus. Entry averages start at 70% and rise a lot for medicine and dentistry.
+## Steps
+1. Apply for admission first. Scholarships follow your student number.
+2. Ask for the current "discounts guidelines" document. It lists every case.
+3. Send proof on time: certificates, family book, or a letter from the sibling's college.
+4. Check whether two discounts can be added together. Usually only the higher one counts.
+## Other money
+Charities and foundations in Sharjah help students in real difficulty in later years. The student affairs office knows whom to ask, and it stays confidential.
+?? Can international students get a scholarship at the University of Sharjah?
+Academic awards are based on results. Ask which ones are open to your nationality and residence status.
+S: University of Sharjah tuition and fees | https://www.sharjah.ac.ae/Admissions/Tuition-and-Fees
+=== zayed-university-scholarship | zayed university scholarship | 140 | 🕊️
+T: Zayed University scholarship: 50% and 100% merit awards
+D: Exact grades for Zayed University's merit scholarships by curriculum, plus maths scores and activities you need to show.
+M: uni=zayed-university
+A: Zayed University gives international students a 100% tuition award for about 97% in school (95% in CBSE, 42 points in IB) and a 50% award for about 90% (85% in CBSE, 36 points in IB). You also need strong maths and three years of activities. Places are limited.
+## The two awards
+**President's Award, 100% of tuition**
+- 97% national or American, 95% CBSE, A*A at A level, 42 IB points
+- SAT Maths 650 or EmSAT 1100, or equal
+- Proof of many activities over three years
+**Academic Merit Scholarship, 50%**
+- 90% national or American, 85% CBSE, AB at A level, 36 IB points
+- SAT Maths 590 or EmSAT 900, or equal
+## What it saves
+International students pay AED 2,500 per credit hour, so a 120-credit degree costs AED 300,000. The awards save AED 150,000 or AED 300,000. Housing and living costs stay with you.
+## Show your activities well
+Collect certificates, photos with dates and letters that describe what you did, not only that you were there. Two serious commitments over three years beat ten one-day events.
+## Limited numbers
+The number of awards is tied to the number of Emirati students, so good candidates can miss out. Apply in the first round.
+?? Is Zayed University only for women?
+No. It began as a women's university, and it now teaches women and men.
+S: Zayed University tuition and scholarships | https://www.zu.ac.ae/main/en/undergraduate-programs/_images/tuition-scholarship
+=== adek-scholarship | adek scholarship | 1000 | 🏙️
+T: ADEK scholarship: who can apply and where you can study
+D: Abu Dhabi's scholarships for Emirati students: the main programme types, conditions and how to prepare a strong application.
+M: city=abu-dhabi
+A: ADEK, Abu Dhabi's education department, funds talented Emirati students to study at leading universities in the UAE and abroad. Citizenship, high grades, English scores and a priority subject are the usual conditions. Expat students can't apply, but they can look at Khalifa University, MBZUAI and NYU Abu Dhabi.
+## What it usually covers
+Tuition, a monthly allowance, flights, insurance and support from an adviser. In return you keep a minimum GPA and report your results.
+## Prepare in this order
+1. Pick subjects that the emirate needs: AI, health, energy, engineering, education, creative industries.
+2. Check that your chosen university is on the approved list, by subject and not only by name.
+3. Get your IELTS or TOEFL and SAT done by November.
+4. Apply to the university and the scholarship at the same time.
+5. Practise the interview in Arabic and English.
+## If your subject isn't covered
+Ask federal scholarships, employers in your field and the university itself. A sponsor with a job at the end may suit you better.
+## Dates and rules
+ADEK publishes its cycle each year, and conditions change. Use the official website or the TAMM app and not an old PDF.
+?? Can I study anywhere with an ADEK scholarship?
+No. You choose from approved universities, often within a world ranking limit.
+S: ADEK | https://www.adek.gov.ae
+S: TAMM | https://www.tamm.abudhabi
+=== emsat-exam | emsat exam | 4400 | 📝
+T: EmSAT: is it still required for university in the UAE?
+D: The EmSAT was dropped as a general entry requirement in November 2024. See what universities ask for now and what to do with old scores.
+M: topic=tests
+A: No. The UAE cancelled EmSAT as a general university entry requirement on 3 November 2024. Each university now sets its own rules, usually school grades plus an English test such as IELTS or TOEFL, and maths or science grades for technical degrees.
+## What universities ask for now
+- **English:** IELTS 5.5 to 6.5, TOEFL or an internal test
+- **Maths and science:** school grades, or SAT. HCT, for example, accepts SAT Maths 485 for most bachelor's degrees and 555 for engineering
+- **Health and law:** your school average and sometimes an interview
+## Do old EmSAT scores still count?
+Some universities still accept them as one option. AUS lists EmSAT English 1550 next to IELTS 6.5, and Zayed University names EmSAT Maths scores for its scholarships. Check the expiry date on your certificate.
+## What to do in Grade 12
+1. Put your energy into school grades. They count more now.
+2. Take IELTS early in the year, so you can repeat it.
+3. Take the SAT if you want engineering, an American-style university or a scholarship.
+4. Ask each university for its written entry rule for **your** curriculum.
+?? Why was EmSAT cancelled?
+The aim was to give universities more freedom and reduce pressure on students. School results and subject grades now matter more.
+S: HCT international admissions | https://hct.ac.ae/en/admissions/international-admissions/
+S: AUS English requirements | https://infodesk.aus.edu/hc/en-us/articles/115008750408-American-Curriculum
+=== sat-exam-uae | sat exam uae | 480 | ✏️
+T: SAT in the UAE: dates, cost, centres and who needs it
+D: How to register for the SAT in the UAE, what it costs, which universities want it and what score to aim for.
+M: topic=tests
+A: The SAT in the UAE is a digital test taken at schools in most emirates several times a year. It costs US$68 plus a US$43 international fee, and some centres add US$24. You need it for some American-style universities, for scholarships and to replace maths requirements.
+## Who asks for it
+- **AUS:** at least 450 in Maths for American-curriculum students
+- **HCT:** 485 in Maths for most bachelor's, 555 for engineering
+- **NYU Abu Dhabi:** one of several accepted tests. Check this year's policy
+- **KFUPM in Saudi Arabia:** 1350 or more to apply from an international school
+- **King Saud University scholarships:** 1010 or more, and 1200 for medicine
+## When to take it
+Take your first SAT in Grade 11 between March and June, then again in August or October of Grade 12. Seats in Dubai and Abu Dhabi fill up weeks ahead, so book early or try Sharjah and Al Ain.
+## Bring and prepare
+A charged laptop or tablet with the Bluebook app, passport or Emirates ID, and a snack. Do two full practice tests in the app. They are free and closest to the real one.
+?? What is a good SAT score for UAE universities?
+Above 1200 helps in most places, and 1400 and more for the most selective.
+?? Can I register without a credit card?
+You need an online payment. A parent's card or a prepaid card works.
+S: College Board: international fees | https://satsuite.collegeboard.org/sat/registration/international-testing/fees
+S: KFUPM SAT track | https://www.kfupm.edu.sa/study/international-students/apply-as-an-international-student
+=== ielts-exam-fee-uae | ielts exam fee uae | 320 | 🗣️
+T: IELTS exam fee in the UAE, and how to pay it only once
+D: The price of IELTS in the UAE, Academic or General, computer or paper, and a four-week plan to reach your score first time.
+M: topic=tests
+A: IELTS costs AED 1,590 in the UAE, at both the British Council and IDP. For university you need **IELTS Academic**. Computer tests give results in a few days and run almost daily in Dubai and Abu Dhabi, so choose them if you type well.
+## Scores universities want
+- 5.0 to 5.5: diplomas, foundation years and some bachelor's degrees
+- 6.0: most bachelor's degrees
+- 6.5: AUS, RIT Dubai, most master's degrees
+- 7.0 and more: teaching, law and some health courses
+## Do you need it at all?
+If you studied in English, a university may accept your school marks or give you its own test. Ask before you pay AED 1,590. TOEFL, PTE and Duolingo are accepted in many places too.
+## Four weeks to test day
+- **Week 1:** one full practice test, to find your weakest part
+- **Week 2:** writing. Learn the two task types and get feedback
+- **Week 3:** listening and reading, against the clock
+- **Week 4:** speaking out loud every day, then rest the day before
+## Only one part low?
+Ask about **One Skill Retake**. You repeat only one part for a lower fee, if your university accepts it.
+?? How long is an IELTS score valid?
+Two years. Don't take it too early.
+?? Is the computer test easier than paper?
+It has the same questions and marking. You can edit your writing more easily.
+S: British Council UAE | https://www.britishcouncil.ae/en/exam/ielts
+S: IDP IELTS UAE | https://ielts.idp.com/uae

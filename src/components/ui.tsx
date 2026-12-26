@@ -65,7 +65,7 @@ export function JsonLd({ data }: { data: unknown }) {
 }
 
 export function Container({ children, className = "" }: { children: React.ReactNode; className?: string }) {
-  return <div className={`mx-auto w-full max-w-7xl px-4 sm:px-6 ${className}`}>{children}</div>;
+  return <div className={`mx-auto w-full ${className.includes("max-w-") ? "" : "max-w-7xl"} px-4 sm:px-6 ${className}`}>{children}</div>;
 }
 
 export function Breadcrumbs({ lang, items }: { lang: Locale; items: { name: string; href?: string }[] }) {

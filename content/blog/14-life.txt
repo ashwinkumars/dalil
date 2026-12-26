@@ -1,0 +1,352 @@
+# gulf-life | Life, safety and choosing a city | 🌅 | Security, weather, culture and city comparisons for students and parents.
+M: topic=life
+=== is-dubai-safe | is dubai safe | 18100 | 🛡️
+T: Is Dubai safe right now? An honest answer for students
+D: Dubai's low crime, the 2026 regional conflict, what travel advice says in December 2026 and what to ask your university.
+M: pillar c=AE city=dubai topic=safety aud=parent
+A: Dubai has very low everyday crime, and life there is normal again. But the region is not calm. The UAE was attacked with missiles and drones after 28 February 2026, and universities taught online until April. In December 2026 the UK doesn't advise against travel to the UAE, while the US says to reconsider it.
+## What happened in 2026
+A war between the USA, Israel and Iran began on 28 February. Iran fired missiles and drones at several Gulf states. In the UAE, schools and universities moved online, and in-person classes came back in stages, with most campuses open again from 20 April. Attacks on the UAE stopped, though tension in the region continues.
+## What governments say now
+- **UK:** no advice against travel to the UAE, but "the risk of sudden escalation is high" and flights may be disrupted
+- **US:** Level 3, reconsider travel, for the UAE and the other five Gulf countries
+- **Canada and Australia:** high degree of caution
+- **Ireland:** avoid non-essential travel
+- **New Zealand:** Level 2, increased caution
+Your own government's page is the one that counts, also for your insurance.
+## Everyday safety
+You can walk home at night, leave a laptop on a café table and find help quickly. The UAE came first on Numbeo's 2026 country list for low crime. Your bigger daily risks are traffic, heat and online scams.
+## Five questions for your university
+1. What is the emergency plan, and may I see it?
+2. Where do students shelter in class and in the residence?
+3. Do lessons, exams and my visa continue if the campus closes?
+4. What do I get back if I can't come or must leave?
+5. Who calls my parents?
+## If you decide to go
+Register with your embassy, keep copies of papers, a power bank, cash and a small budget for a sudden ticket. Follow official UAE channels, and never film or share pictures of attacks or military sites, because it is a crime.
+?? Should I cancel my plan to study in Dubai?
+That is a family decision. Some start later, some begin online, and many are on campus today. Get the refund rule in writing and choose with open eyes.
+S: UK travel advice: UAE | https://www.gov.uk/foreign-travel-advice/united-arab-emirates
+S: The National: travel advice for the UAE, 24 December 2026 | https://www.thenationalnews.com/news/uae/2026/12/24/latest-advice-on-travel-to-uae-as-us-updates-guidance-over-regional-war/
+S: The National: UAE universities reopen, April 2026 | https://www.thenationalnews.com/news/uae/2026/04/18/what-are-the-next-steps-for-universities-in-the-uae/
+R: is-it-safe-to-study-in-the-gulf, is-dubai-safe-for-women
+=== is-it-safe-to-study-in-the-gulf | is it safe to study in the gulf | 0 | 🧭
+T: Is it safe to study in the Gulf? All six countries compared
+D: Current travel advice for the UAE, Saudi Arabia, Qatar, Oman, Bahrain and Kuwait, with a checklist for students and parents.
+M: c= topic=safety aud=parent
+A: It depends on the country and on the week. On 26 December 2026 the UK advises against all but essential travel to Saudi Arabia. For the UAE, Qatar, Oman, Bahrain and Kuwait it gives no such advice but warns that things could escalate suddenly. The US puts all six at Level 3, "reconsider travel".
+## Country by country
+- **UAE:** attacked in spring 2026, then calmer. Campuses are open. [Dubai in detail](@is-dubai-safe)
+- **Qatar:** attacked in spring. Education City taught online and reopened step by step. [Qatar](@is-qatar-safe)
+- **Oman:** the least affected of the six by UK wording, with possible flight disruption. [Oman](@is-oman-safe)
+- **Bahrain:** small and close to military sites. In April the airspace and causeway closed together. [Bahrain](@is-bahrain-safe)
+- **Kuwait:** open, with reduced flights at the airport. [Kuwait](@is-kuwait-safe)
+- **Saudi Arabia:** missiles and drones since July, including an attack on Riyadh airport in October. [Riyadh](@is-riyadh-safe)
+## How to read travel advice
+Look at three things: the **date**, the **area** and the **reason**. Advice "against all but essential travel" often cancels normal travel insurance. Study is usually not counted as essential.
+## A checklist for families
+1. Read your own government's page today, and again before each payment.
+2. Ask the university for its emergency plan and refund rule in writing.
+3. Ask if you can defer a term, or start online.
+4. Buy insurance that says what it does in a conflict.
+5. Register with your embassy on arrival.
+6. Keep two ways home and money for one sudden ticket.
+7. Decide now what would make you leave, so that you don't have to decide in panic.
+## What Dalil does
+We show current travel advice on country, city and parents' pages, and link to the official source. We are not security experts, and conditions change faster than any website.
+?? Which Gulf country is safest for students now?
+We can't promise that for any of them. By UK advice in December 2026, Saudi Arabia carries the strongest warning, and the other five don't have advice against travel.
+?? Do universities refund fees in a conflict?
+Rules differ. Many allowed online study or a later start in 2026. Get it in writing before you pay.
+S: UK foreign travel advice | https://www.gov.uk/foreign-travel-advice
+S: US travel advisories | https://travel.state.gov/en/international-travel/travel-advisories.html
+S: Times Higher Education: universities amid airstrikes | https://www.timeshighereducation.com/node/741652
+=== is-dubai-safe-for-women | is dubai safe for women | 1900 | 👩
+T: Is Dubai safe for women who study or live alone?
+D: Everyday safety for women in Dubai: streets, taxis, housing, laws and dates, with the current regional situation in mind.
+M: c=AE city=dubai topic=safety aud=parent
+A: For everyday life, Dubai is one of the easiest big cities for women: street harassment is rare and punished, transport has women's sections and people go out late. The regional conflict is a separate question that affects everyone. Read [the current situation](@is-dubai-safe) first.
+## Getting around
+- Pink taxis with women drivers, for women and families
+- A women-and-children section in every metro train and tram
+- Ride apps that show the driver and let you share your trip
+## Housing
+Choose a women-only floor or residence in your first year. Meet flatmates before you pay. Never accept a room from a landlord who asks for photos or visits without notice.
+## The law and you
+- Harassment, stalking and sending unwanted messages are crimes. Screenshots are evidence
+- Unmarried couples can live together, and public affection should stay discreet
+- Abortion and some medicines are strictly regulated
+- If you are attacked, call 999. Ask for a female officer, and contact your embassy too
+## Going out
+Watch your drink, go with a friend and agree on how you get home, as anywhere. Dress as you like at the beach and in clubs, and cover shoulders and knees in malls and old areas.
+## For parents
+Ask the residence who is awake at night, and if visitors sign in.
+?? Can women travel alone in Dubai at night?
+Most do, by taxi or metro. Trust your feeling and take the lit road.
+S: Dubai Police | https://www.dubaipolice.gov.ae
+S: UK travel advice: UAE | https://www.gov.uk/foreign-travel-advice/united-arab-emirates
+=== is-abu-dhabi-safe | is abu dhabi safe | 4400 | 🛡️
+T: Is Abu Dhabi safe for students? Crime and conflict
+D: Abu Dhabi's low crime, how campuses handled the 2026 attacks and what travel advice says now, for students and parents.
+M: c=AE city=abu-dhabi topic=safety aud=parent
+A: Abu Dhabi came first in the world on Numbeo's mid-2026 city list for low crime. The regional conflict is the real concern: the UAE was attacked in spring 2026, and universities, including NYU Abu Dhabi, closed their campuses for a time. In December 2026 the UK doesn't advise against travel, while the US says to reconsider.
+## How campuses reacted
+Teaching moved online within days. In-person study returned from 20 April, some of it hybrid. American-linked campuses were more careful, because Iran had named US-linked sites as targets. If you apply to one, ask how this changed its security.
+## Everyday life
+Calm streets, good hospitals, strict traffic cameras and helpful police. The heat from June to September is the most common reason students see a doctor.
+## Prepare without panic
+1. Save 999 for police, 998 for ambulance and your university's emergency line.
+2. Know the inner room or shelter in your building.
+3. Turn on official phone alerts.
+4. Don't film air defence or damage. It is illegal.
+## For parents
+Universities with housing on campus can count and contact students quickly. That is a good reason to choose it in the first year.
+?? Is Abu Dhabi safer than Dubai?
+Both have very low crime and the same national situation. Abu Dhabi is quieter.
+S: UK travel advice: UAE | https://www.gov.uk/foreign-travel-advice/united-arab-emirates
+S: The National: next steps for UAE universities | https://www.thenationalnews.com/news/uae/2026/04/18/what-are-the-next-steps-for-universities-in-the-uae/
+S: Numbeo city safety index | https://www.numbeo.com/crime/rankings.jsp
+=== dubai-vs-abu-dhabi | dubai vs abu dhabi | 14800 | ⚖️
+T: Dubai vs Abu Dhabi for students: which city fits you?
+D: Dubai and Abu Dhabi compared on universities, rent, jobs, transport and fun, to help students and families decide.
+M: c=AE city=abu-dhabi
+A: Choose Dubai for the widest choice of universities, more internships and more to do. Choose Abu Dhabi for better-funded universities, calmer streets and slightly lower rent. They are 90 minutes apart, so you can enjoy both wherever you live.
+[[vs a=dubai b=abu-dhabi]]
+## Universities
+Dubai has more than fifty, mostly branch campuses you pay for. Abu Dhabi has fewer, but Khalifa University, MBZUAI and NYU Abu Dhabi can pay for you. If you have top grades and little money, Abu Dhabi wins easily.
+## Jobs
+Dubai: media, tourism, retail, technology, start-ups, finance in DIFC. Abu Dhabi: energy, sovereign funds, research, culture, finance in ADGM. Part-time jobs are easier to find in Dubai.
+## Getting around
+Dubai has a metro. In Abu Dhabi you rely on buses, bikes and taxis. Without a car, Dubai is simpler.
+## Free time
+Dubai never stops, and it tempts you to spend. Abu Dhabi has better museums, cleaner beaches and quieter evenings.
+## The choice in one line
+Want energy and options? Dubai. Want focus and funding? Abu Dhabi.
+?? Is it possible to live in Dubai and study in Abu Dhabi?
+Yes, by intercity bus or car, but three hours a day on the road gets old fast.
+S: Numbeo comparison | https://www.numbeo.com/cost-of-living/
+=== sharjah-vs-dubai | sharjah vs dubai | 6600 | 🔁
+T: Sharjah vs Dubai: where should a student live?
+D: Rent, commuting, rules and campus life in Sharjah and Dubai compared, with a simple test to decide.
+M: c=AE city=sharjah
+A: Live where you study. If your university is in Sharjah, enjoy lower rent and a real campus district. If it is in Dubai, living in Sharjah only makes sense if you save at least AED 800 a month after transport and can accept one to three hours of travel a day.
+[[vs a=sharjah b=dubai]]
+## Rules feel different
+Sharjah has no alcohol, asks for more modest clothes and limits mixed sharing in some buildings. Many families prefer that. If you want late nights and mixed flats, Dubai will feel easier.
+## Culture
+Sharjah has the best cluster of museums in the Emirates, a famous book fair and a calmer rhythm. Dubai has concerts, start-ups and beaches that stay open late.
+## The one-week test
+Before you sign in Sharjah, travel to your Dubai campus for five mornings at the real time. Write down minutes and money. Most people know the answer by Wednesday.
+## Universities
+[Sharjah's universities](@universities-in-sharjah) are fewer and larger. [Dubai's](@universities-in-dubai) are many and mostly small.
+?? Is Sharjah safer than Dubai?
+Both have very low crime. Sharjah feels more like a family city.
+S: RTA | https://www.rta.ae
+=== dubai-vs-doha | dubai vs doha | 1600 | 🏙️
+T: Dubai vs Doha for students: choice or funding?
+D: Compare Dubai and Doha on universities, scholarships, rent, transport and lifestyle before you apply.
+M: c= city=doha
+A: Dubai gives you choice: over fifty universities, several start dates and many jobs. Doha gives you concentration: a few excellent universities, strong scholarships and a smaller, quieter city. Strong students who need money should look at Doha first.
+[[vs a=dubai b=doha]]
+## Studying
+In Doha you compete for seats at Qatar University, HBKU or the American campuses in Education City. In Dubai you can almost always find a place, and then pay for it.
+## After graduation
+Dubai has more openings for beginners. Doha pays engineers and nurses a little better, and hires fewer of them.
+## Daily life
+Both have new metros. Dubai's network is longer, and Doha's is cheaper and emptier. Doha has world-class museums and a lovely old market. Dubai has everything else.
+## Security
+Both cities were affected by the attacks of spring 2026. Read [the current advice](@is-it-safe-to-study-in-the-gulf) for both countries.
+?? Is Doha cheaper than Dubai?
+Rent for a shared room starts lower, near QAR 1,830 against AED 2,650, and the two currencies are almost equal.
+S: Numbeo: Doha | https://www.numbeo.com/cost-of-living/in/Doha
+=== dubai-vs-riyadh | dubai vs riyadh | 720 | 🥊
+T: Dubai vs Riyadh: study, salary and lifestyle compared
+D: Which is better for students and new graduates: Dubai or Riyadh? Universities, pay, rent, rules and current travel advice.
+M: c= city=riyadh
+A: Riyadh offers free or cheap public universities, higher first salaries for engineers and lower rents. Dubai offers more international degrees, easier rules and more English. In December 2026 there is also a security difference: UK advice warns against non-essential travel to Riyadh, and not against Dubai.
+[[vs a=dubai b=riyadh]]
+## Study
+King Saud University and KFUPM rank above every university in Dubai and can be free with a scholarship. In Dubai you pay, and you get a British, Australian or American degree without leaving the region.
+## Money
+[[pay r=civil-engineer,accountant,software-engineer]]
+Saudi engineers start higher. VAT is 15% in Saudi Arabia and 5% in the UAE.
+## Lifestyle
+Dubai is mixed, open and used to foreigners. Riyadh is changing quickly, more local, and more rewarding if you learn Arabic. Alcohol is sold in Dubai, not in Riyadh.
+## Which one now?
+If you can wait, watch the travel advice for Saudi Arabia. If you must start this year, compare Dubai, Doha and Muscat first.
+?? Is it easier to get a job in Riyadh or Dubai?
+Riyadh needs engineers, health staff and project people. Dubai has more variety and more applicants.
+S: UK travel advice: Saudi Arabia | https://www.gov.uk/foreign-travel-advice/saudi-arabia
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+=== bahrain-vs-dubai | bahrain vs dubai | 260 | 🏝️
+T: Bahrain vs Dubai for students: small island or big city?
+D: Bahrain and Dubai compared on fees, rent, social life and careers, with honest advice on who should choose which.
+M: c= city=manama
+A: Bahrain is cheaper, smaller and more personal. Dubai is bigger, faster and better for careers. If your budget is under about US$15,000 a year for everything, look at Bahrain. If you need internships in many fields, choose Dubai.
+[[vs a=manama b=dubai]]
+## Degrees
+Bahrain's star is RCSI for medicine. It also has Strathclyde and a good public university. Dubai has far more of everything, except public universities for foreigners at low fees.
+## Social life
+In Bahrain you meet the same people again and again, so friendships form quickly. In Dubai there is always somewhere new, and people leave often.
+## Work
+Banking and fintech are strong in Manama. For media, aviation, tourism or technology, Dubai has many more jobs.
+## Security
+Bahrain is an island close to military sites, and its airspace and causeway closed together for a time in April 2026. [Read the current advice](@is-bahrain-safe).
+?? Can I study in Bahrain and move to Dubai for work?
+Yes, many do. Get your degree attested before you leave.
+S: Numbeo: Manama | https://www.numbeo.com/cost-of-living/in/Manama
+=== free-things-to-do-in-dubai | free things to do in dubai | 2400 | 🎉
+T: Free things to do in Dubai: 20 ideas for students
+D: Beaches, galleries, markets, walks and events in Dubai that cost nothing, sorted by mood and season.
+M: c=AE city=dubai
+A: The best free things in Dubai are its public beaches, the fountain show, the old town by the Creek, the galleries of Alserkal Avenue, desert lakes at Al Qudra and dozens of free events in winter. You need only a nol card, water and good shoes.
+[[places city=dubai free=1 n=8]]
+## Twenty ideas
+**Sea:** Kite Beach at sunrise, JBR at night, La Mer's walls, the Jumeirah running track
+**Old city:** Al Fahidi lanes, the spice souk, the gold souk, the fish market, a one-dirham abra
+**Art:** Alserkal Avenue, DIFC's galleries, street art in Karama, design fairs at D3
+**Nature:** Al Qudra lakes, Ras Al Khor's flamingos, Mushrif Park for a few dirhams, Hatta's hiking trails
+**City:** the Dubai Fountain, the Marina walk, Dubai Water Canal
+## By season
+From November to March, live outside. From June to September, use malls, libraries and Mohammed bin Rashid Library's cool reading halls, and swim after sunset.
+## Good student habits
+Follow university clubs, Dubai Calendar and gallery nights. Many events are free if you register. Carry your student card and always ask.
+?? What can students do in Dubai at night for free?
+Walk the Marina, watch the fountain, swim at a lit night beach or play basketball on public courts.
+S: Visit Dubai | https://www.visitdubai.com/en
+=== dubai-weather-by-month | dubai weather by month | 8100 | ☀️
+T: Dubai weather by month: what students should pack
+D: Average temperatures in Dubai for every month, what each season feels like and a packing list for new students.
+M: c=AE city=dubai
+A: Dubai is warm and dry in winter, with highs of 24 to 28°C from December to March, and very hot in summer, with highs around 39 to 41°C from June to September. It rains on a few days a year, mostly between December and March.
+[[climate]]
+## If you start in September
+You arrive in heat of about 39°C with high humidity. Walk early or late, drink before you feel thirsty and don't judge the city yet. By November everyone moves outside.
+## Pack this
+- Light cotton clothes, some with long sleeves
+- One warm jumper. Classrooms, buses and cinemas are cold
+- A light jacket for January nights in the desert
+- Sunscreen, cap, reusable bottle
+- One smart outfit and one modest one
+Umbrella: optional. Winter boots: leave them at home.
+## Rain and dust
+A strong storm can flood roads for a day, as in April 2024. Universities switch to online classes when that happens. Dust in spring can trouble asthma, so bring your inhaler and prescription.
+## Summer plans
+Most students travel home, do an internship or take a summer course in July and August.
+?? What is the coldest month in Dubai?
+January, with nights around 14°C and days around 24°C.
+S: World Meteorological Organization: Dubai | https://worldweather.wmo.int
+=== best-time-to-visit-dubai | best time to visit dubai | 18100 | 🗓️
+T: Best time to visit Dubai to see universities
+D: When to visit Dubai for campus tours, open days, good weather and lower prices, with a three-day plan for families.
+M: c=AE city=dubai
+A: November to March is the best time to visit Dubai, with days of 24 to 30°C. For families who want to see universities, choose a weekday in **February or late October**: campuses are full, open days are on and prices are lower than at New Year.
+## By purpose
+- **Campus visits:** October, November, February, March. Avoid exam weeks and public holidays
+- **Lowest prices:** June to August, if you can take the heat. Campuses are quiet then
+- **Beach and desert:** December to March
+- **Events:** November to January
+- **Ramadan:** a special atmosphere, with shorter working hours. Check the dates before you book
+## Three days for a future student
+**Day 1:** two universities in Academic City, lunch in a student cafeteria, one student residence
+**Day 2:** two in Knowledge Park or a day in Sharjah's University City, evening at the Marina
+**Day 3:** meet a student from your country, ride the metro at rush hour, see Old Dubai
+## Check before you book
+Look at your government's travel advice, because flights in the region can change suddenly. Choose flexible tickets.
+## Can't travel?
+Take our [virtual tours](/virtual-tours) and write down questions for a video call with admissions.
+?? Is December a good time to visit Dubai?
+The weather is lovely, but prices are the highest of the year and universities close for the holidays.
+S: Visit Dubai | https://www.visitdubai.com/en
+=== dubai-dress-code | dubai dress code | 2400 | 👕
+T: Dubai dress code for students: campus, mall and beach
+D: What to wear in Dubai at university, in malls, at the beach, in mosques and at work, for women and men.
+M: c=AE city=dubai
+A: Dubai asks for respectful clothes in public: shoulders and knees covered is a good rule in malls, offices and old areas. Swimwear is fine at the beach and pool, and nowhere else. No one has to wear an abaya or headscarf, except inside a mosque.
+## On campus
+Jeans, T-shirts, dresses and trainers are normal at branch campuses. A few universities, such as those in Sharjah, have a stricter written code. Read it before you pack.
+## By place
+- **Malls:** cover shoulders, midriff and thighs. Security may ask you politely
+- **Mosque visits:** long sleeves, long trousers or skirt. Women cover their hair. Many mosques lend abayas
+- **Office or internship:** smart. A blazer helps, because the air conditioning is strong
+- **Clubs and restaurants:** dress up. Some refuse shorts or sandals for men
+- **Gym:** normal sports clothes, and put something over them outside
+## Ramadan
+Dress a little more modestly in the daytime. Eating and drinking in public is more relaxed than before, but be discreet.
+## Sharjah is different
+It is stricter: no short shorts or bare shoulders in public, for anyone.
+?? Can I wear shorts in Dubai?
+Yes, ideally to the knee in malls. Very short ones belong to the beach.
+S: Visit Dubai: local customs | https://www.visitdubai.com/en
+=== indian-food-in-dubai | indian food in dubai | 720 | 🍛
+T: Indian food in Dubai: cheap eats for homesick students
+D: Where Indian students eat well for little in Dubai: Karama, Bur Dubai, Al Nahda and near Academic City, with typical prices.
+M: c=AE city=dubai
+A: Dubai may have the best Indian food outside India. In Karama, Bur Dubai, Deira and Al Nahda you can eat a full vegetarian thali or biryani for about AED 15 to 25. Near Academic City, small canteens in International City and Silicon Oasis serve students until late.
+## Where to go
+- **Meena Bazaar and Al Fahidi:** chaat, sweets and South Indian breakfast
+- **Karama:** Kerala meals, Andhra biryani, Goan fish
+- **Al Nahda and Al Qusais:** Gujarati and Punjabi places, on the Green Line
+- **International City:** cheap mixed Asian food
+## Feel at home
+Vegetarian and Jain menus are common. Supermarkets such as Lulu sell every dal, flour and spice you know. Many families run monthly tiffin services for AED 300 to 500, a favourite with students in shared flats.
+## Cook once a week
+Buy vegetables at the fruit market, cook dal and sabzi for four days and share the cost with a flatmate. You will spend half of what delivery costs.
+## Festivals
+Diwali, Onam, Navratri and Holi are celebrated on campuses and in big community events. You won't be alone.
+?? Is vegetarian food easy to find in Dubai?
+Very. Every area with Indian families has pure vegetarian restaurants.
+S: Visit Dubai: food | https://www.visitdubai.com/en
+=== best-area-to-live-in-abu-dhabi | best area to live in abu dhabi | 320 | 🏘️
+T: Best areas to live in Abu Dhabi for students
+D: Where to live in Abu Dhabi by university and budget: Al Reem, Khalifa City, Mussafah, Saadiyat and the main island.
+M: c=AE city=abu-dhabi topic=cost
+A: Choose your area by your university. Al Reem Island is best for Sorbonne, Khalifa City and Mohammed Bin Zayed City for Abu Dhabi University and Zayed University, and Masdar City for MBZUAI. Mussafah and Baniyas are the cheapest. NYU Abu Dhabi students live on campus on Saadiyat.
+## Area by area
+- **Al Reem Island:** new towers, walkable, sea views, higher rent
+- **Khalifa City:** villas split into flats, quiet, cheaper rooms. You need a bus or car
+- **Mohammed Bin Zayed City and Shabiya:** simple flats, good food, low prices
+- **Tourist Club and Hamdan Street:** old city centre, buses everywhere, cheap meals
+- **Masdar City:** green, close to the airport, few flats
+- **Mussafah:** workshops and low rent, long bus rides
+## Check the bus first
+There is no metro. Use the Darbi app to test your trip at 7:30 on a weekday. A room that costs AED 300 less and adds an hour a day isn't a bargain.
+## Prices
+[[cost city=abu-dhabi]]
+## Villas shared by room
+They are common and cheap. Make sure your name can be registered in Tawtheeq, the official rental system. Without it you may have trouble with visas and parking.
+?? Is Al Reem Island good for students?
+Yes for location and safety from traffic, less so for a small budget.
+S: Abu Dhabi Mobility | https://admobility.gov.ae
+=== best-universities-in-the-middle-east | best universities in middle east | 1000 | 🏆
+T: Best universities in the Middle East: the Gulf's top 20
+D: The Gulf's twenty best universities in QS World 2027 across six countries, with which ones fund international students.
+M: c= topic=unis
+A: Of the six Gulf countries, Saudi Arabia, Qatar and the UAE have the highest-ranked universities. KFUPM leads at 63rd in QS World 2027, followed by King Saud University (107), Qatar University (109), Khalifa University (147) and King Abdulaziz University (200).
+[[rank n=20 cap=Top_20_in_the_Gulf]]
+## Funding matters more than five places
+Several of these give foreign students money: KFUPM, King Saud, King Abdulaziz, Qatar University, HBKU, Khalifa University and UAE University. Compare the scholarship, not only the rank. [Saudi scholarships](@saudi-arabia-scholarship), [Qatar](@qatar-scholarship), [UAE](@scholarships-in-uae).
+## Not in this table
+**KAUST** and **MBZUAI** teach mainly graduates. **NYU Abu Dhabi**, **Georgetown**, **Northwestern** and **Cornell** in Doha share their home university's rank. All are among the best places to study in the region.
+## Outside the Gulf
+The wider Middle East has other strong names, such as the American University of Beirut, Tel Aviv University, the Hebrew University, METU and Cairo University. Dalil covers the six Gulf countries only.
+?? Which Middle East country is best for studying?
+For free or funded study, Saudi Arabia and Qatar. For choice and work, the UAE. Check the current travel advice for each.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+=== gulf-universities | gulf university | 8100 | 🌊
+T: Gulf universities explained: names people mix up
+D: GUST, Gulf University Bahrain, Arabian Gulf University, Gulf Medical University and Gulf College: which is which?
+M: c= topic=unis
+A: "Gulf University" can mean five different places. Gulf University is in Bahrain, Gulf University for Science and Technology (GUST) in Kuwait, Arabian Gulf University in Bahrain, Gulf Medical University in Ajman and Gulf College in Oman. Check the country before you apply.
+[[unis only=gulf-university-for-science-and-technology,gulf-university,arabian-gulf-university,gulf-medical-university,gulf-college cap=The_five_"Gulf"_universities]]
+## Which is which?
+- **Gulf University, Sanad, Bahrain:** private, business, engineering, law and media
+- **GUST, West Mishref, Kuwait:** private, business, computing, English, ranked 451–500 in THE World 2027
+- **Arabian Gulf University, Manama:** a public graduate university owned by the Gulf states, known for medicine
+- **Gulf Medical University, Ajman, UAE:** private, medicine, dentistry, pharmacy and nursing. [Fees](@gulf-medical-university-fees)
+- **Gulf College, Muscat, Oman:** private, UK-linked business and computing degrees
+## Looking for all universities in the Gulf?
+Dalil lists 255 of them in six countries. Start with the [directory](/universities), or read the guides for the [UAE](@universities-in-uae), [Saudi Arabia](@universities-in-saudi-arabia), [Qatar](@universities-in-qatar), [Oman](@universities-in-oman), [Bahrain](@universities-in-bahrain) and [Kuwait](@universities-in-kuwait).
+?? Is Gulf University in Bahrain accredited?
+It is licensed by Bahrain's Higher Education Council. Read its latest BQA review for quality.
+S: Higher Education Council, Bahrain | https://hec.gov.bh

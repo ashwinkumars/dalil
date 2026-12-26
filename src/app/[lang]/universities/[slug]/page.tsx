@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink, MapPin, CalendarDays, Home, GraduationCap, Clock, Award, Languages, Wallet, ArrowRight, BadgeCheck } from "lucide-react";
+import { PostLinks } from "@/components/PostLinks";
+import { Feedback } from "@/components/Feedback";
 import { hasLocale, htmlLang, locales, intlLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { fmt, money } from "@/i18n/format";
@@ -583,6 +585,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
           </Link>
         </Container>
       ) : null}
+      <Container className="pb-8"><PostLinks lang={lang} d={d} uni={u.slug} /><Feedback lang={lang} d={d} /></Container>
       <span hidden>{locales.length}</span>
     </>
   );

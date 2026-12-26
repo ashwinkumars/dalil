@@ -1,0 +1,269 @@
+# uae-postgrad | MBA, master's and PhD in the UAE | 📈 | Postgraduate study, from part-time MBAs to funded PhDs.
+M: c=AE topic=postgrad sub=business
+=== mba-in-dubai | mba in dubai | 2900 | 📈
+T: MBA in Dubai: 2026–27 fees, best schools and entry rules
+D: Compare MBAs in Dubai by total cost, length and entry: Manchester, SP Jain, Middlesex, IIM Ahmedabad, Symbiosis and more.
+M: pillar city=dubai
+A: An MBA in Dubai costs anything from AED 45,000 to almost AED 300,000. Most take one to two years, and many are taught at weekends for people who work. Choose by who hires from the programme and who your classmates will be, more than by the brochure.
+## MBA fees in Dubai
+[[unis c=AE city=dubai fee=mba sort=fee n=20 cap=MBAs_in_Dubai_by_yearly_fee]]
+## Four groups of MBA
+- **Under AED 70,000 a year:** Symbiosis, Wollongong, Amity, Manipal. Good for a first step into management.
+- **AED 90,000 to 130,000:** Middlesex, Canadian University Dubai, De Montfort.
+- **AED 150,000 and above:** SP Jain, Hult, UCL's health MBA, Manchester's part-time Global MBA at about £42,064 in total.
+- **For experienced managers:** [IIM Ahmedabad Dubai](@iim-ahmedabad-dubai) at US$80,000 and [INSEAD in Abu Dhabi](@insead-abu-dhabi).
+## What schools ask for
+A bachelor's, two to five years of work, IELTS around 6.5, and at the top end a GMAT or GRE. [MBAs that waive the test](@mba-colleges-in-dubai) are common, which is fine if the class is strong.
+## Will it pay back?
+Work out your sum honestly. If the MBA costs AED 120,000 and lifts your salary by AED 3,000 a month, it pays back in a little over three years. If your employer pays half, it takes under two. We have a [free sponsorship pack](/employer-sponsorship) to help you ask.
+?? Is an MBA in Dubai worth it?
+Yes, if you have work experience and want to grow in the Gulf. Straight after a bachelor's, a job usually teaches you more.
+?? How long is an MBA in Dubai?
+One year full time at most schools, 18 to 24 months part time.
+S: Middlesex University Dubai fees | https://www.mdx.ac.ae/studentfinance/tuition-fees
+S: Alliance Manchester Business School | https://www.alliancembs.manchester.ac.uk/study/mba/global-part-time-mba/fees-funding/
+R: mba-fees-in-dubai, mba-in-uae, executive-mba-dubai
+=== mba-fees-in-dubai | mba fees in dubai | 880 | 💵
+T: MBA fees in Dubai: total cost, not only tuition
+D: Total MBA cost in Dubai with VAT, books, lost salary and instalments, using published fees from eight schools.
+M: city=dubai
+A: Tuition for a Dubai MBA starts at AED 45,000 (Symbiosis) and AED 47,775 a year (Manipal, evening). The middle of the market is AED 90,000 to 120,000. Big international names cost AED 150,000 to 300,000. The largest cost for full-time students is the salary they give up.
+[[unis c=AE city=dubai fee=mba sort=fee n=16]]
+## Read the price correctly
+- **Per year or in total?** Manipal's MBA is priced per year and takes two years. Others quote the whole programme.
+- **VAT:** 5% on AED 100,000 is AED 5,000.
+- **Seat deposit, exam and graduation fees:** often AED 2,000 to 6,000 together.
+- **Study trips:** ask if flights are included.
+## Three sample totals
+1. **Manipal evening MBA:** AED 47,775 × 2 = AED 95,550, and you keep your job.
+2. **Middlesex MBA:** AED 89,964 for the programme.
+3. **IIM Ahmedabad Dubai:** US$80,000, about AED 294,000, plus a year without salary.
+## How people pay
+Monthly instalments, employer support and personal loans from UAE banks. Before borrowing, ask the school for its early-payment and alumni discounts, because some reach 10 to 25%.
+?? Which is the cheapest MBA in Dubai?
+Among published prices, Symbiosis at AED 45,000 a year is one of the lowest.
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+S: IIM Ahmedabad Dubai fees | https://www.iima.ac.in/iima-dubai-campus/academic-dubai/one-year-mba/fees-financing-and-scholarships
+=== mba-in-dubai-for-indian-students | mba in dubai for indian students | 260 | 🇮🇳
+T: MBA in Dubai for Indian students: cost in rupees and value
+D: Should you take an MBA in Dubai or in India? CAT, costs in rupees, visas, jobs and the schools Indian students choose.
+M: city=dubai
+A: Most Dubai MBAs don't need the CAT. Indian students usually compare SP Jain, IMT, Symbiosis, Manipal, Amity and IIM Ahmedabad's Dubai campus. A mid-range MBA with living costs comes to about AED 150,000 to 200,000, which is roughly ₹38 to 51 lakh.
+[[unis only=symbiosis-dubai,manipal-dubai,amity-university-dubai,imt-dubai,sp-jain-dubai,iim-ahmedabad-dubai fee=mba cap=Popular_with_Indian_curriculum_students]]
+## Dubai or India?
+- A **top-20 Indian school** has stronger campus placement, and salaries that go a long way at home.
+- **Dubai** makes more sense if you want to build your career in the Gulf, have family here or already work in the city.
+- A **low-ranked school in either place** rarely changes your salary. Spend the money on experience instead.
+## Placement: ask for the real numbers
+Ask each school for last year's list: how many students, how many found jobs, median salary and how many went back to an old employer. A percentage without a total means very little.
+## Visa after the MBA
+You can look for work on a job-seeker visa for 60, 90 or 120 days, or move straight to a work visa if you have an offer. [Job-seeker visa explained](@dubai-job-seeker-visa).
+?? Is a Dubai MBA valid in India?
+Private employers accept it. For government jobs or a PhD, ask about equivalence with the Association of Indian Universities first.
+S: IIM Ahmedabad Dubai admissions | https://www.iima.ac.in/iima-dubai-campus/academic-dubai/one-year-mba/admissions
+=== mba-in-abu-dhabi | mba in abu dhabi | 210 | 🏛️
+T: MBA in Abu Dhabi: INSEAD, ADU and ADSM compared
+D: MBA options in Abu Dhabi for young managers, government staff and executives, with fees and how to choose.
+M: city=abu-dhabi
+A: Abu Dhabi has three clear MBA choices. INSEAD is the global name, at about €112,600 for the class starting in August 2027. Abu Dhabi University offers a flexible part-time MBA at AED 88,200. The Abu Dhabi School of Management focuses on entrepreneurs, at AED 110,000.
+[[unis c=AE city=abu-dhabi fee=mba n=6 cap=MBAs_in_Abu_Dhabi]]
+## Who studies where
+- **INSEAD:** people aiming at consulting, finance or international careers. Students move between France, Singapore and Abu Dhabi. [More about INSEAD here](@insead-abu-dhabi).
+- **Abu Dhabi University:** managers in banks, energy and government who study in the evening.
+- **ADSM:** people building a company, with links to Abu Dhabi's Chamber of Commerce.
+## Why the capital
+Energy, sovereign funds, healthcare and government groups have their head offices here. If you work for one of them, ask HR first, because many fund study that helps their work.
+## Commuting from Dubai
+Some students drive over for weekend classes. It is about 90 minutes each way, so check how many weekends are on campus.
+?? Is there an MBA in Abu Dhabi without GMAT?
+Yes. Abu Dhabi University and ADSM can admit on experience and grades. INSEAD needs GMAT or GRE.
+S: INSEAD Middle East campus | https://www.insead.edu/about-insead/middle-east-campus
+=== mba-in-uae | mba in uae | 720 | 🧭
+T: MBA in the UAE: accreditation, length and choosing well
+D: How to compare MBAs across the UAE: AACSB, AMBA, local accreditation, classmates, timetable and the questions that reveal quality.
+A: Compare UAE MBAs on four things in this order: local accreditation, classmates, timetable and price. International labels such as AACSB, AMBA and EQUIS come next. A famous name with a timetable you can't keep is the wrong MBA.
+## Local accreditation first
+Check that the MBA is accredited by the ministry's commission, or at least licensed by KHDA for a Dubai branch campus. Without this, a promotion in a government company may be refused.
+## Ask to see the class
+The people next to you are half the value. Ask for the average age, years of work, industries and nationalities of the current group. If the school can't tell you, that is an answer.
+## Outside Dubai
+[[unis only=abu-dhabi-university,abu-dhabi-school-of-management,al-ain-university,aurak,city-university-ajman,ajman-university,american-university-of-sharjah,insead-abu-dhabi,greater-manchester-rak fee=mba cap=MBAs_in_the_other_emirates]]
+These are often cheaper than Dubai, with the same local accreditation.
+## Full time or part time?
+Part time wins for most people here, because your visa, home and income depend on your job. Full time suits those who are changing country or career.
+## Specialised or general?
+Choose a general MBA if you want to lead. Choose a specialised master's in finance, supply chain or health if you want to be the expert.
+?? Which MBA is best in the UAE?
+INSEAD has the strongest global rank. For local careers, AUS, Abu Dhabi University, Manchester and Heriot-Watt are respected.
+S: Commission for Academic Accreditation | https://caa.ae/Pages/Institutes/All.aspx
+S: AMBA accredited programmes | https://www.associationofmbas.com
+=== online-mba-uae | online mba uae | 390 | 💻
+T: Online MBA in the UAE: what is recognised and what isn't
+D: How to choose an online or blended MBA in the UAE without wasting money, with recognition rules and good questions.
+A: An online MBA can be a good choice in the UAE if the university is licensed here or well known abroad, and if your employer accepts it. For government jobs, an MBA from a foreign online provider may not be recognised, so check with the ministry first.
+## Three safe kinds
+1. **UAE-licensed and blended**, such as HBMSU or the part-time MBAs of Dubai campuses
+2. **A well-known university abroad** with its own accreditation and supervised exams
+3. **Global MBAs with workshops in Dubai**, such as Manchester's part-time MBA, where you study online and meet in the city
+## What you lose online
+Chance meetings, class dinners and the friend who tells you about a job. Pick a programme with at least a few days in person.
+## Set yourself up
+Block ten to twelve hours a week, tell your family which evenings are taken, and join a study group in the first week. Most people who leave an online MBA do so in the first four months.
+## Costs
+Expect AED 30,000 to 160,000. Very cheap "MBAs" from unknown institutes aren't a bargain, because the certificate has no use.
+?? Is an online MBA accepted for a UAE golden visa?
+Golden visa rules look at recognised degrees and other conditions such as salary. A degree the ministry doesn't recognise won't help.
+S: Ministry of Higher Education and Scientific Research | https://www.mohesr.gov.ae
+=== executive-mba-dubai | executive mba dubai | 260 | 👔
+T: Executive MBA in Dubai: fees and who should take one
+D: EMBAs in Dubai from AED 119,899 to over AED 300,000: entry, timetable, sponsorship and the difference from an MBA.
+M: city=dubai
+A: An executive MBA is for people with roughly eight or more years of work, including time leading a team. In Dubai, Middlesex offers a wide choice at AED 119,899, Manchester's Global Executive MBA costs £44,250, and London Business School runs one of the best-known programmes in the city.
+## EMBA or MBA?
+The subjects are similar. The classmates are not. EMBA groups are older, teach each other through real cases and rarely change career completely. If you want to switch industry, a normal MBA gives you more time and career support.
+## Middlesex's specialised EMBAs
+Middlesex lists EMBAs in finance, healthcare, project management, aviation, real estate, supply chain, sustainability and AI, all at the same fee. Specialising helps if your next job has that word in its title.
+## Getting your company to pay
+1. Link the course to a problem your company has this year.
+2. Offer a return: a project, a training session, or staying for two years.
+3. Ask for half if the full amount is refused.
+Our [sponsorship pack](/employer-sponsorship) writes the letter for you.
+## Time
+Expect one long weekend a month plus reading. Ask the school for next year's exact dates and check them against your busiest season.
+?? Does an executive MBA need GMAT?
+Usually not. Schools look at your career, an interview and sometimes a short executive assessment.
+S: Middlesex University Dubai fees | https://www.mdx.ac.ae/studentfinance/tuition-fees
+S: University of Manchester Dubai | https://www.manchester.ac.ae/study
+=== mba-colleges-in-dubai | mba colleges in dubai | 1300 | 🏢
+T: MBA colleges in Dubai: the list, with no-GMAT options
+D: Every college in Dubai with an MBA or business master's, with those that don't need GMAT and how to compare class quality.
+M: city=dubai
+A: More than 25 colleges in Dubai offer an MBA or a business master's. Most don't ask for GMAT and look at your degree, experience and English instead. Use the list to pick five, then visit the two that answer your questions best.
+[[unis c=AE city=dubai level=mba n=30 fee=mba cap=Colleges_with_an_MBA_in_Dubai]]
+## No GMAT, but not no standards
+A school that skips the GMAT should ask for something else: an interview, an essay or three years of work. If it asks for nothing except a deposit, think about who will sit beside you.
+## Five signs of a good MBA college
+- You can meet a professor, not only a sales adviser
+- The timetable for the whole year is published
+- Alumni answer you on LinkedIn, and their jobs are real
+- Classes have fewer than 40 people
+- The refund rule is on the website
+## Weekend and evening MBAs
+Manipal's international business MBA runs in the evening and at weekends, with starts in January, March, July and September. Heriot-Watt, Middlesex, Bradford and Strathclyde also build timetables around work.
+?? Can I do an MBA in Dubai without work experience?
+Some colleges allow it. A specialised master's is usually a better buy at that stage.
+S: KHDA higher education directory | https://web.khda.gov.ae/en/education-directory/Higher-Education
+=== masters-in-dubai | masters in dubai | 1900 | 🎓
+T: Master's in Dubai: programmes, fees and entry for 2027
+D: One-year master's degrees in Dubai by subject and price, what grades you need and whether it leads to a visa or job.
+M: city=dubai sub=
+A: A master's in Dubai usually takes one year full time or two years part time. Tuition runs from about AED 42,000 to 180,000. Business, computing, engineering management, data and education have the widest choice, and most classes meet in the evening.
+[[unis c=AE city=dubai level=master fee=master sort=fee n=20 cap=Master's_fees_in_Dubai]]
+## Entry
+- A bachelor's with at least a second-class or 2.5 to 3.0 GPA
+- IELTS 6.0 to 6.5, or a degree taught in English
+- One or two years of work for some business courses
+## Which master's changes your pay?
+**Data and AI**, **supply chain**, **construction project management** and **healthcare management** match real shortages. A general management master's straight after a management bachelor's adds very little. If two courses look the same, choose the one with a company project.
+## Cheaper than you expect
+Look outside the city too. At Sorbonne Abu Dhabi, a two-year master's costs AED 143,400 to 166,400 in total. At MBZUAI, research master's degrees are fully funded. See [master's in the UAE](@masters-in-uae).
+## Work and visa
+A university can sponsor your residence visa while you study. Many part-time master's students already hold a work visa and don't need another one.
+?? Can I do a master's in Dubai in one year?
+Yes, at most branch campuses.
+S: Sorbonne University Abu Dhabi fees | https://www.sorbonne.ae/education/fees-scholarships/payment-schedules
+R: masters-in-uae, mba-in-dubai, masters-in-dubai-for-indian-students
+=== masters-in-uae | masters in uae | 720 | 🧑‍🎓
+T: Master's in the UAE: funded places and public universities
+D: Fully funded master's degrees at Khalifa University and MBZUAI, fees at UAEU and Sorbonne, and how to apply from abroad.
+M: sub=
+A: The UAE is one of the few places where a strong student can get a master's paid for, with a salary on top. Khalifa University and MBZUAI both do this for research students. Elsewhere, expect AED 40,000 to 110,000 a year.
+## Where the money is
+- **MBZUAI, Abu Dhabi:** tuition, a stipend, travel and insurance for research MSc students in AI.
+- **Khalifa University:** scholarships that cover tuition and pay a monthly stipend, which rises to AED 20,000 in its graduate research teaching scheme.
+- **UAE University:** teaching and research assistant posts for good applicants.
+[[unis c=AE level=master fee=master ranked n=12 cap=Master's_at_ranked_universities]]
+## A strong application in five parts
+1. Write to a professor whose work you have read. Two honest paragraphs are enough.
+2. A statement that says what you want to find out, not how much you love learning.
+3. Two references from people who taught you.
+4. IELTS 6.5 or TOEFL 90 or so to be safe.
+5. A one-page CV with projects, code or lab skills.
+## When to apply
+For August, most funded places close between January and April. Late applicants can still get in, but the money has gone.
+?? Can I bring my family on a student visa in the UAE?
+Sponsoring family normally depends on your income and housing. Ask your university's visa office about your case.
+S: MBZUAI fees and funding | https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships
+S: Khalifa University | https://www.ku.ac.ae
+=== masters-in-dubai-for-indian-students | masters in dubai for indian students | 320 | 🧳
+T: Master's in Dubai for Indian students: fees, visa, jobs
+D: A clear plan for Indian graduates: three-year degrees, costs in rupees, loans, part-time work and life after a Dubai master's.
+M: city=dubai sub=
+A: Indian graduates can join most master's programmes in Dubai with 50 to 60% in a bachelor's and good English. A three-year degree is accepted at most UK, Indian and Australian campuses. Budget AED 100,000 to 160,000 for a one-year course with living costs, or about ₹25 to 41 lakh.
+## Your three-year degree
+UK and Indian campuses accept a three-year BCom, BBA or BSc. American-style universities may ask for four years or a bridging term. Get the answer by email before you pay an application fee.
+## Loans from India
+Several Indian banks lend for study in the UAE, usually with a parent as co-borrower. Bank of Baroda, for example, lends without collateral up to a limit for listed institutes. Compare [lenders in India](/student-loans/india), and ask if your university is on their list.
+## Can you earn while you study?
+Part-time work is allowed with a permit. It helps with food and transport, and it rarely covers tuition. Evening timetables at Middlesex, Manipal and Heriot-Watt make a full-time job possible if you already have a work visa.
+## After graduation
+You are three to four hours from home, in the same industries you know, with a large professional network from India. The first salary may look low once you subtract rent. Read [average salary in Dubai](@average-salary-in-dubai) before you decide.
+?? Which master's is best in Dubai for Indian students?
+Data science, supply chain, finance and construction management match current hiring best.
+S: Bank of Baroda education loans | https://bankofbaroda.bank.in/faqs/loans-and-advances
+=== phd-in-uae | phd in uae | 590 | 🔬
+T: PhD in the UAE: funded places, length and how to apply
+D: Which UAE universities offer PhDs, how funding works, how long it takes and how to find a supervisor from abroad.
+M: sub=
+A: The best PhDs in the UAE are funded. Khalifa University, MBZUAI, UAE University and NYU Abu Dhabi pay strong candidates to do research, and Khalifa's teaching scheme pays AED 20,000 a month. Paid PhDs at private universities cost about AED 55,000 to 100,000 a year. It takes three to five years.
+[[unis c=AE level=phd fee=phd n=20 cap=Universities_with_a_PhD]]
+## Find the supervisor first
+1. List ten recent papers you enjoyed in your field.
+2. Check which authors work in the UAE.
+3. Write a short email about one paper, with one idea of your own and your CV.
+4. Wait ten days, then write once more. Silence is normal and not an insult.
+## Funded or self-paid?
+If a university asks you to pay for a science PhD, ask why there is no grant. In business and education, self-paid part-time doctorates (PhD or DBA) are common among working people. UAE University's DBA totals AED 252,200.
+## Daily life on a stipend
+A stipend of AED 10,000 or more covers a modest life in Abu Dhabi, especially with housing on campus. Couples and parents should ask about family housing early.
+?? Do I need a master's for a PhD in the UAE?
+Usually yes. Some universities accept excellent bachelor's graduates into a longer direct PhD.
+S: UAEU DBA fees | https://www.uaeu.ac.ae/en/cbe/dba/fees.shtml
+S: Khalifa University | https://www.ku.ac.ae
+R: phd-scholarships-in-uae, phd-in-dubai
+=== phd-in-dubai | phd in dubai | 720 | 📚
+T: PhD in Dubai: part-time doctorates for working people
+D: PhD and DBA options in Dubai, fees from published pages, how to study while working and how to check recognition.
+M: city=dubai sub=
+A: Dubai is mainly a place for part-time doctorates. The British University in Dubai, Canadian University Dubai, Heriot-Watt, Middlesex and Grenoble offer PhD or DBA routes for people who work. If you want a full-time funded science PhD, look at Abu Dhabi instead.
+[[unis c=AE city=dubai level=phd fee=phd n=16 cap=Doctorates_in_Dubai]]
+## PhD or DBA?
+A **PhD** creates new theory and prepares you for a university career. A **DBA** solves a real management problem and suits senior managers and consultants. Both let you use the title Doctor if the degree is recognised.
+## Can you really do it while working?
+Plan for 15 hours a week for four to six years. People who finish usually do two things: they choose a topic from their own job, and they protect one full day a week.
+## Recognition
+Ask for three things: the accreditation of the exact doctorate, the location where you must be present, and the number of graduates so far. A doctorate with no graduates after ten years is a warning.
+## Costs to expect
+Published fees run from about AED 55,000 to 80,000 a year. Continuation fees after the normal period are what surprise people, so ask about them.
+?? Can I use "Dr" in the UAE with an online doctorate?
+Only if the degree is recognised. Using an unrecognised title can cause legal and job problems.
+S: British University in Dubai | https://www.buid.ac.ae
+=== phd-scholarships-in-uae | phd scholarships in uae | 260 | 💰
+T: PhD scholarships in the UAE for international students
+D: Fully funded PhD positions at Khalifa University, MBZUAI, UAEU and NYU Abu Dhabi: what they pay and how to win one.
+M: sub= topic=scholarship
+A: Four universities are worth your time: MBZUAI (AI), Khalifa University (engineering, science, health), UAE University (broad) and NYU Abu Dhabi (with New York). Good offers cover tuition, a monthly stipend, insurance and flights. You apply for admission, and the funding decision follows from it.
+## What they pay
+- **MBZUAI:** full tuition, a stipend, airfare and health insurance.
+- **Khalifa University, Graduate Research Teaching Scholarship:** a 75% fee waiver plus AED 20,000 a month for international PhD students who also teach.
+- **UAE University:** tuition cover with research or teaching assistant work.
+- **NYU Abu Dhabi Global PhD Fellowship:** full funding, with classes in New York first.
+[[sch c=AE level=pg cover=full n=10 cap=Fully_funded_postgraduate_awards]]
+## What wins
+A clear fit with one professor's project matters more than a perfect GPA. Show one piece of finished research, even a small one. A bachelor's thesis with real data beats a certificate from ten online courses.
+## Dates
+Abu Dhabi universities usually open in autumn and close between January and April for an August start. MBZUAI has an early round for strong candidates.
+?? Is there an age limit?
+UAE universities rarely publish one. Some Saudi scholarships do. Compare [scholarships in Saudi Arabia](@saudi-arabia-scholarship).
+S: MBZUAI fees and funding | https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships
+S: NYU Abu Dhabi | https://nyuad.nyu.edu

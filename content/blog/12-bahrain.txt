@@ -1,0 +1,134 @@
+# bahrain | Bahrain | 🇧🇭 | Small island, sixty years of banking and a friendly student city.
+M: c=BH topic=unis city=manama
+=== universities-in-bahrain | universities in bahrain | 2400 | 🇧🇭
+T: Universities in Bahrain: full list with fees and rankings
+D: Public, private and branch universities in Bahrain, including RCSI, Bahrain Polytechnic and Strathclyde, with fees and entry.
+M: pillar
+A: Bahrain has 19 degree-awarding universities on Dalil. The University of Bahrain is the national one, RCSI trains doctors and nurses, and Ahlia, Applied Science and others are private. British universities such as Strathclyde and Salford also teach here through partners.
+[[unis c=BH n=20]]
+## Which one suits you?
+- **Medicine or nursing:** RCSI Bahrain, with an Irish degree
+- **Applied, project-based study:** Bahrain Polytechnic
+- **Business and law, ranked:** Applied Science University and Ahlia University
+- **American style:** American University of Bahrain in Riffa
+- **Women only:** Royal University for Women
+- **Finance alongside a job:** Bahrain Institute of Banking and Finance
+- **UK engineering or business:** Strathclyde Bahrain, about BHD 7,500 a year
+## Good to know
+Fees and rents are lower than in Dubai, English is everywhere and the island is tiny, so you reach any campus within 40 minutes. Many students cross from Saudi Arabia for class. Quality differs, so read the public review reports of the Education and Training Quality Authority (BQA) before you choose.
+## Recognition
+If you will use the degree in Kuwait, Saudi Arabia or India, ask that country's ministry about the exact university. Lists change.
+?? Is it easy to study in Bahrain as a foreigner?
+Yes. Private universities admit all nationalities and handle the visa.
+S: Higher Education Council, Bahrain | https://hec.gov.bh
+S: Education and Training Quality Authority | https://www.bqa.gov.bh
+=== best-universities-in-bahrain | best universities in bahrain | 170 | 🏅
+T: Best universities in Bahrain: rankings and quality reviews
+D: How Bahrain's universities place in QS and THE 2027 and why the BQA review reports tell you more than a ranking.
+A: Applied Science University (655) and Ahlia University (711–720) are Bahrain's highest in QS World 2027, and Ahlia is 299th in THE World 2027. The University of Bahrain is in the 951–1000 band. RCSI Bahrain shares the good name of the Royal College of Surgeons in Ireland.
+[[rank c=BH n=8]]
+## Read the BQA reports
+The national quality body publishes reviews of institutions and programmes, with a clear judgement: confidence, limited confidence or no confidence. They are free, in English, and written after visits. Search for your exact programme.
+## Best by goal
+- **Health:** RCSI Bahrain
+- **A respected local degree at a low price:** University of Bahrain
+- **Graduates ready for work:** Bahrain Polytechnic
+- **Ranking for a sponsor:** Ahlia or Applied Science University
+## A word on numbers
+A small university can rise quickly in THE through citations. It says little about first-year teaching. Visit, sit in a class and count the students.
+?? Is the University of Bahrain good?
+Yes for value and range. It is the largest in the country, with bachelor's degrees in almost all fields.
+S: Education and Training Quality Authority | https://www.bqa.gov.bh
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+=== rcsi-bahrain-fees | rcsi bahrain fees | 260 | 🩺
+T: RCSI Bahrain fees for medicine and nursing
+D: RCSI Medical University of Bahrain tuition in US dollars for Bahraini and international students, scholarships and total cost.
+M: uni=rcsi-medical-university-of-bahrain sub=medicine topic=cost
+A: Medicine at RCSI Medical University of Bahrain costs US$49,400 a year for international students and US$39,500 for Bahrainis. The degree takes five years after good A levels or IB, or six with a foundation year, so tuition comes to about US$247,000 for five years.
+[[uni s=rcsi-medical-university-of-bahrain]]
+## What you get
+An Irish medical degree from the Royal College of Surgeons in Ireland and the National University of Ireland, small groups and training in Bahraini hospitals. Graduates work in Ireland, the UK, the Gulf and North America.
+## Scholarships
+- Two medicine scholarships that take a third off tuition every year
+- One nursing scholarship with no tuition at all
+- A full scholarship for an eligible Bahraini student
+They are decided on grades and interviews, so apply in the first round.
+## Compare
+Gulf Medical University in Ajman charges AED 155,000 a year, about US$42,200. RCSI costs a little more, and its name carries further in Ireland and the UK. Living in Bahrain costs less than in Dubai.
+## Budget
+Add about US$9,000 to 13,000 a year for rent, food and transport, plus exam fees, instruments and electives abroad.
+?? Does RCSI Bahrain accept Class 12?
+Usually with a foundation year first and high marks in sciences. Check the entry table for your board.
+S: RCSI Bahrain medicine fees | https://www.rcsi.com/bahrain/undergraduate/medicine/fees
+=== university-of-bahrain-fees | university of bahrain fees | 110 | 🧾
+T: University of Bahrain fees for Bahrainis and foreigners
+D: Credit-hour fees at the University of Bahrain, with BHD 8 for citizens and BHD 80 for others in some programmes, and totals.
+M: uni=university-of-bahrain topic=cost
+A: At the University of Bahrain, citizens pay about BHD 8 per credit hour in some bachelor's programmes, while other nationalities pay BHD 80. A 30-credit year is therefore about BHD 240 for a Bahraini and BHD 2,400 for an international student.
+[[uni s=university-of-bahrain]]
+## Not every programme is equal
+Rates differ by college and level, so find your programme in the official table. Engineering and health courses can cost more, and graduate courses are higher.
+## Value for foreigners
+BHD 2,400 a year is about US$6,400. That is less than most private universities in the Gulf for a public degree with labs and a large library.
+## Entry
+You need a secondary certificate with the required average, an aptitude test and interview, and English. Places for non-Bahrainis are limited, and children of residents in Bahrain often apply.
+## Campus
+The main campus is in Sakhir, in the desert next to the Formula 1 circuit, with buses from the cities.
+?? Is teaching in English?
+Science, engineering, IT and business mostly are. Law, Arabic and education are mainly in Arabic.
+S: University of Bahrain fees | https://www.uob.edu.bh/study/undergraduate-programs/studying-fees2025/
+=== cost-of-living-in-bahrain | cost of living in bahrain | 1300 | 💰
+T: Cost of living in Bahrain for students, in dinars
+D: Rent, food, bus and phone costs in Manama with a monthly student budget, and how Bahrain compares with its neighbours.
+M: topic=cost
+A: A student in Bahrain can live on about BHD 300 to 480 a month without tuition. A shared room costs BHD 117 to 224, a studio BHD 218 to 300, a monthly bus pass about BHD 14, and food, phone and fun up to BHD 336.
+[[cost city=manama,khobar-dammam,kuwait-city,dubai cap=Manama_and_its_neighbours]]
+## A month in Manama
+- Shared room: BHD 140
+- Food: BHD 80
+- Bus: BHD 14
+- Phone: BHD 10
+- Fun: BHD 40
+**About BHD 285**
+## Areas
+Juffair and Adliya are lively and dearer. Gudaibiya and Hoora are central and cheaper. Isa Town and Riffa are quieter and close to several universities.
+## Small country, small costs
+Trips are short, so taxis hurt less. VAT is 10%. Cinemas, cafés and the souq are cheap by Gulf standards. A day at the beach club or horse riding isn't.
+?? Is Bahrain cheaper than Dubai?
+Yes, mostly because of rent. A shared room starts around AED 1,140 a month, less than half of Dubai's.
+S: Numbeo: Manama | https://www.numbeo.com/cost-of-living/in/Manama
+=== average-salary-in-bahrain | average salary in bahrain | 1300 | 💼
+T: Average salary in Bahrain by job, in dinars
+D: What graduates, nurses, accountants and engineers earn in Bahrain and why finance and technology lead.
+M: topic=work
+A: Average gross pay in Bahrain is around BHD 900 to 1,050 a month. Jobseeker data shows less for typical expat jobs: BHD 419 for accountants, BHD 689 for civil engineers and BHD 1,559 for project managers. There is no income tax.
+[[pay c=BH n=17]]
+## Two labour markets
+Citizens in government and banks pull the average up. New expat graduates usually start between BHD 250 and 450. Compare your offer with the job, not with the national figure.
+## Where to look
+Banking and insurance (Bahrain has been a finance centre since the 1970s), fintech, aluminium, logistics, hotels and schools. The market is small, so personal contacts matter more than job sites.
+## Freedom to move
+Bahrain lets workers change employer more easily than some neighbours. Ask the Labour Market Regulatory Authority about permits before you sign.
+?? Can I live in Bahrain and work in Saudi Arabia?
+Some people cross the causeway daily. You need the right work permit, time for queues and a plan for days when the bridge closes.
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+S: Labour Market Regulatory Authority | https://www.lmra.gov.bh
+=== is-bahrain-safe | is bahrain safe | 3600 | 🛡️
+T: Is Bahrain safe right now? Advice for students
+D: Bahrain's everyday safety, what happened in the 2026 conflict, current travel advice and how to prepare as a student.
+M: topic=safety aud=parent
+A: Bahrain has low everyday crime and an easy-going character. The bigger question is the regional conflict: Bahrain was attacked in spring 2026, and in April the airspace and the causeway to Saudi Arabia closed at the same time. In December 2026 the UK doesn't advise against travel but says the risk of sudden escalation is high. The US says to reconsider travel.
+## Why Bahrain needs extra thought
+It is a small island that hosts a US naval base. If airspace and the causeway close together, you can't leave for a while. That doesn't happen often, but plan for it.
+## A simple plan
+1. Read your government's advice and sign up for alerts.
+2. Choose housing away from military areas such as parts of Juffair.
+3. Keep a week of food, water, medicine and some cash.
+4. Agree with your family on one person who gives them news.
+5. Ask your university about shelters, online teaching and refunds.
+## Everyday life
+Street crime is rare, and women students move around freely. Avoid protests and don't film them. Drive carefully on the highways. Alcohol is legal in licensed places, though drunkenness in public isn't.
+?? Is Bahrain safer than Saudi Arabia at the moment?
+UK advice is stricter for Saudi Arabia in December 2026. Advice changes, so compare both pages on the day you decide.
+S: UK travel advice: Bahrain | https://www.gov.uk/foreign-travel-advice/bahrain
+S: US travel advisories | https://travel.state.gov/en/international-travel/travel-advisories.html

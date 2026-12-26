@@ -9,6 +9,7 @@ import { gulf, cOf } from "@/data/countries-gcc";
 import { parentInfo } from "@/data/parents-gulf";
 import { universities } from "@/data/universities";
 import { countries, countryName, flag } from "@/data/countries";
+import { SecurityNote } from "@/components/SecurityNote";
 import { PageHeader } from "@/components/PageHeader";
 import { Container, JsonLd, PrimaryLink, SectionTitle } from "@/components/ui";
 
@@ -70,6 +71,7 @@ export default async function ParentsPage({ params }: PageProps<"/[lang]/parents
           </PrimaryLink>
         </div>
       </PageHeader>
+      <Container className="pt-6"><SecurityNote lang={lang} d={d} /></Container>
 
       {/* BY COUNTRY */}
       <section className="border-b-2 border-night bg-gold py-8 sm:py-12">

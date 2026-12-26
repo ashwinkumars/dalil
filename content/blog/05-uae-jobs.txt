@@ -1,0 +1,631 @@
+# uae-jobs | Jobs, salaries and internships | 💼 | What jobs pay in the UAE and how students and graduates get hired.
+M: c=AE topic=work
+=== average-salary-in-dubai | average salary in dubai | 9900 | 💼
+T: Average salary in Dubai by job, with first-job pay
+D: What people really earn in Dubai and the UAE by job, what graduates get in their first year and what is left after rent.
+M: pillar city=dubai
+A: There is no single official average salary for Dubai. Jobseeker data for the UAE puts most graduate professions between AED 4,800 and 10,000 a month, with managers, pilots and senior specialists well above. A new graduate often starts at AED 3,500 to 6,500. Salaries are not taxed.
+## Pay by job
+[[pay c=AE n=20 x=all cap=Monthly_pay_in_the_UAE_by_job]]
+## Why averages mislead
+A few very high salaries pull an average up, and package details pull it apart. Two people on AED 8,000 can live very differently if one gets housing, flights and insurance. Always compare the **package**.
+## What is left at the end of the month
+Take AED 6,000. A shared room costs AED 2,650 or more in Dubai. Food, phone and transport take about AED 1,800 if you cook. That leaves around AED 1,500. In Sharjah or Ajman you keep more, and spend it partly on travel time.
+## How to earn more than average
+1. A title: ACCA, CFA, PMP, nursing or engineering licence
+2. Arabic, or another language your customers speak
+3. Two years in one job, with results you can prove
+4. Changing company once, at the right time
+Look up your own job: [nurse](@nurse-salary-in-dubai), [teacher](@teacher-salary-in-dubai), [software engineer](@software-engineer-salary-in-dubai), [accountant](@accountant-salary-in-dubai), [doctor](@doctor-salary-in-dubai), [civil engineer](@civil-engineer-salary-in-dubai).
+?? Is 10,000 AED a good salary in Dubai?
+For a single person who shares a flat, yes. For a family with school fees, it is tight.
+?? Is there income tax in Dubai?
+No tax on salaries. You still pay 5% VAT when you shop.
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+=== average-salary-in-uae | average salary in uae | 2400 | 📊
+T: Average salary in the UAE: how it compares in the Gulf
+D: UAE salaries next to Saudi Arabia, Qatar, Oman, Bahrain and Kuwait for the same jobs, and what the difference means after rent.
+A: The UAE pays well for technology, finance and management, but Qatar and Saudi Arabia often pay as much or more for engineers and project managers. Jobseeker data shows a UAE accountant at about AED 4,896 a month and an HR manager at about AED 9,997.
+## The same job in six countries
+[[pay r=accountant,civil-engineer,staff-nurse]]
+[[pay r=project-manager,teacher,data-analyst]]
+## Read it with care
+These figures come from people who filled in a form on a job site. They show the order of size, not a promise. Government jobs, large banks and oil companies usually pay above them, and small firms below.
+## The other half: cost
+Doha and Riyadh can be cheaper than Dubai for rent, and Saudi companies often add housing. Kuwait and Oman pay less on paper in some jobs, though daily costs are lower too. Compare what is **left**, and not what is paid.
+## Emirati salaries
+Emiratis in the private sector have a minimum of AED 6,000 a month from January 2026. There is no such minimum for expats. [Minimum salary explained](@minimum-salary-in-uae).
+?? Which Gulf country pays the most?
+It depends on the job. Qatar leads for several engineering and project roles in this data. [See careers by country](/careers).
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+S: MoHRE | https://www.mohre.gov.ae
+=== minimum-salary-in-dubai | minimum salary in dubai | 5400 | 🧮
+T: Minimum salary in Dubai: is there one, and can you live on it?
+D: Dubai has no general minimum wage for expats. See the thresholds that matter in practice, and the lowest budget that works.
+M: city=dubai
+A: Dubai has no legal minimum wage for expatriate workers. What exists are thresholds for other things: AED 6,000 a month for Emiratis in private companies, and salary levels that banks, landlords and visa rules use. For a graduate, treat AED 4,000 to 4,500 without housing as the lowest workable offer.
+## Thresholds you will meet
+- **Skilled-worker level:** a degree and a minimum salary set by the ministry, often quoted as AED 4,000
+- **Family sponsorship:** a minimum income, with housing
+- **Bank account or credit card:** many banks want AED 3,000 to 5,000
+- **Green visa for skilled employees:** a much higher salary
+Rules change, so check each one on the official site.
+## The smallest budget that works
+In a shared room in Sharjah, a careful person can live on about AED 3,000 a month. In Dubai the same life costs AED 4,000 to 4,500. Below that, you go into debt the first time something breaks.
+## If the offer is very low
+1. Ask what is included: housing, transport, food, flights, insurance.
+2. Ask for a review after three months, in writing.
+3. Compare the same job in [our pay table](@average-salary-in-dubai).
+4. Be ready to say no.
+?? What is the labour law on unpaid wages?
+Companies must pay through the Wage Protection System. If you aren't paid, you can complain to MoHRE free of charge.
+S: MoHRE | https://www.mohre.gov.ae
+=== minimum-salary-in-uae | minimum salary in uae | 2900 | ⚖️
+T: Minimum salary in the UAE for 2026: citizens and expats
+D: The AED 6,000 minimum for Emiratis from January 2026, what expats can rely on, and your basic rights at work.
+A: From 1 January 2026, Emirati citizens in the private sector must be paid at least AED 6,000 a month. Expats have no general minimum wage. The law only says that pay must cover basic needs, and the contract decides the rest.
+## Citizens
+The minimum rose in steps to AED 6,000. Employers must meet it for Emiratis to count towards their national hiring targets. Emiratis may also receive support through the Nafis programme.
+## Expats
+Your protection comes from the contract. Before you sign, check:
+- **Basic salary** and allowances separately. End-of-service money is based on the basic part only.
+- **Job title** and work place
+- **Probation**, six months at most
+- **Notice period**, leave and flights
+- That the offer letter and the ministry contract show the same numbers
+## Never pay for a job
+In the UAE the employer pays recruitment and visa costs. If someone asks you to pay for a work visa, it is either illegal or a scam.
+## Interns and students
+A training permit doesn't come with a minimum wage. Ask about a transport allowance and a certificate at the least.
+?? Is overtime paid in the UAE?
+Yes for many roles, at the basic hourly wage plus 25%, and more at night. Managers are usually excluded.
+S: MoHRE | https://www.mohre.gov.ae
+S: UAE government: wages | https://u.ae/en/information-and-services/jobs
+=== nurse-salary-in-dubai | nurse salary in dubai | 6600 | 🩺
+T: Nurse salary in Dubai: monthly pay, extras and first job
+D: What nurses earn in Dubai and the UAE, how pay grows with experience, what packages include and how to get the DHA licence.
+M: sub=health city=dubai
+A: Staff nurses in the UAE report about AED 6,455 a month on average and AED 5,503 in their first year. Government hospitals pay more than small clinics, and packages with housing and flights can be worth thousands more each month.
+[[pay r=staff-nurse,pharmacist cap=Nurse_and_pharmacist_pay_in_six_countries]]
+## What moves your pay
+- **Employer:** government and large hospital groups first, clinics and home care last
+- **Unit:** intensive care, theatre, emergency and dialysis pay more
+- **Licence:** a registered nurse earns more than an assistant nurse
+- **Languages:** Arabic is a real advantage with patients
+## Read the package
+Ask about shared or single housing, transport, yearly flight, insurance for family, night-shift pay and how often you work weekends. A lower salary with housing can beat a higher one without it.
+## Getting there
+You need a nursing degree or diploma that the authority accepts, checked documents, and a pass in the DHA exam. Many nurses do the paperwork from home before they apply. [Nursing colleges in the UAE](@nursing-colleges-in-dubai) if you plan to study here.
+?? Do nurses in Dubai get free accommodation?
+Some hospitals offer it or an allowance instead. It should be in your contract, and not only in a message.
+S: Naukrigulf staff nurse salaries | https://www.naukrigulf.com/salaries/staff-nurse-salary-in-uae
+S: Dubai Health Authority | https://www.dha.gov.ae
+=== software-engineer-salary-in-dubai | software engineer salary in dubai | 3600 | 👩‍💻
+T: Software engineer salary in Dubai: junior to senior
+D: Developer pay in the UAE from first job to senior level, the skills that raise it and how Dubai compares with Riyadh and Doha.
+M: sub=computing city=dubai
+A: Software engineers in the UAE report AED 7,350 a month on average, with first-year pay near AED 4,411 and the top of the range around AED 19,000. Large tech companies, banks and well-funded start-ups pay far above the average for senior people.
+[[pay r=software-engineer,data-analyst,network-engineer cap=Tech_pay_in_six_countries]]
+## Why the junior figure is low
+Many small companies hire cheap for websites and support. Skip them if you can, and aim for product companies, banks, airlines and consultancies, even as an intern. The first employer sets the level for your next two jobs.
+## Skills that pay more now
+Cloud platforms, data engineering, security, mobile apps and practical use of AI models. Knowing one of them well is better than listing ten.
+## A CV that gets a reply
+- One page, with links to code or a live product
+- Results: "cut page load from 4 seconds to 1.2"
+- Your visa status and notice period at the top
+- No photo, no list of school subjects
+## Study here first?
+A computing degree in Dubai gives you internships before you graduate. [Universities for computing](/study/uae/computing).
+?? Do Dubai companies sponsor visas for developers?
+Yes, the employer sponsors your work visa and pays for it.
+S: Naukrigulf software engineer salaries | https://www.naukrigulf.com/salaries/software-engineer-salary-in-uae
+=== teacher-salary-in-dubai | teacher salary in dubai | 3600 | 🍎
+T: Teacher salary in Dubai: Indian, British and IB schools
+D: What teachers earn in Dubai by type of school, what the package includes and the qualifications that move you up.
+M: sub=education city=dubai
+A: Teachers in the UAE report AED 5,041 a month on average and AED 4,312 at the start. The average hides a wide gap: Indian-curriculum schools often pay AED 3,000 to 6,000, while established British and IB schools pay much more and add housing, flights and free school places.
+[[pay r=teacher cap=Teacher_pay_in_six_countries]]
+## What decides your offer
+1. **The school's fees.** Schools with high fees pay higher salaries.
+2. **Your qualification.** A degree plus PGCE, B.Ed or QTS opens the better schools.
+3. **Your subject.** Physics, maths, computing and special needs are short.
+4. **Experience in the same curriculum.**
+## The value of the extras
+Free or cheap places for your children can be worth more than your salary. Add housing, yearly flights and medical cover before you compare two offers.
+## The hiring season
+Most schools hire from November to March for August. British schools also use recruitment fairs in London. Send your documents early, because attestation and approval take months.
+## Not qualified yet?
+Start as a teaching assistant and study at the same time. [PGCE in Dubai](@pgce-in-dubai) and [teaching courses](@teaching-courses-in-dubai) explain the routes.
+?? Can a teacher save money in Dubai?
+Yes with school housing. Without it, rent takes a large part of a normal salary.
+S: Naukrigulf teacher salaries | https://www.naukrigulf.com/salaries/teacher-salary-in-uae
+=== doctor-salary-in-dubai | doctor salary in dubai | 2900 | 🥼
+T: Doctor salary in Dubai: GP, resident and specialist pay
+D: Reported pay for doctors and GPs in the UAE, how contracts work in private clinics and the licensing steps before you earn.
+M: sub=medicine city=dubai
+A: General practitioners in the UAE report about AED 12,041 a month on average, from around 2,000 salaries, and AED 8,063 in the first year. Specialists and consultants earn several times that, usually through a base salary plus a share of what they bring in.
+[[pay c=AE r=staff-nurse,pharmacist x=doctor,general-practitioner,dentist cap=Health_pay_in_the_UAE]]
+## How a private contract works
+Clinics often offer a guaranteed amount or a percentage of billing, whichever is higher. Ask how many patients the last doctor saw, who pays for malpractice insurance and what happens to your share if insurance companies reject claims.
+## Before you can earn
+- A recognised medical degree and a one-year internship
+- Two years of experience after the internship for foreign-trained GPs applying in Dubai
+- Document verification and the licensing exam
+- A licence that a facility activates for you
+## Training as a specialist
+Residency places in the UAE are limited and competitive. Many doctors specialise in the UK, India, Jordan or the USA, then return at a much higher grade.
+?? Can a new MBBS graduate work in Dubai?
+Graduates of UAE medical schools can apply after their internship. Others usually need experience first.
+S: Naukrigulf GP salaries | https://www.naukrigulf.com/salaries/general-practitioner-salary-in-uae
+S: Dubai Health Authority | https://www.dha.gov.ae
+=== accountant-salary-in-dubai | accountant salary in dubai | 2900 | 🧾
+T: Accountant salary in Dubai: from junior to finance manager
+D: What accountants earn in the UAE, how ACCA, CMA or CPA changes it and why this is one of the easiest first jobs to find.
+M: sub=business city=dubai
+A: Accountants in the UAE report AED 4,896 a month on average and AED 3,502 in their first year. Pay is modest at the start and grows quickly with a professional title. The good news is demand: Naukrigulf showed about 3,700 open accountant jobs in the UAE in December 2026.
+[[pay c=AE r=accountant,financial-analyst,business-analyst,hr-manager cap=Office_and_finance_pay_in_the_UAE]]
+## The ladder
+Junior accountant, accountant, senior accountant, chief accountant, finance manager. With ACCA or CPA and good English, the first four steps can take six to eight years.
+## Where the better pay is
+- Audit firms: hard work, modest pay, excellent CV
+- Real estate and construction groups
+- Banks and insurance
+- Regional head offices, which need group reporting
+## Learn these now
+UAE corporate tax, VAT returns, advanced Excel and one ERP system. Put real examples in your CV: number of invoices, size of the budget, days saved at month end.
+?? Is commerce with accounting enough to get a job in Dubai?
+Yes for junior posts. Add an internship during term and start one professional exam before you graduate.
+S: Naukrigulf accountant salaries | https://www.naukrigulf.com/salaries/accountant-salary-in-uae
+R: accounting-courses-in-dubai, bba-in-dubai
+=== civil-engineer-salary-in-dubai | civil engineer salary in dubai | 2400 | 🏗️
+T: Civil engineer salary in Dubai: site, design and consultancy
+D: Civil engineering pay in the UAE at each stage, differences between contractor and consultant, and the licence you will need.
+M: sub=engineering city=dubai
+A: Civil engineers in the UAE report AED 6,740 a month on average and AED 4,249 in the first year. It is the busiest engineering job market here: Naukrigulf listed about 4,800 openings in December 2026, more than for any other role we track.
+[[pay r=civil-engineer,architect,project-manager cap=Construction_pay_in_six_countries]]
+## Contractor or consultant?
+**Contractors** build. You work on site, six days a week at times, and learn fast. **Consultants** design and check. Hours are kinder, and the start is harder without experience. **Developers** own the project and pay best, usually after five years.
+## What raises your pay
+- Society of Engineers membership and municipality approval
+- BIM and planning software
+- A title such as CEng, PE or PMP
+- Experience on metro, airport or high-rise projects
+## Saudi Arabia is hiring too
+The average in Saudi Arabia is SAR 7,699 a month, a little higher, with very large projects. Many engineers begin in Dubai and move to Riyadh for a bigger role.
+?? Is civil engineering still a good choice in the UAE?
+Yes. It is less fashionable than software, and there are many more adverts for beginners.
+S: Naukrigulf civil engineer salaries | https://www.naukrigulf.com/salaries/civil-engineer-salary-in-uae
+=== data-analyst-salary-in-dubai | data analyst salary in dubai | 1600 | 📉
+T: Data analyst salary in Dubai, and how to become one
+D: Pay for data analysts in the UAE, tools employers test, and a six-month plan for beginners from any degree.
+M: sub=computing city=dubai
+A: Data analysts in the UAE report AED 6,123 a month on average, from about 2,000 salaries, and AED 4,312 in their first year. Data scientists average AED 11,458. Good analysts often move up within two or three years.
+[[pay r=data-analyst,business-analyst,financial-analyst cap=Analyst_pay_in_six_countries]]
+## What you do all day
+Clean messy tables, answer questions from managers, build dashboards and explain them. About half the job is talking to people. That is why someone from sales or operations can be very good at it.
+## Six months from zero
+- **Month 1:** Excel, properly
+- **Month 2 and 3:** SQL every day
+- **Month 4:** Power BI or Tableau
+- **Month 5:** basic Python and statistics
+- **Month 6:** two projects with local data, such as Dubai's open rental or transport data
+## In the interview
+Expect a small test: a spreadsheet, thirty minutes and "what would you tell the manager?". Practise speaking about numbers in simple words.
+?? Do I need a degree in data science?
+No. Business, engineering, economics and maths graduates are hired all the time. A portfolio is the proof.
+S: Naukrigulf data analyst salaries | https://www.naukrigulf.com/salaries/data-analyst-salary-in-uae
+S: Dubai Pulse open data | https://www.dubaipulse.gov.ae
+=== engineer-salary-in-dubai | engineer salary in dubai | 1300 | ⚙️
+T: Engineer salary in Dubai by branch and experience
+D: Civil, mechanical, electrical, network and software engineers compared: average and first-year pay in the UAE.
+M: sub=engineering city=dubai
+A: Engineers in the UAE earn AED 6,645 a month on average across all branches, and about AED 4,929 in the first year. Electrical and software engineers sit a little higher than civil and mechanical. After ten years, the difference between people is much larger than between branches.
+[[pay c=AE r=civil-engineer,mechanical-engineer,electrical-engineer,network-engineer,software-engineer,project-manager x=engineer cap=Engineering_pay_in_the_UAE]]
+## Mechanical: think cooling
+Air conditioning, district cooling and maintenance are where most mechanical engineers work here. It isn't glamorous, but it never stops.
+## Electrical: think power and rail
+Solar parks, data centres, metro lines and smart buildings all need electrical engineers.
+## Three salary steps
+1. **Year 0 to 2:** learn on site, AED 4,000 to 6,000
+2. **Year 3 to 7:** lead a package of work, with your licence
+3. **Year 8 and up:** project or design manager. Project managers average AED 18,738
+## Get the first job
+Fresh engineers should apply to subcontractors as well as famous names. They hire quickly and give you more responsibility.
+?? Which engineer has the highest salary in Dubai?
+Petroleum, senior software and project engineers usually lead. The project manager's role beats most technical titles.
+S: Naukrigulf engineer salaries | https://www.naukrigulf.com/salaries/engineer-salary-in-uae
+=== dentist-salary-in-dubai | dentist salary in dubai | 1300 | 🦷
+T: Dentist salary in Dubai: fixed pay, commission and reality
+D: What dentists earn in the UAE, how commission contracts work and what a new dentist should ask before signing.
+M: sub=medicine city=dubai
+A: Dentists in the UAE report AED 8,850 a month on average and AED 7,162 in their first year. Because many are paid by commission, a busy dentist can earn several times more than the average, and a new one in a quiet clinic can earn less.
+[[pay c=AE r=pharmacist x=dentist,general-practitioner,doctor cap=Dental_and_medical_pay_in_the_UAE]]
+## How commission works
+A common deal is a guaranteed base for three to six months, then 25 to 35% of what patients pay, after lab costs. Two questions change everything: **who brings the patients**, and **are rejected insurance claims taken from your share?**
+## What pays well
+Orthodontics, implants, root canal treatment and cosmetic work. These need postgraduate training, so plan for it from the start.
+## Licence first
+You need a recognised five-year degree, an internship, experience if you trained abroad and a pass in the authority's exam. A Dubai licence isn't valid in Abu Dhabi without a transfer. [Study dentistry in the UAE](@dentistry-in-dubai).
+?? Is there too much competition for dentists in Dubai?
+In general dentistry in central areas, yes. Specialists and clinics in growing suburbs still do well.
+S: Naukrigulf dentist salaries | https://www.naukrigulf.com/salaries/dentist-salary-in-uae
+=== architect-salary-in-dubai | architect salary in dubai | 880 | 📐
+T: Architect salary in Dubai: what design really pays
+D: Architect pay in the UAE by stage, the software that gets you hired and how to move from drawing to leading.
+M: sub=architecture city=dubai
+A: Architects in the UAE report AED 7,027 a month on average, with first-year pay around AED 5,092. That is one of the better starts among creative jobs. Large international firms pay more and expect long hours before a deadline.
+[[pay c=AE r=architect,civil-engineer,graphic-designer,project-manager x=interior-designer cap=Design_and_construction_pay_in_the_UAE]]
+## Design, documentation or site?
+- **Concept design:** the smallest group, the best portfolio needed
+- **Technical documentation:** most jobs, especially in Revit
+- **Site and project architect:** more money, more meetings, more responsibility
+## A portfolio for Dubai
+Show climate: shade, wind, heat and water. Include one set of real technical drawings, not only renders. Firms want to see that you know how a wall is built.
+## Moving up
+Registration at home or with a body such as RIBA, plus project management skills, takes you towards AED 15,000 and beyond. Arabic helps when a municipality has to approve the drawings.
+?? Do architects need a licence in Dubai?
+To sign drawings, yes: the municipality registers engineers and architects who pass its requirements. Your degree must be attested.
+S: Naukrigulf architect salaries | https://www.naukrigulf.com/salaries/architect-salary-in-uae
+=== data-scientist-salary-in-dubai | data scientist salary in dubai | 880 | 🤖
+T: Data scientist salary in Dubai and what it takes
+D: Data scientist pay in the UAE, how it differs from analyst pay, and whether you need a master's or PhD.
+M: sub=computing city=dubai
+A: Data scientists in the UAE report AED 11,458 a month on average and AED 6,610 in the first year, almost double an analyst's average. Most have a master's or several years of analysis or software work behind them.
+[[pay c=AE r=data-analyst,software-engineer,business-analyst x=data-scientist cap=Data_and_software_pay_in_the_UAE]]
+## Who is hiring
+Banks (fraud and credit), airlines (pricing), retailers (demand), energy companies (maintenance) and government AI teams. Abu Dhabi has more research roles, and Dubai more commercial ones.
+## Do you need a master's?
+It helps, especially in Abu Dhabi. MBZUAI and Khalifa University offer funded master's degrees, which is the cheapest way to earn one. [AI study options](@artificial-intelligence-courses-in-dubai).
+## What separates candidates
+Anyone can train a model from a tutorial. Few can say what business decision it changed, how it failed and how they watched it afterwards. Prepare one story of that kind.
+?? Is data science still a good career with AI tools around?
+Yes, though the job is moving from building models to choosing, testing and controlling them. Strong statistics matter more than before.
+S: Naukrigulf data scientist salaries | https://www.naukrigulf.com/salaries/data-scientist-salary-in-uae
+=== pharmacist-salary-in-dubai | pharmacist salary in dubai | 720 | 💊
+T: Pharmacist salary in Dubai: retail, hospital and industry
+D: Pharmacist pay in the UAE by workplace, licence steps and how to move from a shop to a better-paid role.
+M: sub=health city=dubai
+A: Pharmacists in the UAE report AED 5,336 a month on average and AED 4,222 in the first year. Retail pharmacies hire the most people, hospitals pay a bit more and give calmer hours, and medical sales can pay the most through commission.
+[[pay r=pharmacist cap=Pharmacist_pay_in_six_countries]]
+## Three workplaces
+- **Community pharmacy:** easy to enter, evening shifts, sales targets
+- **Hospital:** clinical work, harder to enter, needs experience or a PharmD
+- **Industry:** medical representative, regulatory affairs, quality. A car and commission are common
+## The licence
+You need a pharmacy degree, checked documents, experience if you trained abroad and a pass in the exam of DHA, DoH or MoHAP. Choose the authority by where you want to live, because moving a licence takes time.
+## Studying pharmacy here
+Gulf Medical University charges AED 63,000 a year, and Ajman University AED 1,575 per credit hour. A five-year PharmD gives more hospital options than a BPharm.
+?? Is pharmacy a good career in the UAE?
+It is stable but not rich at the start. People who specialise or move to industry do best.
+S: Naukrigulf pharmacist salaries | https://www.naukrigulf.com/salaries/pharmacist-salary-in-uae
+S: Gulf Medical University fees | https://gmu.ac.ae/fee-structure/
+=== mba-salary-in-dubai | mba salary in dubai | 720 | 📈
+T: MBA salary in Dubai: what graduates can expect
+D: How an MBA changes pay in Dubai by experience level, which roles hire MBAs and how to work out your payback time.
+M: sub=business city=dubai
+A: No official figure exists for MBA salaries in Dubai, so look at the jobs MBAs take. HR managers average AED 9,997 a month in the UAE, business analysts AED 9,775, marketing managers AED 9,526 and project managers AED 18,738. Your years of work decide where you land.
+[[pay c=AE r=project-manager,hr-manager,marketing-manager,business-analyst,financial-analyst cap=Typical_jobs_after_an_MBA_in_the_UAE]]
+## By experience
+- **No experience:** the MBA adds little. You compete with bachelor's graduates.
+- **Two to five years:** the best moment. You can move from doing to leading.
+- **Over eight years:** choose an executive MBA. The benefit is network and confidence.
+## Work out your payback
+Fee plus lost salary, divided by the monthly raise. AED 150,000 divided by AED 4,000 is 38 months. If your answer is over five years, choose a cheaper school or wait.
+## Ask schools the right question
+Not "what is the average salary?" but "what is the **median raise** for people with my background, and how many answered?".
+?? Do Dubai employers prefer a foreign MBA?
+Consultancies and funds like famous names. Most companies care more about your last job.
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+R: mba-in-dubai, mba-fees-in-dubai
+=== pilot-salary-in-dubai | pilot salary in dubai | 590 | 👨‍✈️
+T: Pilot salary in Dubai: first officer to captain
+D: What pilots earn in the UAE, what the package includes and whether the training cost pays back.
+M: sub=aviation city=dubai
+A: Pilots in the UAE report around AED 32,665 a month on average, though that figure comes from only 13 people. New first officers on small jets earn less, and long-haul captains far more. Housing, schooling and travel benefits add a large hidden part.
+## What a package can include
+- Basic salary and pay for each hour flown
+- Housing or a housing allowance
+- School fees for children, up to a limit
+- Medical cover, loss-of-licence insurance and staff travel
+Compare offers by the total for a normal month, and not for the busiest one.
+## Does training pay back?
+The Emirates Flight Training Academy costs US$220,500, about AED 810,000. If you repay AED 8,000 a month from a pilot's income, it takes over eight years with no interest. That works if you are hired soon. It hurts if you wait two years for a seat.
+## The career steps
+Commercial licence, first officer on a narrow-body jet, 1,500 or more hours, wide-body first officer, then captain after several thousand hours. Airlines set their own numbers, and hiring moves with the economy.
+[Pilot training in Dubai](@pilot-training-in-dubai) covers entry, medical and cost.
+?? Do Emirates cadets get a job after training?
+Training places for UAE nationals are linked to the airline. International students at the academy finish with a licence and then apply to airlines.
+S: Naukrigulf pilot salaries | https://www.naukrigulf.com/salaries/pilot-salary-in-uae
+S: Emirates Flight Training Academy | https://www.emiratesflighttrainingacademy.com/en/admissions/
+=== lawyer-salary-in-dubai | lawyer salary in dubai | 480 | ⚖️
+T: Lawyer salary in Dubai: law firm, in-house and paralegal
+D: Legal pay in the UAE, why international firms pay so much more and what foreign law graduates can do.
+M: sub=law city=dubai
+A: Lawyers in the UAE report AED 6,576 a month on average, and legal advisers AED 11,042. Qualified solicitors at large international firms earn many times that. The gap exists because "lawyer" here covers everyone from a small-office assistant to a partner.
+## Three markets
+- **International firms** in DIFC: English law, very high pay, usually need a UK or US qualification
+- **Local firms:** court work in Arabic, led by Emirati advocates
+- **In-house:** companies that want contracts, compliance and calm hours
+## Can foreigners be lawyers here?
+Foreign graduates work as legal consultants and advisers. Arguing before the ordinary courts is generally for licensed advocates who are citizens. The DIFC and ADGM courts work in English with their own rules.
+## Getting started
+1. Study law with a clear plan for where you will qualify.
+2. Get a paralegal or compliance internship.
+3. Learn legal Arabic, even slowly.
+4. Take the SQE in England or your home bar.
+Middlesex Dubai teaches an LLB at AED 68,430 a year, and Birmingham also offers law. [Study law in the UAE](/study/uae/law).
+?? Is an LLB from Dubai valid in the UK?
+It can count towards the SQE route, which accepts any degree. Check the rules of the regulator.
+S: Naukrigulf legal adviser salaries | https://www.naukrigulf.com/salaries/legal-advisor-salary-in-uae
+S: DIFC Courts | https://www.difccourts.ae
+=== marketing-manager-salary-in-dubai | marketing manager salary in dubai | 320 | 📣
+T: Marketing manager salary in Dubai, and the path to it
+D: Marketing pay in the UAE from executive to manager, which industries pay more and how students can start now.
+M: sub=media city=dubai
+A: Marketing managers in the UAE report AED 9,526 a month on average, with about AED 5,269 in the first year of the role. Most people reach the title after four to seven years. Property, banking, luxury and technology pay above the average.
+[[pay r=marketing-manager,graphic-designer,business-analyst cap=Marketing_and_creative_pay_in_six_countries]]
+## The usual path
+Intern, social media executive, marketing executive, senior executive, manager. You can skip a step by owning one number, such as cost per lead, and improving it.
+## What to learn first
+Paid search and social ads, analytics, writing in clear English, and a basic feel for design. Arabic copy, even checked by a friend, makes you useful at once in this market.
+## Agency or brand?
+An agency gives you ten clients and fast learning. A brand gives you depth and better hours. Two years in an agency first is a common choice.
+## For students
+Run something real: a university event, a small shop, a podcast. Hiring managers here look at screenshots of results before they look at grades.
+?? Do I need a marketing degree?
+It helps with visas and managers' posts. Skills and a portfolio decide most junior jobs.
+S: Naukrigulf marketing manager salaries | https://www.naukrigulf.com/salaries/marketing-manager-salary-in-uae
+=== high-paying-jobs-in-dubai | high paying jobs in dubai | 1900 | 💎
+T: High-paying jobs in Dubai and what to study for them
+D: The best-paid jobs in Dubai by reported salary, the degree behind each one and how long it takes to get there.
+M: city=dubai
+A: The highest reported averages in our UAE data are for pilots (AED 32,665), project managers (AED 18,738), general practitioners (AED 12,041), data scientists (AED 11,458) and legal advisers (AED 11,042). Nobody starts at these levels. Each needs a licence, years of work or both.
+[[pay c=AE n=8 x=pilot,general-practitioner,data-scientist,legal-advisor,cabin-crew,doctor cap=Highest_reported_averages]]
+## What to study, and how long it takes
+- **Project manager:** engineering or business, then PMP and about eight years
+- **Doctor:** six years, an internship, then a speciality
+- **Data scientist:** computing or maths, usually a master's
+- **Pilot:** two years of costly training, then hours
+- **Finance leader:** accounting, ACCA or CFA, and ten years
+- **Sales in property or technology:** no special degree. Income swings with the market
+## High pay without a long degree
+Cabin crew average AED 10,698 a month with a school certificate, plus housing at many airlines. Good property agents and technical sales people can beat graduates.
+## A warning about lists
+Many websites print amazing numbers without a source. Ask where a salary comes from and how many people reported it. We show both on our [careers page](/careers/uae).
+?? Which job has the highest salary in Dubai?
+Company leaders, surgeons, senior airline captains and partners in law firms. Among common graduate jobs, project management stands out.
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+=== jobs-in-demand-in-dubai | jobs in demand in dubai | 260 | 🔥
+T: Jobs in demand in Dubai: where the openings are
+D: Roles with the most open vacancies in the UAE in December 2026, with pay and the degree each one needs.
+M: city=dubai
+A: Civil engineers, accountants, project managers, mechanical engineers and electrical engineers had the most open vacancies among the roles we track on Naukrigulf in December 2026. Health, teaching and hospitality hire steadily all year on their own sites.
+## Openings we counted
+- Civil engineer: about 4,800
+- Accountant: about 3,700
+- Project manager: about 1,600
+- Mechanical engineer: about 1,500
+- Electrical engineer: about 1,100
+- HR manager and architect: about 1,000 each
+- Teacher: about 600
+These are adverts on one job site on one day. They show direction, and not the whole market.
+## Demand and pay are not the same
+[[pay c=AE r=civil-engineer,accountant,project-manager,mechanical-engineer,electrical-engineer,teacher,staff-nurse]]
+Accounting has many openings and modest pay. Data science has few adverts and high pay. Choose something you can become good at within this picture.
+## Growing quietly
+Compliance, cyber security, solar energy, elderly care, special-needs teaching and logistics technology.
+?? Is it easy to get a job in Dubai now?
+It is easier with local experience, a clear skill and a valid visa. From abroad without contacts, expect three to six months of searching.
+S: Naukrigulf | https://www.naukrigulf.com
+=== part-time-jobs-in-dubai | part time jobs in dubai | 12100 | 🕒
+T: Part-time jobs in Dubai: legal ways to find one
+D: Where to find part-time work in Dubai, what it pays, the permit your employer needs and the scams to avoid.
+M: city=dubai
+A: Part-time work is legal in Dubai if the employer gets you a part-time permit. The easiest places to find it are events, cafés, retail, tutoring and promotions. Most jobs pay by the hour or day, and the season from October to April is the busiest.
+## Where to look
+- **Events and exhibitions:** agencies hire hosts, registration staff and stewards
+- **Hospitality:** weekends in hotels, restaurants and beach clubs
+- **Retail:** sales periods, Ramadan evenings and the Dubai Shopping Festival
+- **Tutoring:** needs a free private-tutor permit from MoHRE
+- **Office work:** data entry, translation and social media for small firms
+## What you need
+Your residence visa, Emirates ID, a simple CV and sometimes a no-objection letter from your sponsor. If you are on a visit visa, you can't work, even for one day.
+## Spot a scam
+- They ask **you** to pay for training, a uniform or a visa
+- The interview is only on a chat app
+- "Like videos and earn AED 500 a day"
+- They want your bank login or ID photos before an offer
+Close the chat. Real employers never charge you.
+## Students
+There is a separate route for students, with its own permit. [Part-time jobs for students](@part-time-jobs-in-dubai-for-students).
+?? How much do part-time jobs pay in Dubai?
+It varies a lot. Event staff are usually paid by the day, and private tutors earn the most per hour.
+S: MoHRE | https://www.mohre.gov.ae
+S: UAE government: part-time work | https://u.ae/en/information-and-services/jobs
+=== part-time-jobs-in-dubai-for-students | part time jobs in dubai for students | 720 | 🎒
+T: Part-time jobs in Dubai for students: 9 that fit classes
+D: Student jobs in Dubai that work around lectures, how to get a permit and how to turn a small job into a career.
+M: city=dubai
+A: Good student jobs in Dubai include campus ambassador, library or lab assistant, tutor, event host, barista, shop assistant, content creator, translator and research helper. Start with your own university, because jobs on campus are the simplest legally.
+## Nine jobs, and what each teaches you
+1. **Campus ambassador:** speaking to strangers
+2. **Library or lab assistant:** quiet hours, near your classes
+3. **Tutor:** the best pay per hour, with a free MoHRE permit
+4. **Event host:** weekend days and good contacts
+5. **Barista:** speed and calm
+6. **Shop assistant:** selling, which every job needs
+7. **Content creator for a small shop:** a portfolio
+8. **Translator:** for Arabic, Russian, Chinese or French speakers
+9. **Research helper:** if you want a master's
+## Getting permission
+Talk to the student affairs office first. Then the employer applies for the permit. A student training permit costs the employer an AED 50 federal fee and runs for up to three months.
+## Protect your grades
+Your visa depends on staying enrolled and passing. Fix a weekly limit, avoid closing shifts before morning classes and stop two weeks before exams.
+?? Can first-year students work in Dubai?
+Yes with the right permit. We suggest waiting one term, so you know your real workload.
+S: MoHRE | https://www.mohre.gov.ae
+R: part-time-work-permit-uae, summer-internship-in-dubai
+=== part-time-work-permit-uae | part time work permit uae | 170 | 🪪
+T: Part-time work permits in the UAE: types and who applies
+D: The part-time, student training, juvenile and private-tutor permits in the UAE explained, with age limits and fees.
+A: In the UAE the employer applies for your work permit through MoHRE, not you. Students usually need one of three: a part-time permit, a student training permit (from age 15, up to three months, AED 50 federal fee) or a free private-tutor permit valid for two years.
+## Choose the right one
+- **Part-time permit:** you can work for more than one company, below full-time hours.
+- **Student training and employment permit:** for students aged 15 and over in registered companies.
+- **Juvenile permit:** ages 15 to 18, with limits on hours, night work and dangerous jobs.
+- **Private tutor permit:** you apply yourself. It is free, lasts two years and asks you to follow a code of conduct.
+## Papers to have ready
+Emirates ID, passport and visa copies, photo, proof of enrolment, and a letter from your parent if you are under 18. Your university may want to give a no-objection letter as well.
+## Free zones are different
+Companies in Media City, DIFC or a similar zone follow their own authority. Ask the HR team which permit they will use, then ask for a copy. If you never see a permit, assume that there isn't one.
+?? What happens if I work without a permit?
+The employer risks very large fines. You risk your visa. No weekend job is worth that.
+S: MoHRE work permits | https://www.mohre.gov.ae
+=== internships-in-dubai | internships in dubai | 6600 | 🚀
+T: Internships in Dubai: how to find and win one
+D: When to apply for internships in Dubai, who hires students, what they pay and a message you can copy.
+M: city=dubai
+A: Internships in Dubai run mainly from June to August, with smaller waves in January and during term. Apply three to five months ahead. Many pay an allowance of roughly AED 1,000 to 4,000 a month, and some pay nothing, so ask early.
+## Who takes interns
+Banks, consultancies, hotels, airlines, property developers, media agencies, hospitals, law firms and start-ups in DIFC, Internet City, Media City and D3. Small firms answer faster than famous ones.
+## Your route in
+1. Your university's career office, because employers write to it first
+2. LinkedIn, with the word "intern" and jobs from the last week only
+3. Career fairs in February and March
+4. Direct messages to team leaders
+## A message that works
+"Hi Sara, I'm a second-year finance student at Heriot-Watt. I read your team's report on small-business lending and built a small dashboard with public data on it (link). Are you taking interns this summer? I'm free from 8 June." Short, specific and easy to answer.
+## Paperwork
+You need a training permit or a free-zone card. Students with a UAE residence visa are quick to register. If you come from abroad for an internship, the company must arrange the right visa.
+## Make it count
+Ask for one project you can finish. Write down the result in numbers in the last week, and ask for a reference before you leave.
+?? Are internships in Dubai paid?
+Large companies usually pay something. Small ones may only cover transport. The law doesn't set an amount.
+S: MoHRE | https://www.mohre.gov.ae
+R: summer-internship-in-dubai, internships-in-uae
+=== internships-in-uae | internships in uae | 1300 | 🧭
+T: Internships in the UAE for international students
+D: Can you intern in the UAE from abroad? Visas, companies in each emirate, timing and how your home university can help.
+A: Students from universities abroad can intern in the UAE, but the host company must arrange the visa or permit. Start five to six months ahead and ask about sponsorship in the first call. Students already living here have a much easier time.
+## If you study abroad
+- Ask your university for an agreement or training letter, because many companies need one.
+- Target firms that already run global programmes: banks, consultancies, hotels, engineering groups.
+- Plan housing first. A summer room in a student residence is easier than a private lease.
+## By emirate
+- **Dubai:** finance, media, technology, hotels, logistics
+- **Abu Dhabi:** energy, research, culture, government. [Internships in Abu Dhabi](@internships-in-abu-dhabi)
+- **Sharjah:** publishing, museums, environment, manufacturing
+- **Ras Al Khaimah and Fujairah:** ceramics, ports, hotels
+## Research internships
+Khalifa University, NYU Abu Dhabi and MBZUAI take summer research students. Saudi Arabia's KAUST pays its visiting students US$1,000 a month with housing. [KAUST internship](@kaust-internship).
+## Avoid paid placements
+Some agencies charge thousands to "place" you in an unpaid job. You can write to the same companies yourself.
+?? Can I do an internship in the UAE on a tourist visa?
+No. Work, paid or unpaid, needs a permit.
+S: MoHRE | https://www.mohre.gov.ae
+=== internships-in-abu-dhabi | internships in abu dhabi | 880 | 🏙️
+T: Internships in Abu Dhabi: energy, culture and research
+D: Companies and institutions that take interns in Abu Dhabi, when to apply and how to stand out from abroad or at home.
+M: city=abu-dhabi
+A: Abu Dhabi's internships are in energy (ADNOC, Masdar, TAQA), aviation (Etihad), finance (ADGM firms, First Abu Dhabi Bank), culture (museums on Saadiyat) and research (Khalifa University, MBZUAI, NYU Abu Dhabi). Some programmes are only for Emiratis, so read the first line of every advert.
+## For Emirati students
+Large state companies run structured programmes and scholarships that lead to jobs. Apply through their portals in autumn, and ask your college about work placements that count for credit.
+## For everyone else
+Look at international firms in ADGM, engineering consultancies, hospitals, hotels on Yas and Saadiyat, media companies in Yas Creative Hub and university labs.
+## Stand out
+- For energy, show a small model or calculation, not a paragraph about passion
+- For museums, write about one object you saw there
+- For labs, name the paper you read and one question about it
+## Life while you intern
+Shared rooms cost roughly AED 2,000 to 3,500 a month. Buses are cheap, and many offices are on the main island or in Masdar City. Check the route before you sign a lease.
+?? When do Abu Dhabi companies hire interns?
+Mostly February to April for the summer. Research labs decide earlier, from November.
+S: Masdar careers | https://masdar.ae
+S: Khalifa University | https://www.ku.ac.ae
+=== summer-internship-in-dubai | summer internship in dubai | 480 | ☀️
+T: Summer internship in Dubai: a month-by-month plan
+D: What to do from January to August to land a summer internship in Dubai, with dates, documents and dress code.
+M: city=dubai
+A: For a summer internship in Dubai, prepare in January, apply in February and March, interview in April and start in June. By May most places at large companies are gone, though small firms still say yes.
+## The calendar
+- **January:** fix your CV, choose two industries, ask a professor for a reference
+- **February:** apply to large companies and go to career fairs
+- **March:** message twenty smaller firms directly
+- **April:** interviews. Practise three stories about work you did
+- **May:** permit papers, housing and exams
+- **June to August:** intern
+- **Last week:** ask for a letter, a LinkedIn note and honest feedback
+## What summer is like
+It is over 40°C outside and cold inside, so bring a light jacket. The city is quieter, managers have more time and commuting is easier. Offices often finish early on Fridays.
+## Summer schools and events
+If you miss an internship, join a summer research project, a coding camp or a volunteer programme. An empty summer is harder to explain than a small one.
+## For school students
+From age 15, students can train in companies with a permit. Two weeks in an office tells you a lot about what to study.
+?? Do summer interns in Dubai get jobs afterwards?
+Many first jobs start this way. Tell your manager in the last month that you would like to come back.
+S: MoHRE | https://www.mohre.gov.ae
+=== jobs-in-dubai-for-freshers | jobs in dubai for freshers | 4400 | 🌱
+T: Jobs in Dubai for freshers: your first 90 days of searching
+D: Which entry-level jobs exist in Dubai, what they pay, where to apply and how to search from home or on a visit visa.
+M: city=dubai
+A: Freshers in Dubai mostly start in sales, accounts, customer service, administration, hospitality, teaching support, IT support or site engineering. Pay is usually AED 3,000 to 5,500 a month. A local internship, a valid visa and a clear one-page CV shorten the search the most.
+## Average first-year pay
+[[pay c=AE r=accountant,software-engineer,civil-engineer,teacher,graphic-designer,staff-nurse,marketing-manager,data-analyst cap=First-job_pay_in_the_UAE]]
+## Where to apply
+Company career pages first. Then LinkedIn, Naukrigulf, Bayt and GulfTalent. Walk-in interviews still exist for hotels, clinics and shops. Apply within two days of an advert going online.
+## Should you fly in and search?
+You can come on a visit or [job-seeker visa](@dubai-job-seeker-visa). Being here helps with interviews. Only do it with money for two months, about AED 7,000 to 10,000, a return ticket and appointments already booked.
+## Mistakes freshers make
+- One CV for every job
+- Writing "seeking a challenging position"
+- Not saying when they can start
+- Paying an agent for a visa
+- Accepting an offer without a written contract
+## If you want the easiest road
+Study here. Students in Dubai collect internships and contacts for three years before they apply.
+?? Can freshers get a job in Dubai without experience?
+Yes, in entry roles. Expect to send fifty to a hundred good applications.
+S: Naukrigulf | https://www.naukrigulf.com
+S: MoHRE | https://www.mohre.gov.ae
+=== graduate-jobs-in-uae | fresh graduate jobs in uae | 210 | 🎓
+T: Fresh graduate jobs in the UAE: programmes and timing
+D: Graduate schemes in the UAE, how they differ from normal jobs, when to apply and what happens to your visa after you finish.
+A: Graduate programmes in the UAE take new graduates for one to two years of rotation and training. Banks, consultancies, consumer goods companies, telecoms and energy groups run them. Many open between September and January for the next summer, so apply in your **final year**, not after it.
+## Types of first job
+- **Graduate scheme:** few places, several tests, strong training
+- **Direct entry job:** more places, faster decisions
+- **Start-up:** more responsibility, less security
+- **Extended internship:** a paid trial that often leads to a contract
+## The selection process
+Online tests, a video interview, a group task and a final interview. Practise the numerical test twice before the real one. In the group task, bring quiet people into the talk. Assessors notice.
+## Your visa after graduation
+Your student visa ends, and there is a grace period. You can move to a parent's visa, a work visa, a job-seeker visa or, with a very high GPA, a [golden visa](@golden-visa-for-students). Ask your university for your exact last day.
+## Emirati graduates
+Nafis and government career portals list private-sector jobs with support on salary. Companies have targets to hire citizens, so apply widely.
+?? How long does it take to find a graduate job in the UAE?
+Three to six months is normal. Starting in the final year cuts it down.
+S: Nafis | https://nafis.gov.ae
+S: MoHRE | https://www.mohre.gov.ae
+=== jobs-in-dubai-for-indian-graduates | jobs in dubai for indian graduates | 140 | 🇮🇳
+T: Jobs in Dubai for Indian graduates: BCom, BTech, BBA
+D: Which jobs Indian graduates get in Dubai by degree, starting pay in rupees, attestation and how to avoid job scams.
+M: city=dubai
+A: BCom graduates usually start in accounts, BTech graduates in site, IT or sales engineering, and BBA graduates in sales, HR or operations. Starting pay is around AED 3,500 to 5,000 a month. After rent and food, many save AED 500 to 1,500 a month in the first year.
+## By degree
+- **BCom:** accounts assistant, auditor trainee, bank sales. Add Tally, Excel and UAE VAT.
+- **BTech or BE:** site engineer, IT support, technical sales. Two years in India first helps a lot.
+- **BBA:** coordinator, recruiter, retail supervisor
+- **BSc Nursing:** the strongest position of all, once licensed
+- **BHM:** hotels, often with housing
+## Before you leave
+1. Attest your degree in India. It is slow from Dubai.
+2. Register on the eMigrate system if your passport type requires it.
+3. Check the company on the UAE's licence registers and call its landline.
+4. Get the ministry's offer letter, not only a PDF from an agent.
+## Is it worth it?
+Do the sum with real numbers. A job at ₹60,000 a month in Bengaluru, living with friends, can save you as much as AED 4,000 in Dubai. What Dubai adds is exposure, English at work and faster growth after the second year.
+?? Can an agent in India charge for a Dubai job?
+Registered agents may charge only a limited service fee under Indian rules. UAE employers must pay for your visa.
+S: eMigrate, Government of India | https://emigrate.gov.in
+S: MoHRE | https://www.mohre.gov.ae

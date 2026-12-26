@@ -1,0 +1,869 @@
+# saudi | Saudi Arabia | 🇸🇦 | Universities, scholarships, jobs and life in the Kingdom.
+M: c=SA topic=unis
+=== universities-in-saudi-arabia | universities in saudi arabia | 8100 | 🇸🇦
+T: Universities in Saudi Arabia: full guide for foreign students
+D: Public and private universities in Saudi Arabia by city, with rankings, scholarships, language, rules for women and men, and how to apply.
+M: pillar
+A: Saudi Arabia has 75 degree-awarding universities and colleges on Dalil, more than any Gulf country except the UAE. The leaders are KFUPM, King Saud University, King Abdulaziz University and KAUST. Many public universities give international students free tuition and a stipend, which is why competition is strong.
+## The best ranked
+[[unis c=SA ranked n=20 cap=Ranked_universities_in_Saudi_Arabia]]
+## Public or private?
+**Public universities** are large, often teach in Arabic outside science and health, and take international students mainly through scholarships. **Private universities**, such as Alfaisal, Prince Sultan and Effat, teach mostly in English, charge fees and are simpler to enter if your family already lives in the Kingdom.
+## Choose by city
+- **Riyadh:** government, business and health. [Universities in Riyadh](@universities-in-riyadh)
+- **Jeddah:** the Red Sea, trade and a relaxed mood. [Universities in Jeddah](@universities-in-jeddah)
+- **Dhahran, Dammam and Khobar:** energy and engineering. [Universities in Dammam and Khobar](@universities-in-dammam)
+- **Madinah and Makkah:** Islamic studies. [Madinah](@islamic-university-of-madinah) and [Makkah](@universities-in-makkah)
+- **Thuwal:** KAUST, for graduate science. [KAUST](@kaust-fellowship)
+## Women and men
+Some universities are for women only, such as Princess Nourah, and many public ones have separate campuses. KAUST and KFUPM teach women and men together. We mark this on every university page.
+## How to apply
+International students use the national platform [Study in Saudi](@study-in-saudi-portal), and then the university's own form if it asks. Start in autumn for the next academic year.
+?? Can foreigners study for free in Saudi Arabia?
+Yes, many do, through scholarships at public universities. [See the scholarships](@saudi-arabia-scholarship).
+?? Do I need Arabic?
+For science, medicine and graduate study, often not. For law, Islamic studies and humanities, yes. Several universities teach you Arabic first.
+S: Study in Saudi | https://studyinsaudi.moe.gov.sa
+S: Saudi Ministry of Education | https://www.moe.gov.sa
+=== best-universities-in-saudi-arabia | best universities in saudi arabia | 1900 | 🏆
+T: Best universities in Saudi Arabia for 2027
+D: KFUPM, King Saud, King Abdulaziz, KAUST and more: Saudi Arabia's top universities in QS, THE and ShanghaiRanking compared.
+A: KFUPM is Saudi Arabia's best-ranked university in 2027, at 63rd in QS World. King Saud University is 107th and King Abdulaziz University 200th. KAUST teaches only graduates, so it is missing from some tables, but it leads the THE Arab ranking.
+[[rank c=SA n=20]]
+## Best for what you want
+- **Engineering, energy, computing:** KFUPM
+- **Medicine and a full range of subjects:** King Saud University
+- **Large, coastal, many master's:** King Abdulaziz University
+- **Research with full funding:** KAUST
+- **Women's education:** Princess Nourah University and Effat University
+- **Business in English:** Prince Sultan University and Alfaisal
+## A country moving quickly
+Saudi universities climbed fast because of research money and foreign professors. A higher rank doesn't always mean better first-year teaching, so ask students about class size and language too.
+## International labels
+Many engineering degrees hold ABET, business schools hold AACSB, and the national commission (ETEC) accredits universities. For work outside the Kingdom these labels help more than a rank.
+?? Which Saudi university is hardest to enter?
+KAUST for graduates and KFUPM for bachelor's students. See [KFUPM's acceptance rate](@kfupm-acceptance-rate).
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+S: THE Arab University Rankings 2027 | https://www.timeshighereducation.com/world-university-rankings/2027/arab-university-rankings
+=== universities-in-riyadh | universities in riyadh | 1900 | 🏙️
+T: Universities in Riyadh: public, private and women's
+D: King Saud, Princess Nourah, Alfaisal, Prince Sultan and every other university in Riyadh, with fees, language and city life.
+M: city=riyadh
+A: Riyadh has more than twenty universities and colleges. King Saud University is the oldest and largest. Princess Nourah is the world's biggest university for women. Alfaisal and Prince Sultan University teach in English and are popular with expat families.
+[[unis c=SA city=riyadh n=22]]
+## Picking one
+- **Top grades, scholarship wanted:** King Saud University
+- **Women, any subject:** Princess Nourah, on a campus with its own metro line
+- **English, medicine or engineering:** Alfaisal, about SAR 94,000 a year
+- **English, business, law or computing:** Prince Sultan University
+- **An American degree:** University of New Haven in Riyadh, about SAR 105,000 a year
+- **Working or far away:** [Saudi Electronic University](@saudi-electronic-university)
+## Life in the capital
+The metro opened at the end of 2024 and made the city much easier for students. Riyadh Season fills the winter with concerts and food. Summers are very hot and dry, and distances are long. [Living in Riyadh](@living-in-riyadh).
+?? Are there private universities in Riyadh for expats?
+Yes. Alfaisal, Prince Sultan, Dar Al Uloom, Al Yamamah and AlMaarefa all admit residents of other nationalities.
+S: Saudi Ministry of Education | https://www.moe.gov.sa
+=== universities-in-jeddah | university in jeddah | 27100 | 🌊
+T: Universities in Jeddah: King Abdulaziz, Effat and more
+D: Public and private universities in Jeddah with subjects, fees and rules, and what studying on the Red Sea is like.
+M: city=jeddah
+A: King Abdulaziz University is Jeddah's giant, 200th in the world in QS 2027 and open to international scholarship students. The University of Jeddah is the newer public one. Effat, Dar Al-Hekma, UBT and the medical colleges are private, and KAUST is an hour north.
+[[unis c=SA city=jeddah n=16]]
+## King Abdulaziz University or a private one?
+KAU has the name, the range and scholarships, with large classes and more Arabic. Private universities are smaller, teach in English and cost money. Effat and Dar Al-Hekma began as women's universities, and Effat now admits men as well.
+## Medicine and nursing
+Batterjee Medical College, Ibn Sina National College and Fakeeh College train doctors, dentists and nurses, and some run their own hospitals. Fees are mostly SAR 50,000 to 100,000 a year. Ask about clinical places before you accept.
+## Living by the sea
+Jeddah is known as the most relaxed of the big Saudi cities. You get the Corniche, the old town of Al-Balad, good fish and easy diving. The heat is humid, and there is no metro yet, so live near your campus.
+?? Is Jeddah good for international students?
+Yes, especially if you like a mixed, coastal city. Makkah is close enough for a day trip.
+S: King Abdulaziz University | https://www.kau.edu.sa
+=== universities-in-makkah | university in makkah | 1000 | 🕋
+T: Universities in Makkah: Umm Al-Qura and others
+D: What to study in Makkah, who can live there, Umm Al-Qura University scholarships and practical advice for students.
+M: city=
+A: Umm Al-Qura University is Makkah's main university, 741–750 in QS World 2027. It is famous for Sharia, Arabic and Islamic studies and also teaches medicine, engineering and computing. Muslim students from many countries study there with scholarships.
+[[uni s=umm-al-qura-university]]
+## Who can study in Makkah?
+Only Muslims may enter the central area of the city, so universities in Makkah are in practice for Muslim students. Taif, an hour away in the mountains, has its own large university and is open to everyone.
+## Scholarships
+The university lists internal scholarships for residents and external ones for students abroad. Benefits at public universities usually include tuition, a monthly stipend, housing and a yearly ticket. Places in Arabic language and Islamic subjects are the most common.
+## Studying next to the Haram
+It is a rare experience, and a busy one. During Ramadan and Hajj the city fills with millions of visitors, roads close and prices rise. The university plans its calendar around these seasons. Book housing early and keep your permits with you.
+?? Can women study at Umm Al-Qura University?
+Yes, on separate campuses, in most subjects.
+S: Umm Al-Qura University | https://uqu.edu.sa
+=== universities-in-dammam | university in dammam | 320 | 🏭
+T: Universities in Dammam, Khobar and Dhahran
+D: KFUPM, Imam Abdulrahman Bin Faisal and Prince Mohammad Bin Fahd University compared, for students in the Eastern Province.
+M: city=khobar-dammam
+A: The Eastern Province has three universities worth knowing. KFUPM in Dhahran is the country's best for engineering. Imam Abdulrahman Bin Faisal University in Dammam is strong in medicine and architecture. Prince Mohammad Bin Fahd University in Khobar is private, in English and ranked 421st in QS World.
+[[unis c=SA region=eastern-province n=14 cap=Universities_in_the_Eastern_Province]]
+## Which one is for you?
+- **Maths and physics are easy for you:** aim for [KFUPM](@kfupm-admission)
+- **Health sciences or design:** Imam Abdulrahman Bin Faisal
+- **English, smaller classes, expat family in the region:** Prince Mohammad Bin Fahd University
+- **Nursing:** Saad College and Mohammed Al-Mana College
+## Work next door
+Aramco, SABIC and hundreds of engineering firms are here, so internships are close. The province also has the shortest road to Bahrain, across the King Fahd Causeway, which many students use at weekends.
+## Cost
+Rents in Khobar and Dammam are among the lowest of the big Saudi cities: about SAR 1,010 to 1,330 a month for a shared room.
+?? Is Khobar easy for expats?
+It has one of the most settled expat communities in the Kingdom. Read the current travel advice before you move.
+S: KFUPM | https://www.kfupm.edu.sa
+S: Prince Mohammad Bin Fahd University | https://www.pmu.edu.sa
+=== saudi-universities-for-international-students | universities in saudi arabia for international students | 720 | 🌍
+T: Saudi universities that accept international students
+D: Which Saudi universities admit students from abroad, seats and language by type, documents, age limits and timing.
+A: Most public universities in Saudi Arabia keep a share of seats for international students, usually with a scholarship. The easiest first targets are the Islamic University of Madinah, King Saud, King Abdulaziz, Imam Mohammad Ibn Saud, Umm Al-Qura and Taibah for bachelor's, and KAUST and KFUPM for science.
+[[unis only=islamic-university-of-madinah,king-saud-university,king-abdulaziz-university,imam-mohammad-ibn-saud-islamic-university,umm-al-qura-university,taibah-university,king-fahd-university-of-petroleum-and-minerals,king-abdullah-university-of-science-and-technology,princess-nourah-bint-abdulrahman-university,prince-sultan-university,alfaisal-university,king-khalid-university]]
+## Typical conditions for a scholarship
+King Saud University's list is a good guide:
+- 17 to 25 years old for a bachelor's
+- School certificate no older than five years
+- SAT of at least 1010
+- Attested papers and a medical test
+- No other Saudi scholarship at the same time
+- Approval from your own government, if your country requires it
+## Two types of place
+**Non-residents** apply from home for external scholarships or paid health programmes. **Residents**, whose families work in the Kingdom, use a separate route with fewer benefits. Choose the right door, because changing later is hard.
+## What helps your file
+Good marks in the subjects of your degree, a recommendation from a known institution, some Arabic, and complete, clear scans.
+?? Is there an age limit to study in Saudi Arabia?
+For scholarships, often: about 25 for a bachelor's, 30 for a master's and 35 for a PhD at many universities.
+S: King Saud University admission for non-Saudis | http://dar.ksu.edu.sa/en/overseas
+S: Study in Saudi | https://studyinsaudi.moe.gov.sa
+=== medical-universities-in-saudi-arabia | medical universities in saudi arabia | 480 | 🩺
+T: Medical universities in Saudi Arabia for foreigners
+D: Where international students can study medicine in Saudi Arabia, private fees, public seats, entry scores and licensing.
+M: sub=medicine
+A: International students can study medicine in Saudi Arabia in two ways: a few scholarship or paid places at public universities such as King Saud University, or a private college such as Alfaisal, Batterjee, AlMaarefa or Ibn Sina. Private fees run from about SAR 50,000 to over 100,000 a year.
+[[unis c=SA sub=medicine n=18 cap=Medicine_in_Saudi_Arabia]]
+## Entry
+King Saud University asks for SAT 1200 for its paid medicine programme and holds an interview. Private colleges look at school marks, a science test, English and an interview. Saudi students also take the national Qudurat and Tahsili tests.
+## Length and language
+Six years and an internship year. Lectures are in English, but patients speak Arabic, so start learning medical Arabic in the first year.
+## After the degree
+You sit the Saudi licensing exam of the Commission for Health Specialties (SCFHS). Residency seats go mainly to Saudis, so many foreign graduates specialise at home or in the UK, USA or Germany.
+## Check at home first
+Ask your medical council whether it accepts the exact college, and which exam you will need. Do it before you pay anything.
+?? Is MBBS in Saudi Arabia free for international students?
+Only with a scholarship at a public university, and seats in medicine are very few.
+S: Saudi Commission for Health Specialties | https://scfhs.org.sa
+S: King Saud University admission for non-Saudis | http://dar.ksu.edu.sa/en/overseas
+=== study-in-saudi-arabia | study in saudi arabia | 165000 | 📚
+T: Study in Saudi Arabia: a step-by-step guide for 2027
+D: How to study in Saudi Arabia from abroad: choosing, Study in Saudi platform, visa, costs, language, women's rights and daily life.
+M: topic=study
+A: You can study in Saudi Arabia as an international student through a scholarship at a public university or as a paying student at a private one. You apply on the national Study in Saudi platform, get an acceptance, then an education visa. Many scholarships cover tuition, housing, a stipend and flights.
+## Step by step
+1. **Choose a level and subject.** Science and health in English, humanities mostly in Arabic.
+2. **Shortlist five universities.** [All universities in Saudi Arabia](@universities-in-saudi-arabia).
+3. **Prepare papers:** passport, certificates, transcripts, recommendation, medical report, police clearance.
+4. **Apply on Study in Saudi.** [How the portal works](@study-in-saudi-portal).
+5. **Wait for the acceptance,** which can take months.
+6. **Get the education visa.** [Student visa](@saudi-student-visa).
+7. **Arrive,** register, receive your Iqama and open a bank account.
+## What it costs
+[[cost c=SA]]
+With a scholarship you may spend very little. Without one, add SAR 30,000 to 105,000 a year for tuition at a private university.
+## Before anything else: security
+In December 2026 the UK advises against all but essential travel to Saudi Arabia, because of missile and drone attacks since July. Your own government may say something different, so read its page first. [What students should know](@is-it-safe-to-study-in-the-gulf).
+## Daily life today
+Women drive, study, work and live on their own. Cinemas, concerts and sport are part of city life. The country is conservative in dress and behaviour, alcohol is banned and prayer times shape the day. Respect goes a long way here.
+## Work and staying on
+Large projects need graduates in engineering, health, technology and tourism. [Salaries in Saudi Arabia](@average-salary-in-saudi-arabia).
+?? Is it hard to get a scholarship in Saudi Arabia?
+It is competitive. Apply to several universities, meet the age limit and send complete papers.
+?? When does the academic year start?
+Late August. Scholarship applications for it usually open the autumn before.
+S: Study in Saudi | https://studyinsaudi.moe.gov.sa
+S: Saudi Ministry of Education | https://www.moe.gov.sa
+R: saudi-arabia-scholarship, study-in-saudi-portal, universities-in-saudi-arabia
+=== study-in-saudi-portal | study in saudi portal | 3600 | 🖥️
+T: Study in Saudi portal: how to apply without mistakes
+D: How the Study in Saudi platform works, which documents to scan, how many universities to choose and what each status means.
+M: topic=study
+A: "Study in Saudi" is the government platform where international students apply to Saudi universities. You create one profile, upload your papers once, choose programmes at several universities and follow the answers online. Applying is free or very cheap, so never pay an agent to "unlock" it.
+## Before you open an account
+Scan these in colour, straight and under the size limit:
+- Passport, valid for at least a year
+- Photo with a white background
+- School or degree certificate and transcript
+- Official translation, if they aren't in Arabic or English
+- Medical report and police clearance, if asked
+- Recommendation letters
+- Test scores: SAT, IELTS, or Arabic
+## Filling it in
+Type your name exactly as in the passport. Use an email you will still have in two years. Choose programmes you truly qualify for, since the system filters by age, grade and level.
+## Choosing well
+Mix your list: one famous university, two medium ones and two outside the biggest cities. Universities in Hail, Jazan, Tabuk or Abha receive fewer applications.
+## After you submit
+Statuses change slowly. "Under review" can last months. Check once a week, answer requests for documents within days, and don't create a second profile, because duplicates can be rejected.
+?? Is the Study in Saudi platform free?
+Using it is meant to be free. Some universities charge their own small fee. Pay only on the official site.
+S: Study in Saudi | https://studyinsaudi.moe.gov.sa
+=== saudi-arabia-scholarship | saudi arabia scholarship | 9900 | 🎁
+T: Saudi Arabia scholarships for international students
+D: Fully funded scholarships at Saudi universities: what they pay, age limits, deadlines and the best chances by level.
+M: topic=scholarship
+A: Saudi public universities offer hundreds of scholarships to international students every year. A typical one covers tuition, university housing, a monthly stipend, health care and a yearly flight. The most generous is the KAUST Fellowship for master's and PhD students, with US$20,000 to 30,000 a year on top of free tuition.
+[[sch c=SA who=intl n=16 cap=Scholarships_for_international_students]]
+## By level
+- **Bachelor's:** King Saud, King Abdulaziz, Islamic University of Madinah, Umm Al-Qura, Taibah, Imam University. KFUPM waives tuition for admitted international students and adds a stipend and housing.
+- **Master's:** KAUST, KFUPM and most public universities. Usual age limit: 30.
+- **PhD:** the same places. Usual age limit: 35.
+## What a stipend looks like
+Bachelor's and language students often receive SAR 850 to 1,000 a month, with housing free or very cheap. It covers food and phone, not travel or family.
+## Raise your chances
+1. Apply to at least five universities, not only the famous three.
+2. Offer something they need: a science background, or good Arabic.
+3. Get papers attested before the call opens.
+4. Write a one-page plan about what you will do with the degree at home.
+## Read before you say yes
+Ask about gap years, changing subject, bringing family, and what happens if your GPA falls.
+?? Do Saudi scholarships need IELTS?
+Many bachelor's scholarships don't. Graduate science in English usually does.
+S: KAUST fees and funding | https://admissions.kaust.edu.sa/fees-funding
+S: King Saud University admission for non-Saudis | http://dar.ksu.edu.sa/en/overseas
+R: fully-funded-scholarships-in-saudi-arabia, kaust-fellowship, king-saud-university-scholarship
+=== saudi-scholarship-for-pakistani-students | saudi arabia scholarship for pakistani students | 590 | 🇵🇰
+T: Saudi scholarships for Pakistani students: how to apply
+D: How Pakistani students can win Saudi scholarships: HEC attestation, age, grades, the embassy route and the best universities.
+M: topic=scholarship
+A: Pakistani students can apply for Saudi scholarships through the Study in Saudi platform, and sometimes through calls announced by Pakistan's Higher Education Commission. About 60 to 75% in your last degree is a common minimum, with age limits of 25, 30 and 35 for bachelor's, master's and PhD.
+## Papers to prepare in Pakistan
+1. Board certificates, attested by the board and IBCC
+2. Degrees, attested by HEC
+3. Ministry of Foreign Affairs attestation
+4. Police character certificate
+5. Medical report from a recognised hospital
+6. Two recommendation letters
+Start with IBCC or HEC, because those appointments take the longest.
+## Good targets
+- **Islamic studies and Arabic:** Madinah, Umm Al-Qura, Imam University
+- **Engineering and science:** KFUPM, KAUST for graduates
+- **A broad choice:** King Abdulaziz, King Khalid, Majmaah, Hail and Jazan
+Smaller cities have smaller competition.
+## Be careful
+Agents on social media sell "confirmed" admission. No one can confirm a scholarship. The platform is official, and the decision comes to your own email.
+## Money you still need
+Attestation, passport, medical tests and winter clothes for Tabuk or Abha cost about as much as a cheap phone. Your first ticket is often reimbursed later, so ask.
+?? Can I apply with FSc second division?
+Some universities accept it for less crowded subjects, though scholarships usually go to first division.
+S: Study in Saudi | https://studyinsaudi.moe.gov.sa
+S: Higher Education Commission, Pakistan | https://www.hec.gov.pk
+=== fully-funded-scholarships-in-saudi-arabia | fully funded scholarships in saudi arabia | 320 | 💚
+T: Fully funded scholarships in Saudi Arabia: what's covered
+D: The Saudi scholarships that really cover everything, compared by stipend, housing, flights and level.
+M: topic=scholarship
+A: The strongest fully funded offers in Saudi Arabia are the KAUST Fellowship (graduate), KFUPM's support for international students, the King Saud and King Abdulaziz external scholarships, and the Islamic University of Madinah for men. All include tuition and some mix of housing, stipend, insurance and flights.
+## Compared
+- **KAUST Fellowship:** free tuition, housing, medical cover, travel support and US$20,000 a year for a master's, US$25,000 to 30,000 for a PhD
+- **KFUPM:** tuition waived for international undergraduates, a stipend and housing
+- **King Abdulaziz University, external:** stipend, housing and airfare. Up to 30 years old for a master's and 35 for a PhD, with TOEFL 61 or equal
+- **Islamic University of Madinah:** stipend, housing, meals at low prices, tickets and an arrival allowance. Bachelor's for men aged 17 to 25
+- **Princess Nourah University:** for women, with SAR 850 to 1,000 a month
+[[sch c=SA cover=full n=12 cap=Full_scholarships_on_Dalil]]
+## "Full" for one person
+Stipends are planned for a single student. If you are married, ask whether family housing or visas are possible before you accept.
+## Choose the life, not only the money
+KAUST is an international village by the sea. Madinah is quiet and religious. Dhahran is a company town full of engineers. Think about where you will still be happy in the second winter.
+?? Can I work next to a Saudi scholarship?
+Rules have opened up for some students. Ask your university before you take any job.
+S: KAUST fees and funding | https://admissions.kaust.edu.sa/fees-funding
+S: KFUPM fees and scholarships | https://www.kfupm.edu.sa/study/international-students/fees-and-scholarships
+=== king-abdulaziz-university-scholarship | king abdulaziz university scholarship | 4400 | 🎓
+T: King Abdulaziz University scholarship for foreigners
+D: KAU's external scholarship for master's and PhD students: benefits, age, language, documents and tips for a strong application.
+M: uni=king-abdulaziz-university city=jeddah topic=scholarship
+A: King Abdulaziz University (KAU) in Jeddah gives external scholarships to international students, mainly for master's and PhD degrees. They cover tuition and include a monthly stipend, housing and airfare. Applicants should be 30 or younger for a master's, 35 or younger for a PhD, and have TOEFL 61 or an equal score.
+[[uni s=king-abdulaziz-university]]
+## How to make a good application
+1. Read the department's page, and name two professors in your plan.
+2. Check that your bachelor's matches the master's closely. KAU is strict about this.
+3. Write a research idea of one page: question, method, why it matters.
+4. Ask for references from people who supervised your work.
+5. Upload clear scans and check every name and date.
+## Why KAU is popular
+It is one of the best-ranked universities in the Arab world, has labs for marine science, medicine and engineering, and sits by the sea in the Kingdom's most open city.
+## What to expect
+The process is slow and answers can take half a year. Keep working or studying meanwhile, and apply elsewhere too. Classes for women and men are on separate campuses.
+?? Does KAU give scholarships for bachelor's students?
+Seats exist, but the external programme is mostly for graduates. Check the current call.
+S: King Abdulaziz University | https://www.kau.edu.sa
+=== kaust-fellowship | kaust fellowship | 720 | 🌊
+T: KAUST Fellowship: US$20,000 to 30,000 a year, explained
+D: What the KAUST Fellowship pays, who gets it, how to apply for a master's or PhD and what living on campus is like.
+M: uni=king-abdullah-university-of-science-and-technology city=jeddah topic=scholarship sub=science
+A: Every student admitted to KAUST receives the KAUST Fellowship. It pays full tuition, housing, medical cover and travel support, plus a living allowance of US$20,000 a year for master's students and US$25,000 to 30,000 for PhD students. There is no separate scholarship form.
+## Who can apply
+Graduates in science, engineering, maths or computing, from any country, with strong grades and English (TOEFL 79 or IELTS 6.5 are common minimums). There are no bachelor's degrees at KAUST.
+## Apply step by step
+1. Pick a programme and find faculty whose work you like.
+2. Write to one or two of them with a short, specific message.
+3. Submit the online form with transcripts, three references and a statement.
+4. Prepare for a video interview about your past project.
+## The campus
+KAUST is a small international town at Thuwal, on the Red Sea, about an hour north of Jeddah. Women and men study, drive and dine together. There are beaches, a cinema, schools for children and families from over a hundred countries.
+## The hard side
+It is quiet and far from city life. If you need crowds, plan weekends in Jeddah. If you love labs, diving or books, it can be close to perfect.
+?? Is KAUST free for international students?
+Yes. The fellowship covers all admitted degree students, of every nationality.
+S: KAUST fees and funding | https://admissions.kaust.edu.sa/fees-funding
+R: kaust-scholarship, kaust-internship, kaust-ranking
+=== kaust-scholarship | kaust scholarship | 4400 | 🔬
+T: KAUST scholarship: entry requirements and how to win
+D: GPA, English, references and research fit for KAUST, with a preparation plan from the second year of your bachelor's.
+M: uni=king-abdullah-university-of-science-and-technology city=jeddah topic=scholarship sub=science
+A: There is one main KAUST scholarship: the fellowship that comes with admission. So the real question is how to get admitted. You need a science or engineering bachelor's with high grades, TOEFL 79 or IELTS 6.5, three strong references and a clear match with a research group.
+## Build your profile over two years
+- **Year 3:** join a lab at your university, even for small jobs
+- **Summer:** apply for the [KAUST visiting student programme](@kaust-internship), the best way in
+- **Year 4:** finish a thesis you can explain in two minutes
+- **Autumn:** contact professors and apply early
+## What weakens good candidates
+- A general statement that could go to any university
+- References from famous people who hardly know them
+- No sign of finished work
+- Applying in the last week
+## Other support linked to KAUST
+Saudi students have a separate gifted-student programme that sends them to top universities abroad. Ask KAUST's office for the current conditions.
+## Fields with many places
+Energy, solar cells, desalination, marine biology, AI, materials, plant science and earth science.
+?? Can I get into KAUST with a 3.0 GPA?
+It is possible with excellent research and references. Most admitted students are above 3.5.
+S: KAUST admissions | https://admissions.kaust.edu.sa
+=== kaust-internship | kaust internship | 2900 | 🧫
+T: KAUST internship (VSRP): US$1,000 a month and housing
+D: The KAUST Visiting Student Research Program: who can apply, what it pays, how to pick a project and turn it into admission.
+M: uni=king-abdullah-university-of-science-and-technology city=jeddah topic=work sub=science
+A: KAUST's Visiting Student Research Program (VSRP) lets bachelor's and master's students do research on campus for three to six months. It pays US$1,000 a month, with housing, medical cover, visa and travel support. You need a GPA of about 3.5 out of 4 and good English.
+## How to apply
+1. Browse the project list and choose up to a few that match your skills.
+2. Read a recent paper by the supervisor.
+3. Write a statement that says what you can do in the first week.
+4. Send your transcript, CV, passport and one or two references.
+You can apply all year. For summer, send your form by the end of the previous autumn.
+## What you will do
+Real lab or computer work in a team with PhD students. You present your results at the end. Many supervisors use the programme to find their next master's or PhD student.
+## Get the most from it
+- Agree on one clear result in week two
+- Keep a daily notebook
+- Ask for a reference before you leave, while they remember you
+- See the reefs and Al-Balad in Jeddah
+## If you don't have 3.5
+Write to a professor directly with code, a poster or a thesis. Some say yes to skill.
+?? Can fresh graduates join VSRP?
+It is meant for current students. Recent graduates should ask about research positions or the master's.
+S: KAUST VSRP | https://admissions.kaust.edu.sa/study/internships
+=== kaust-ranking | kaust ranking | 1300 | 🥇
+T: KAUST ranking: first in the Arab world in THE 2027
+D: How KAUST ranks in THE, ShanghaiRanking and by subject, and why it is missing from the QS World list.
+M: uni=king-abdullah-university-of-science-and-technology city=jeddah sub=science
+A: KAUST is first in the THE Arab University Rankings 2027 and in the 201–300 band of ShanghaiRanking 2026, second in Saudi Arabia. It doesn't appear in the main QS or THE World tables, because it only teaches graduate students.
+[[uni s=king-abdullah-university-of-science-and-technology]]
+## Where it really stands out
+For its size, few universities publish more highly cited research. QS used to put KAUST at the very top of its citations-per-professor list. In energy, materials, chemistry, water and marine science, its groups are known worldwide.
+## Why a graduate-only university is hard to rank
+World tables measure student numbers, undergraduate teaching and broad reputation. KAUST opened in 2009, has around a couple of thousand students and no bachelor's degrees. Look at the rank of its subjects and at its professors instead.
+## KAUST or KFUPM?
+- **KAUST:** master's and PhD only, international, research first
+- **KFUPM:** bachelor's too, larger, close to industry
+A common path is a bachelor's at KFUPM and a PhD at KAUST.
+?? Is KAUST better than King Saud University?
+For research in science and engineering, yes. King Saud has medicine, humanities and bachelor's degrees that KAUST doesn't offer.
+S: THE Arab University Rankings 2027 | https://www.timeshighereducation.com/world-university-rankings/2027/arab-university-rankings
+S: ShanghaiRanking | https://www.shanghairanking.com
+=== king-saud-university-scholarship | king saud university scholarship | 1900 | 🌴
+T: King Saud University scholarship: SAT 1010 and other rules
+D: KSU's external scholarship for international students: exact conditions, benefits, how to apply and the paid health route.
+M: uni=king-saud-university city=riyadh topic=scholarship
+A: King Saud University in Riyadh offers external scholarships to students who live outside Saudi Arabia. You must be 17 to 25, have finished school within five years, score at least 1010 in the SAT and never have earned a bachelor's before. Benefits include free study, housing, a stipend and flights.
+## The full list of conditions
+- Secondary certificate recognised for your subject
+- SAT 1010 or more
+- Age 17 to 25
+- Certificate no older than five years
+- Approval of your government, if your country asks for it
+- No other Saudi scholarship, and not enrolled at another university
+- Papers attested, and a medical exam passed
+- Interview for medicine and dentistry, and a test for architecture
+## A second door: paid health degrees
+If you don't win a scholarship, KSU lets non-residents pay for some health science degrees. Medicine asks for SAT 1200.
+## Learn Arabic for free
+KSU also runs a four-term Arabic diploma for non-native speakers, 20 hours a week. Students who finish it can apply to the colleges, which makes it a clever first step if your subject is taught in Arabic.
+## Where to apply
+Through the Study in Saudi platform.
+?? Does King Saud University accept female international students?
+Yes, on the women's campus, which has most of the same colleges.
+S: King Saud University admission for non-Saudis | http://dar.ksu.edu.sa/en/overseas
+S: KSU international students | http://isd.ksu.edu.sa/en/node/3091
+=== king-saud-university-ranking | king saud university ranking | 880 | 📈
+T: King Saud University ranking 2027 and what it is best at
+D: King Saud University in QS, THE and ShanghaiRanking, its strongest subjects and how to get in.
+M: uni=king-saud-university city=riyadh
+A: King Saud University is 107th in QS World 2027, 216th in THE World 2027 and in the 151–200 band of ShanghaiRanking 2026, the best of any Arab university in that table. In the QS Arab Region it is fourth.
+[[uni s=king-saud-university]]
+## Why ShanghaiRanking likes it
+That table counts papers in top journals and highly cited researchers. KSU is large and publishes a lot, with a medical city, agriculture, sciences and engineering all on one huge campus in Riyadh.
+## Best subjects
+Medicine, pharmacy, dentistry, food science, engineering, Arabic and education. It is the oldest university in the Kingdom, founded in 1957, and many ministers and executives studied here.
+## Admission in short
+Saudi students enter with school marks and the national tests. International students use the [scholarship route](@king-saud-university-scholarship) with SAT 1010. Science and health are mainly in English after a first common year. Humanities are in Arabic.
+?? Is King Saud University better than King Abdulaziz University?
+KSU leads in all three world tables. KAU is close in several subjects and has the sea.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+S: ShanghaiRanking | https://www.shanghairanking.com
+=== king-abdulaziz-university-ranking | king abdulaziz university ranking | 720 | 📊
+T: King Abdulaziz University ranking for 2027
+D: KAU's position in QS, THE and ShanghaiRanking 2027, its strengths and what the numbers mean for students.
+M: uni=king-abdulaziz-university city=jeddah
+A: King Abdulaziz University in Jeddah is 200th in QS World 2027 and in the 401–450 band in THE World 2027. In the QS Arab Region it is eighth, and in ShanghaiRanking 2026 it is in the 501–600 band.
+[[uni s=king-abdulaziz-university]]
+## Why the tables differ so much
+QS rewards reputation, and KAU is very well known. THE changed how it counts citations in recent years, and universities with many part-time foreign researchers moved down. Neither number tells you about your own classroom.
+## What KAU does well
+Marine science (it has the Red Sea on its doorstep), medicine, engineering, economics, and distance learning for Arabic speakers. With more than 100,000 students, it offers almost every subject.
+## For international students
+Graduate places with a [scholarship](@king-abdulaziz-university-scholarship) are the main door. Expect a large organisation: keep copies of everything and make friends in the student office.
+?? Is KAU in the top 200?
+Yes, exactly 200th in QS World 2027.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+=== kfupm-ranking | kfupm ranking | 880 | ⚡
+T: KFUPM ranking 2027: 63rd in the world in QS
+D: King Fahd University's rise in QS and THE, its best subjects, and what the rank is worth to engineers.
+M: uni=king-fahd-university-of-petroleum-and-minerals city=khobar-dammam sub=engineering
+A: King Fahd University of Petroleum and Minerals (KFUPM) is 63rd in QS World 2027, first in Saudi Arabia, first in the Arab region and the best result of any Gulf university. In THE World 2027 it is 176th, also first in the country.
+[[uni s=king-fahd-university-of-petroleum-and-minerals]]
+## Subject strength
+Petroleum engineering is its home ground, where it is ranked among the world's best. Chemical, mechanical and electrical engineering, geosciences, computing and business follow. The university has added AI, design and other new majors in the last few years.
+## Why it climbed
+A clear focus on science, strong links with Aramco, new research centres and more international students and staff. Women were admitted to bachelor's degrees from 2021, which widened the talent pool.
+## What graduates get
+Employers in energy recruit on campus. The chief executive of Aramco and the head of stc both studied here.
+## The price of excellence
+The work is heavy and maths is everywhere. Students call the first year the hardest. If you like that kind of challenge, look at [KFUPM admission](@kfupm-admission).
+?? Is KFUPM better than KAUST?
+They do different jobs. KFUPM teaches bachelor's students and is broader in engineering. KAUST is only for graduates and leads in research intensity.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+=== kfupm-admission | kfupm admission | 880 | 📝
+T: KFUPM admission for international students: SAT 1350
+D: How to enter KFUPM from abroad: the SAT track, the university's maths test, dates in February and the benefits you receive.
+M: uni=king-fahd-university-of-petroleum-and-minerals city=khobar-dammam sub=engineering
+A: International students apply to KFUPM through the SAT track. You need a science-focused school certificate from this year or last, an SAT score of at least 1350 sent directly to KFUPM, and a pass in the university's own maths test. For 2027, registration on the SAT track runs from 1 to 11 February.
+## The steps
+1. Take the SAT by December and send it to KFUPM through the College Board.
+2. Register in the short window in February.
+3. Sit the KFUPM maths assessment. The syllabus is on the website.
+4. Send a statement of purpose and the recommendation form.
+5. Attend an interview if you are invited.
+## Benefits
+Admitted international undergraduates don't pay tuition and receive a stipend and housing. With more than 87 nationalities on campus, you won't be the only newcomer.
+## A special door
+Winners at ISEF, the world science fair, can be offered a guaranteed place and full scholarship, with free choice of major.
+## Graduate study
+For a master's you need TOEFL 70, IELTS 6.0 or Duolingo 105, and higher scores for a PhD.
+?? Is 1350 enough to get into KFUPM?
+It is the minimum to apply. Successful applicants are often above 1450, with a very strong maths score.
+S: KFUPM SAT track | https://admissions.kfupm.edu.sa/en/important-dates/track-detail/sat-track
+S: Apply as an international student at KFUPM | https://www.kfupm.edu.sa/study/international-students/apply-as-an-international-student
+=== kfupm-acceptance-rate | kfupm acceptance rate | 320 | 🎯
+T: KFUPM acceptance rate: about 4% and how to be in it
+D: How selective KFUPM is, what top applicants score and how to prepare for the maths assessment and interview.
+M: uni=king-fahd-university-of-petroleum-and-minerals city=khobar-dammam sub=engineering
+A: KFUPM's acceptance rate was reported as about 4% in 2023, which makes it one of the most selective universities in the Middle East. Saudi applicants compete with school marks and national tests, and international applicants with the SAT and KFUPM's maths test.
+## What strong applicants look like
+- Among the best in their school in maths and physics
+- SAT 1450 or higher
+- One serious project or olympiad
+- A statement that names a real engineering problem
+## The maths assessment
+Expect algebra, functions, trigonometry, geometry and some pre-calculus, at a pace that leaves no time to look things up. Practise without a calculator. Do three timed papers a week for two months.
+## In the interview
+They want to see that you understand what you are choosing. Learn what your major does in the second and third year, and prepare a question about it.
+## Have a second plan
+Good alternatives are [KAUST for a later master's](@kaust-fellowship), Khalifa University in Abu Dhabi, Prince Mohammad Bin Fahd University nearby and Qatar's engineering programmes.
+?? Is KFUPM free for international students?
+Tuition is waived for admitted international undergraduates.
+S: KFUPM fees and scholarships | https://www.kfupm.edu.sa/study/international-students/fees-and-scholarships
+S: Wikipedia: KFUPM | https://en.wikipedia.org/wiki/King_Fahd_University_of_Petroleum_and_Minerals
+=== islamic-university-of-madinah | islamic university of madinah admission | 880 | 🕌
+T: Islamic University of Madinah: admission and scholarship
+D: How to apply to the Islamic University of Madinah: age, documents, Arabic programme, benefits and what student life is like.
+M: uni=islamic-university-of-madinah city=madinah topic=scholarship sub=humanities
+A: The Islamic University of Madinah takes Muslim men aged 17 to 25 from more than 180 countries for bachelor's degrees. Tuition is free, and students receive a monthly stipend, housing, medical care, tickets and an arrival allowance. Students who don't know Arabic start in the Arabic language institute.
+[[uni s=islamic-university-of-madinah]]
+## Conditions
+- Muslim, of good conduct, in good health
+- 17 to 25 years old for a bachelor's
+- Secondary certificate, usually no more than five years old
+- Not dismissed from another university
+- Recommendation from an Islamic organisation or two known scholars
+- Memorising the whole Quran is required for the Quran college
+## What you can study
+Sharia, Hadith, Quran, Da'wah, Arabic, and newer colleges of engineering, computing and science.
+## How to apply
+Create an account on the university's admission page, upload clear scans and wait. The answer may take a year or more. You can update your file, so add new certificates and Arabic progress.
+## Life in Madinah
+Students live on campus, and buses go to the Prophet's Mosque. The city is calm and generous. The programme is serious: attendance is checked, and Arabic is used all day.
+?? Can women study at the Islamic University of Madinah?
+Bachelor's scholarships are for men. Women can look at Taibah University in Madinah and Princess Nourah in Riyadh.
+S: Islamic University of Madinah | https://www.iu.edu.sa
+=== princess-nourah-university-scholarship | princess nourah university scholarship | 260 | 👩‍🎓
+T: Princess Nourah University scholarship for women
+D: PNU's scholarship for non-Saudi women: stipend of SAR 850 to 1,000, housing, subjects and what campus life is like.
+M: uni=princess-nourah-bint-abdulrahman-university city=riyadh topic=scholarship
+A: Princess Nourah University (PNU) in Riyadh, the largest women's university in the world, gives scholarships to women from other countries. They include free tuition, housing and a stipend of about SAR 850 a month in humanities and SAR 1,000 in science.
+[[uni s=princess-nourah-bint-abdulrahman-university]]
+## The campus
+It is a city of its own, with an automatic metro, a teaching hospital, a library, pools, gyms and gardens. Everyone on campus is a woman, so many students feel at ease there from the first day.
+## What to study
+Health sciences, computing, business, design, languages, education and social work. Some health and computing courses are in English. Others need Arabic, and there is an institute where you can learn it.
+## Applying from abroad
+Use the Study in Saudi platform. You need school or degree certificates, a medical report, recommendations and to meet the age limit. Ask about the current rule on travelling and guardianship, because rules for women have changed a lot in recent years.
+## For parents
+Housing is on campus with staff day and night, and the university arranges transport and trips.
+?? Is PNU only for Saudi women?
+No. Women from many countries study there, with a scholarship or as residents.
+S: Princess Nourah University | https://www.pnu.edu.sa
+=== saudi-electronic-university | saudi electronic university | 8100 | 💻
+T: Saudi Electronic University: who can join and how it works
+D: Blended degrees at SEU for residents of Saudi Arabia: subjects, the 5% quota for non-Saudis, English year and fees.
+M: uni=saudi-electronic-university city=riyadh
+A: Saudi Electronic University (SEU) is a public university that mixes online classes with days on campus. Non-Saudis with legal residency can study there, within a quota of about 5%. It teaches health sciences, computing, business and theoretical sciences, with a first common year of English.
+[[uni s=saudi-electronic-university]]
+## How a week works
+About a quarter of your classes are in person at a branch, and the rest are live online. Branches are in many cities, from Riyadh and Jeddah to Abha, Madinah and Jazan. It suits people who work, parents and students far from big universities.
+## Who can't join
+If you live outside Saudi Arabia, SEU isn't a distance university for you. You need an Iqama and must come for classes and exams.
+## Before you apply
+1. Check that your Iqama is valid for the whole term.
+2. Prepare for English: the first year is demanding.
+3. Ask your employer about exam days.
+4. Check that your profession accepts a blended degree, above all in health.
+## Alternatives
+[Universities in Riyadh](@universities-in-riyadh) with evening programmes, or the Arab Open University, which works in several Gulf countries.
+?? Is SEU's degree recognised?
+It is a public Saudi university, so its degrees are recognised in the Kingdom. Other countries may ask about the online part.
+S: Saudi Electronic University | https://seu.edu.sa
+=== saudi-student-visa | saudi arabia student visa | 390 | 🛂
+T: Saudi student visa: documents, steps and time
+D: How to get an education visa for Saudi Arabia, what your university does, medical tests, Iqama and rules on work and family.
+M: topic=visa
+A: Your Saudi university starts your student visa. After the Ministry of Education approves your place, you get a visa number, collect the education visa at a Saudi mission or visa centre, and then your residence card, the Iqama, after you arrive.
+## Papers
+- Passport valid for at least six months
+- Admission letter and visa authorisation number
+- Medical report on the official form
+- Police clearance certificate
+- Attested certificates
+- Photos with a white background
+## Time
+Plan two to four months after you are accepted. Public universities send visa numbers in groups, often in summer, so there may be weeks with no news.
+## After you arrive
+Within 90 days you do a medical test, give fingerprints and receive your Iqama. Download the Absher and Tawakkalna apps, because they hold your ID, permits and appointments.
+## Work and family
+New long-term student visas have been reported to allow part-time work and family visits under conditions. Check the text of your own visa and ask the university in writing before you act.
+## Leaving for holidays
+You may need an exit and re-entry visa. Ask for it at least two weeks before you fly.
+?? Can I study in Saudi Arabia on a visit visa?
+Short language courses may be possible. A degree needs an education visa.
+S: Saudi Ministry of Foreign Affairs visa platform | https://visa.mofa.gov.sa
+S: Study in Saudi | https://studyinsaudi.moe.gov.sa
+=== saudi-premium-residency | saudi arabia premium residency | 6600 | 🪪
+T: Saudi Premium Residency: seven types, costs and graduates
+D: What Saudi Premium Residency costs, which type fits talented graduates, and how it differs from a normal Iqama.
+M: topic=after
+A: Saudi Premium Residency lets you live in the Kingdom without a sponsor. Five of its products, such as Special Talent, Gifted, Investor, Entrepreneur and Real Estate Owner, cost a one-time SAR 4,000. The limited type costs SAR 100,000 a year, and the unlimited one SAR 800,000.
+## What you gain
+- No employer as sponsor, and freedom to change jobs
+- Residence for your family
+- Exemption from monthly fees on dependants and foreign workers
+- Right to own property in allowed areas
+- Easier travel in and out
+## For graduates and researchers
+**Special Talent** is for researchers, health specialists and senior managers with a job offer and a minimum salary. **Gifted** is for people with awards in culture or sport. New graduates rarely qualify straight away. It is a goal for five to ten years after your degree.
+## Is it worth the paid version?
+Most employees don't need it. A normal Iqama through work costs you nothing. The paid types make sense for investors or families with several businesses.
+## Build towards it
+Publish, win awards, earn a professional title and keep salary letters. These become your proof.
+?? Does Premium Residency lead to citizenship?
+No. It is a residence status. Citizenship is a separate and rare decision.
+S: Saudi Premium Residency Center | https://www.pr.gov.sa
+=== qiyas-test | qiyas test | 210 | ✏️
+T: Qiyas tests explained: Qudurat (GAT), Tahsili and STEP
+D: What each Qiyas exam measures, how much it costs, who must take it and how non-Saudi students can prepare.
+M: topic=tests
+A: "Qiyas" is the common name for Saudi Arabia's national tests. **Qudurat (GAT)** tests reasoning in language and maths, **Tahsili** tests school science subjects, and **STEP** tests English. The GAT costs SAR 100 to 150. Saudi universities combine these scores with your school average.
+## Who needs them
+- Students who finish school inside Saudi Arabia, including residents of other nationalities, for most public and many private universities
+- Students from abroad usually use the SAT, IELTS or their national exam instead
+## How the score is used
+Each university publishes a weight, for example 30% school, 30% GAT and 40% Tahsili for science subjects. A small gain in the heaviest part can move you more than months of extra work in another.
+## Prepare for GAT
+1. Take one free sample to learn the format.
+2. Practise mental maths daily. Calculators aren't allowed.
+3. Learn word relationships and reading in the language of your test.
+4. Take it early and repeat it. The best score within the validity counts.
+## English
+STEP is accepted by Saudi universities at a lower price than IELTS. [STEP guide](@step-exam-saudi).
+?? Can I take the Qudurat test in English?
+Yes, the GAT has an English version for students of international schools.
+S: Education and Training Evaluation Commission | https://etec.gov.sa
+=== step-exam-saudi | step exam saudi arabia | 210 | 🗣️
+T: STEP exam in Saudi Arabia: fee, score and preparation
+D: The Standardized Test of English Proficiency: price, sections, how scores compare with IELTS and who accepts it.
+M: topic=tests
+A: STEP is Saudi Arabia's own English test, run by the national evaluation commission. It costs SAR 150 inside the Kingdom and about SAR 200 abroad. The score runs from 0 to 100, and many universities and employers in Saudi Arabia accept it instead of IELTS or TOEFL.
+## What is in it
+Reading, sentence structure, listening and a short part on writing analysis. All questions are multiple choice, with no speaking and no essay. That makes it friendlier for people who read better than they speak.
+## Is my score good?
+As a rough guide, about 67 is often compared with IELTS 5.0, around 83 with IELTS 6.0 and the 90s with 6.5 and more. Each university publishes its own table, so use theirs.
+## Prepare in a month
+- Week 1: grammar in context, tenses and linking words
+- Week 2: reading, 70% of your time, with a timer
+- Week 3: listening every day, without subtitles
+- Week 4: two full mock tests and rest
+## When to choose IELTS instead
+If you may apply outside Saudi Arabia, take IELTS or TOEFL. STEP isn't known abroad.
+?? How long is a STEP score valid?
+Usually three years. Check the date that your university accepts.
+S: Education and Training Evaluation Commission | https://etec.gov.sa
+=== mba-in-saudi-arabia | mba in saudi arabia | 480 | 📈
+T: MBA in Saudi Arabia: schools, cost and who hires
+D: MBA options at KFUPM, Alfaisal, Prince Sultan, King Saud and MBSC, with AACSB accreditation and study while working.
+M: sub=business topic=postgrad
+A: The best-known MBAs in Saudi Arabia are at KFUPM, King Saud University, King Abdulaziz University, Alfaisal University, Prince Sultan University and Prince Mohammed Bin Salman College (MBSC). Most run in the evening or at weekends for people who work, and several schools hold AACSB accreditation.
+[[unis c=SA level=mba n=16 cap=Universities_with_an_MBA_in_Saudi_Arabia]]
+## Which school for which goal
+- **Energy and industry:** KFUPM in Dhahran
+- **Start-ups and family business:** MBSC, near Jeddah, created with Babson College
+- **Riyadh head offices:** Alfaisal, Prince Sultan, King Saud
+- **Government:** King Saud and King Abdulaziz
+## Entry
+A bachelor's, a few years of work, English scores, and GMAT or the Saudi GAT for graduates at some schools.
+## Is it a good time?
+Regional companies have moved their head offices to Riyadh, and Saudi firms need managers who know finance, projects and tourism. HR managers average SAR 12,526 a month and project managers SAR 18,022 in jobseeker data. An MBA helps you reach these roles if you already have experience.
+?? Can expats do an MBA in Saudi Arabia?
+Yes, private universities admit residents of all nationalities. Check visa and timetable with your employer.
+S: Naukrigulf salaries in Saudi Arabia | https://www.naukrigulf.com/salaries
+=== cost-of-living-in-saudi-arabia | cost of living in saudi arabia | 2400 | 💰
+T: Cost of living in Saudi Arabia for students and workers
+D: Monthly rent, food and transport in Riyadh, Jeddah and Khobar, with a sample student budget in riyals.
+M: topic=cost
+A: A student in Saudi Arabia needs about SAR 2,000 to 4,500 a month without tuition. A shared room costs from SAR 970 in Jeddah and SAR 1,080 in Riyadh. Scholarship students in university housing can live on SAR 1,000 to 1,500.
+[[cost c=SA cap=Saudi_cities_side_by_side]]
+## A simple student budget
+- Room in a shared flat: SAR 1,300
+- Food, mostly cooked: SAR 900
+- Transport: SAR 150 to 250
+- Phone and internet: SAR 100
+- Everything else: SAR 400
+**About SAR 2,900 a month**
+## Cheap and expensive
+Fuel, electricity, dates, bread and chicken are cheap. Imported food, international schools and furnished flats near offices are not. VAT is 15%, three times the rate in the UAE, so check whether prices include it.
+## Riyadh is getting dearer
+Rents in the capital have risen quickly as companies moved in. The government has introduced limits on increases, but the first contract is still your chance to negotiate. Living two metro stops further out can save SAR 800 a month.
+?? Is Saudi Arabia cheaper than the UAE?
+For rent, usually. For daily shopping, less so because of VAT.
+S: Numbeo: Riyadh | https://www.numbeo.com/cost-of-living/in/Riyadh
+S: Numbeo: Jeddah | https://www.numbeo.com/cost-of-living/in/Jeddah-Jiddah
+=== cost-of-living-in-riyadh | cost of living in riyadh | 1000 | 🏢
+T: Cost of living in Riyadh: rent, metro and a student month
+D: What a month in Riyadh costs, which areas are cheaper, metro prices and how to find a room near your university.
+M: city=riyadh topic=cost
+A: In Riyadh a shared room costs about SAR 1,080 to 2,600 a month and a studio SAR 2,500 to 5,500. A monthly public transport pass is about SAR 140. Without tuition, plan SAR 3,000 to 5,000 a month if you rent privately.
+[[cost city=riyadh,jeddah,khobar-dammam]]
+## Areas to look at
+- **Near King Saud and Imam universities:** Al Nakheel, Al Malqa and Al Sahafah are modern and pricey
+- **Along the metro:** Al Olaya is central. Older areas around Al Batha and Al Malaz are cheaper
+- **East Riyadh:** Al Rawdah and Al Hamra have family homes and lower rents
+## The metro changed the sum
+Since the metro opened in December 2024, you no longer need a car or a daily taxi to reach many campuses. Choose the station first and the flat second.
+## Paying rent
+Contracts go through the Ejar platform. Rent is often paid once or twice a year, though monthly payment through Ejar is spreading. Never pay outside the platform.
+## Save on food
+Bukhari and Yemeni rice places feed two people for the price of one mall lunch. Buy vegetables at Utaiqah market.
+?? Is SAR 5,000 enough to live in Riyadh?
+For a single person who shares a flat, yes, with something left over.
+S: Numbeo: Riyadh | https://www.numbeo.com/cost-of-living/in/Riyadh
+=== average-salary-in-saudi-arabia | average salary in saudi arabia | 2900 | 💼
+T: Average salary in Saudi Arabia by job in 2026
+D: What engineers, nurses, teachers and managers earn in Saudi Arabia, the average for Saudis and how to read a package.
+M: topic=work
+A: Saudis in the private sector earned SAR 9,331 a month on average in the first quarter of 2026. For expats it varies by job: jobseeker data shows about SAR 4,616 for accountants, SAR 7,699 for civil engineers and SAR 18,022 for project managers. There is no income tax on salaries.
+[[pay c=SA n=17]]
+## Read a Saudi package
+- **Basic salary** decides your end-of-service payment
+- **Housing** is often 25% of basic, sometimes a flat
+- **Transport** is often 10%
+- **Family fees:** who pays the government fee for each dependant?
+- **Flights and school fees** for families
+Two offers of SAR 10,000 can differ by a third in real value.
+## Where the demand is
+Construction, tourism, health, technology and sport around the giant projects. Naukrigulf listed about 1,400 openings for civil engineers and about 1,000 each for accountants and mechanical engineers in December 2026.
+## Saudization
+Some jobs are reserved for citizens, and companies must keep a share of Saudi staff. Check that your role is open to your nationality before you resign from anything.
+?? Is SAR 10,000 a good salary in Saudi Arabia?
+Yes for a single person. For a family with school fees in Riyadh it needs care.
+S: National Labor Observatory | https://nlo.gov.sa
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+=== nurse-salary-in-saudi-arabia | nurse salary in saudi arabia | 1900 | 🩺
+T: Nurse salary in Saudi Arabia: pay, housing and contract
+D: What nurses earn in Saudi Arabia, benefits in government hospitals, licensing with SCFHS and what to check in a contract.
+M: sub=health topic=work
+A: Staff nurses in Saudi Arabia report about SAR 5,629 a month on average. Government and military hospitals pay more to nurses with Western training or long experience, and most add free housing, transport, flights and health care, so much of the salary can be saved.
+[[pay r=staff-nurse,pharmacist cap=Nurses_and_pharmacists_in_six_countries]]
+## Get licensed
+1. Verify your documents through the official verification partner.
+2. Register with the **Saudi Commission for Health Specialties** (SCFHS) on Mumaris Plus.
+3. Pass the exam for nurses.
+4. Receive your classification: specialist or technician. A bachelor's gives you the higher one.
+## Check the contract
+- Nurse to patient ratio
+- Hours a week, and pay for overtime
+- Single or shared room, and distance to the hospital
+- Leave: 30, 45 or 54 days
+- Who pays if you resign in the first year
+## Life
+Nurses live in compounds or hospital housing with colleagues from many countries. Weekends include trips to the desert, the sea or Bahrain. The work is demanding, and the friendships last.
+?? Do nurses pay tax in Saudi Arabia?
+No income tax there. Your home country may have its own rules.
+S: Saudi Commission for Health Specialties | https://scfhs.org.sa
+S: Naukrigulf nurse salaries | https://www.naukrigulf.com/salaries
+=== doctor-salary-in-saudi-arabia | doctor salary in saudi arabia | 1000 | 🥼
+T: Doctor salary in Saudi Arabia and how to qualify
+D: Reported doctor pay in Saudi Arabia, the difference between private and government contracts and the SCFHS steps.
+M: sub=medicine topic=work
+A: Doctors in Saudi Arabia report about SAR 13,063 a month on average, and SAR 6,977 in the first year, from 157 salaries on Naukrigulf. Consultants earn several times more. Government hospitals add housing, long leave and flights for the family.
+## Your title decides your pay
+SCFHS classifies you as **resident**, **registrar** or **consultant**, based on your degrees and years after them. Two doctors in the same room can earn SAR 12,000 and SAR 45,000 because of that line.
+## The steps
+1. Document verification
+2. Classification on Mumaris Plus
+3. The licensing exam for your speciality
+4. Registration with your hospital's name
+Begin six months before you want to start.
+## Private or government?
+**Private:** faster hiring, targets, a share of income. **Government:** fixed pay, teaching, better benefits, slower paperwork. **Military and research hospitals:** the highest standards and the hardest selection.
+## New graduates
+Foreign graduates of Saudi colleges must do an internship and pass the exam. Residency seats are mainly for citizens, so plan your speciality training abroad. [Studying medicine in the Kingdom](@medical-universities-in-saudi-arabia).
+?? Can Indian or Pakistani MBBS doctors work in Saudi Arabia?
+Yes, with experience and classification. General practitioners usually need at least two years.
+S: Saudi Commission for Health Specialties | https://scfhs.org.sa
+S: Naukrigulf doctor salaries | https://www.naukrigulf.com/salaries
+=== engineer-salary-in-saudi-arabia | engineer salary in saudi arabia | 720 | 🏗️
+T: Engineer salary in Saudi Arabia: branches and giga-projects
+D: Pay for civil, mechanical, electrical and software engineers in Saudi Arabia and how to register with the council.
+M: sub=engineering topic=work
+A: Engineers in Saudi Arabia report averages of SAR 7,699 a month (civil), SAR 8,107 (mechanical), SAR 8,418 (electrical) and SAR 8,213 (software). First-year pay is about SAR 6,400 to 6,950 in the core branches, higher than in most Gulf countries.
+[[pay c=SA r=civil-engineer,mechanical-engineer,electrical-engineer,software-engineer,network-engineer,architect,project-manager cap=Engineering_and_project_pay_in_Saudi_Arabia]]
+## Registration is a must
+To work with an engineering title you register with the **Saudi Council of Engineers**. You need a verified degree, and for the professional grades, experience and an exam. If your visa says "engineer", the council checks you before your Iqama is renewed.
+## Where the work is
+Riyadh's metro extensions, Diriyah, Qiddiya, the Red Sea resorts, NEOM, new stadiums for the 2034 World Cup, solar parks and factories. Site jobs can be remote, with camps, long shifts and free food, which is good for saving.
+## Start here as a student
+KFUPM, Prince Mohammad Bin Fahd University and Alfaisal place students in industry. [Universities in the Eastern Province](@universities-in-dammam).
+?? Do engineers get accommodation in Saudi Arabia?
+On remote projects, yes. In cities you usually get an allowance.
+S: Saudi Council of Engineers | https://www.saudieng.sa
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+=== teacher-salary-in-saudi-arabia | teacher salary in saudi arabia | 590 | 🍎
+T: Teacher salary in Saudi Arabia: schools and universities
+D: What teachers earn in Saudi Arabia by school type, benefits for families and what schools ask for.
+M: sub=education topic=work
+A: Teachers in Saudi Arabia report about SAR 5,217 a month on average, with SAR 4,835 in the first year. British and American international schools pay far more to licensed teachers and add housing, flights and free places for children.
+[[pay r=teacher cap=Teacher_pay_in_six_countries]]
+## Three kinds of employer
+- **Community and private schools:** modest pay, quick hiring
+- **Premium international schools:** SAR 10,000 to 20,000 with a full package, for teachers with a licence and experience
+- **Universities:** English language centres hire people with a CELTA and a master's
+## What they ask for
+A bachelor's in your subject, a teaching qualification, two years of experience for the better schools, attested papers and a clean police record. Native-level English isn't a passport: a good demo lesson is.
+## A normal day
+School begins early and ends in the afternoon. Many schools teach girls and boys separately from the primary years on. Class sizes and resources vary a lot, so ask to talk to a current teacher.
+## Tip on timing
+Contracts start in August. The good schools finish hiring by April.
+?? Can teachers bring their family to Saudi Arabia?
+With a suitable contract, yes. Ask who pays the yearly fee for dependants.
+S: Naukrigulf teacher salaries | https://www.naukrigulf.com/salaries
+=== neom-jobs | neom jobs | 1600 | 🌅
+T: NEOM jobs: what is real, who gets hired and how to apply
+D: How to find real jobs at NEOM and its contractors, which skills are needed and how to spot fake offers.
+M: topic=work
+A: NEOM hires through its own careers website, while most of the people who work there are employed by contractors and consultants. Engineers, project controllers, health and safety staff, hotel people and planners are the main groups. NEOM never asks applicants for money.
+## Where to apply
+1. NEOM's official careers page
+2. Big contractors and consultants with NEOM contracts, such as engineering and construction groups
+3. Hotel operators for Sindalah and other resorts
+4. LinkedIn, only from verified company pages
+## Know the situation
+The project has been reviewed and re-planned several times, and some parts were slowed or reduced. Ask in the interview: which part of the project, who pays my salary, how long is the contract, and what happens if the phase stops?
+## Life on site
+Staff live in communities with rooms, restaurants, gyms and buses near Sharma in the north-west. Shifts are long, and trips home are planned. It is beautiful and remote.
+## For new graduates
+NEOM has run programmes with Saudi universities, mainly for citizens. Expats usually need five or more years. Build that experience in Riyadh, Dubai or at home first.
+## Fake offers
+Gmail addresses, a "visa fee", offers without an interview, bad stamps. Delete them.
+?? Can freshers get a job at NEOM?
+Rarely for expats. Saudi graduates have better chances through training programmes.
+S: NEOM careers | https://www.neom.com/en-us/careers
+=== is-saudi-arabia-safe-for-women | is saudi arabia safe for women | 880 | 👩
+T: Is Saudi Arabia safe for women students right now?
+D: Travel advice for Saudi Arabia, plus dress, driving, housing and rights for women who study there, for students and parents.
+M: topic=safety aud=parent
+A: Two different answers. Everyday street crime is low, and many women students say they feel comfortable in cities and on campus. But the regional conflict has reached Saudi Arabia: in December 2026 the UK advises against all but essential travel there. Read your own government's advice before you plan anything.
+## The security situation
+UK advice, updated on 15 December 2026, says Houthi missiles and drones have hit several places in the Kingdom since July, with a higher threat across the country, including Riyadh, Jeddah and Dammam. Riyadh's main airport was struck in October and people were killed. This matters more than any crime index. If you already study there, register with your embassy and know your university's shelter plan.
+## What to wear
+The abaya isn't required by law for visitors. Modest, loose clothes that cover shoulders and knees are expected. A headscarf isn't required, except in mosques.
+## On campus
+Women's universities and separate campuses are common, and rules on visitors are strict. KAUST and private universities feel more mixed. Ask to see the housing rules before you choose.
+## Your rights
+Women can drive, rent, work and study. Harassment is a crime with prison and fines. Call 911 in Riyadh, Makkah and the Eastern Province, and tell your university's international office and your embassy.
+## For parents
+Ask the university four things: where students shelter, how you will be contacted, whether courses continue online, and what fees you get back if your daughter has to leave.
+?? Can a woman study alone in Saudi Arabia?
+Legally, yes. Whether to travel now depends on your government's advice and your insurance, which may not cover you if you go against it.
+S: UK travel advice: Saudi Arabia | https://www.gov.uk/foreign-travel-advice/saudi-arabia
+S: US travel advisories | https://travel.state.gov/en/international-travel/travel-advisories.html
+=== is-riyadh-safe | is riyadh safe | 1900 | 🛡️
+T: Is Riyadh safe? Travel advice and daily life in 2026
+D: What official travel advice says about Riyadh in December 2026, and what is safe or risky in daily life for students and families.
+M: city=riyadh topic=safety aud=parent
+A: Right now the honest answer is: check before you go. In December 2026 the UK advises against all but essential travel to Riyadh and the rest of Saudi Arabia, because of missile and drone attacks since July. King Khalid International Airport was hit on 10 October. Everyday crime, on the other hand, is low.
+## If you are planning to study there
+- Follow your own government's travel advice, and look at the date on it
+- Ask your insurer in writing if you are covered
+- Ask the university if you can start online or move your place to the next term
+- Don't pay fees that you can't get back
+## If you are already in Riyadh
+- Register with your embassy and turn on official alerts
+- Know the nearest shelter or inner room without windows
+- Keep your passport, some cash, medicine and a charged battery ready
+- Have two ways out. UK advice mentions leaving by land to a neighbouring country and flying from there
+## Daily life
+Violent street crime and pickpocketing are rare, and families are out late. In normal times the bigger risks are fast traffic, heat above 43°C in summer and dust storms. Alcohol, drugs and insulting posts online bring serious punishment, and so can filming attacks or military sites.
+?? Should I wait or choose another country?
+Many students keep their place and wait for the advice to change, or choose a university elsewhere first. Compare [all six countries](/countries) and talk it over with your family.
+S: UK travel advice: Saudi Arabia | https://www.gov.uk/foreign-travel-advice/saudi-arabia
+S: Numbeo: Riyadh crime index | https://www.numbeo.com/crime/in/Riyadh
+=== living-in-riyadh | living in riyadh | 1300 | 🌆
+T: Living in Riyadh: a student's guide to the capital
+D: Areas, weekends, food, weather and making friends in Riyadh, with places to go and an honest view of the hard parts.
+M: city=riyadh topic=life
+A: Living in Riyadh means big distances, late evenings and a city that changes every month. For students, the metro, cheap food and hundreds of cafés make daily life easy. The first weeks can feel lonely, because social life happens in homes and groups, so join something early.
+## Places to start
+[[places city=riyadh n=6]]
+## A good weekend
+The weekend is Friday and Saturday. Friday morning is silent. After the prayer, families fill restaurants and parks. Go to the Edge of the World with a group, walk in Diriyah at sunset, or watch football.
+## Weather
+Winter is lovely, with days around 20°C and cold nights. Bring a coat. Summer is an oven, and people live between air-conditioned rooms.
+## Making friends
+Join a sports club, a hiking group, a language exchange or a volunteering team. Learn fifty words of Arabic. People are proud of their city, and they will take you around.
+## What is hard
+Little greenery, long drives, and rents that keep rising. See [the cost of living in Riyadh](@cost-of-living-in-riyadh).
+?? Is Riyadh fun for young people?
+Much more than its reputation: concerts, padel, cinema, desert trips and food from everywhere. No bars or clubs.
+S: Visit Saudi: Riyadh | https://www.visitsaudi.com/en/riyadh

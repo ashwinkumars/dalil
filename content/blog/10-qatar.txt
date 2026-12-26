@@ -1,0 +1,503 @@
+# qatar | Qatar | 🇶🇦 | Education City, Qatar University, scholarships and life in Doha.
+M: c=QA topic=unis city=doha
+=== universities-in-qatar | universities in qatar | 9900 | 🇶🇦
+T: Universities in Qatar: the complete list with fees
+D: Every university in Qatar, from Qatar University to Georgetown and Weill Cornell in Education City, with fees, entry and aid.
+M: pillar
+A: Qatar has 23 degree-awarding universities on Dalil. Qatar University is the large national one. Hamad Bin Khalifa University leads in research. Education City brings campuses of Georgetown, Northwestern, Carnegie Mellon, Cornell's medical college and Virginia Commonwealth to one place in Doha.
+[[unis c=QA n=24]]
+## Three groups
+- **Public:** Qatar University, UDST and the Community College. Lower fees, and scholarships for some international students.
+- **Education City:** American degrees at American prices, about QAR 254,000 to 272,000 a year, with large loans and grants from Qatar Foundation.
+- **Private and branch campuses:** Oryx, Lusail, City University, Barzan and others, mostly for residents.
+## Which is realistic for you?
+- **Excellent grades, need money:** Qatar University scholarship or Education City with aid
+- **Resident in Qatar with good grades:** Qatar University or UDST
+- **Graduate student:** HBKU or the Doha Institute, both with strong funding
+- **Working in Doha:** Oryx, HEC Paris, evening courses
+## One change to know
+Texas A&M is closing its Qatar campus by 31 August 2028. Its engineering programmes are no longer an option for new students. [What it means](@texas-am-qatar-closing).
+?? Is university free in Qatar?
+For Qataris, public study is supported. International students pay, unless they win a scholarship.
+S: Qatar Foundation | https://www.qf.org.qa
+S: Qatar University | https://www.qu.edu.qa
+R: best-universities-in-qatar, education-city-qatar, qatar-scholarship
+=== best-universities-in-qatar | best universities in qatar | 880 | 🥇
+T: Best universities in Qatar for 2027
+D: Qatar University and HBKU in the 2027 rankings, how Education City campuses compare and which is best by subject.
+A: Qatar University is 109th in QS World 2027, and Hamad Bin Khalifa University (HBKU) is 126th in THE World 2027, the best THE position of any Gulf university. The American campuses in Education City share the ranks of their famous home universities.
+[[rank c=QA n=8]]
+## Best by subject
+- **Medicine:** Weill Cornell and Qatar University
+- **International relations:** Georgetown
+- **Journalism and media:** Northwestern
+- **Computer science and business:** Carnegie Mellon
+- **Art and design:** VCUarts
+- **Engineering:** Qatar University
+- **Law, Islamic studies, public policy at master's level:** HBKU and the Doha Institute
+- **Practical, applied degrees:** UDST
+## Small country, big advantage
+Classes in Education City are tiny, and students of one university can take courses at others. You can study journalism at Northwestern and add a history course at Georgetown, all within a tram ride.
+?? Is Qatar University better than HBKU?
+For bachelor's degrees, choose Qatar University, because HBKU is mainly for graduates. In rankings they lead different tables.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+S: THE World University Rankings 2027 | https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking
+=== education-city-qatar | education city qatar | 2900 | 🏛️
+T: Education City Qatar: universities, cost and campus life
+D: What Education City in Doha is, who studies there, how aid works, and what to see even if you are only visiting.
+A: Education City is a campus of about 12 square kilometres in Doha, built by Qatar Foundation. Six American universities, HEC Paris and Hamad Bin Khalifa University share it, together with a library, museum, stadium, golf course and free tram.
+## Who teaches what
+[[unis only=georgetown-university-in-qatar,northwestern-university-in-qatar,carnegie-mellon-university-in-qatar,weill-cornell-medicine-qatar,vcuarts-qatar,texas-a-m-university-at-qatar,hamad-bin-khalifa-university,hec-paris-in-qatar cap=The_campuses]]
+## Paying for it
+The price looks frightening, yet most students don't pay it in full. Qatar Foundation gives need-based support, often as an interest-free loan. If you work in Qatar after graduating, a part of the loan can be forgiven each year. Merit scholarships exist at several universities. Ask each one for its rules.
+## A day there
+Classes in the morning, lunch at the student centre, then the National Library, with a million books under one white roof. In the evening there is football, theatre, a robotics team or a debate. Students from eighty countries live in the halls.
+## How to get in
+Each university has its own admission, mostly through the Common App. SAT is optional or required according to the year. Apply by November for early decisions or January for regular ones.
+## Visiting
+Anyone can take the free tram, see the library and the Minaretein mosque, and book a tour. It makes a great first trip for a school student.
+?? Can I study in Education City without being Qatari?
+Yes. Admission is open to all nationalities.
+S: Qatar Foundation: Education City | https://www.qf.org.qa/education/education-city
+=== medical-universities-in-qatar | medical university in qatar | 480 | 🩺
+T: Medical universities in Qatar: Cornell or Qatar University
+D: Six-year medicine at Weill Cornell Medicine-Qatar and Qatar University's College of Medicine: entry, cost and results.
+M: sub=medicine
+A: There are two medical schools in Qatar. Weill Cornell Medicine-Qatar gives an American MD from Cornell University after a six-year programme. Qatar University's College of Medicine gives a national MD at a much lower cost, mainly to Qataris and residents.
+[[unis c=QA sub=medicine n=4]]
+## Weill Cornell in Doha
+Two years of pre-medical study and four of medicine, in small classes. Qatar Foundation offers interest-free loans that can cover the full cost, with a few merit scholarships. Graduates apply for US residency and are regularly accepted.
+**Entry:** top grades in biology, chemistry, physics and maths, English scores, tests, essays and an interview. [Acceptance rate](@weill-cornell-qatar-acceptance-rate).
+## Qatar University
+Entry needs very high marks, English, maths and an interview, and seats are limited by group. Medicine is charged by the year, not by credit hours.
+## Health degrees with better odds
+Qatar University teaches pharmacy, dentistry, nursing, public health and biomedical science. UDST trains nurses, paramedics and dental hygienists. Doctors aren't the only ones the country is short of.
+?? How long is medicine in Qatar?
+Six years at both schools, followed by residency.
+S: Weill Cornell Medicine-Qatar: six-year programme | https://qatar-weill.cornell.edu/admissions/medical-program/six-year-medical-program/frequently-asked-questions
+S: Qatar University | https://www.qu.edu.qa
+=== qatar-university-scholarship | qatar university scholarship | 4400 | 🎓
+T: Qatar University scholarship: tuition, room, ticket, stipend
+D: What the QU International Students Scholarship covers, the 95% average it needs, how to keep it and when to apply.
+M: uni=qatar-university topic=scholarship
+A: Qatar University's International Students Scholarship covers tuition and books, a shared room in student housing, QAR 500 a month and a yearly flight home. You need a school average of about 95%, and you must keep a GPA of at least 3.0 to hold it.
+[[sch uni=qatar-university n=6 cap=Qatar_University_awards]]
+## Who should apply
+Students outside Qatar with excellent grades, a complete file and a test for English and maths if the college needs one. Residents have other awards for academic results and talent.
+## Steps
+1. Apply for admission online in the window for the autumn term, usually early in the year.
+2. Upload attested certificates, passport, health certificate and English score.
+3. Choose the scholarship in the same application.
+4. Wait for admission first, then the scholarship decision.
+## How far does QAR 500 go?
+It pays for a phone, snacks and trips on the metro. Housing is free, so your main cost is food, about QAR 700 to 1,000 a month if you use the campus kitchens and canteens.
+## Losing it
+Below 3.0 you get a warning, then lose the award. Take fewer credits in the first term and use the free tutoring centre. The step up from school is real.
+?? Is there an age limit for the Qatar University scholarship?
+Check the current call. Recent school leavers have the best chance.
+S: Qatar University scholarships | https://www.qu.edu.qa/en-us/students/admission/scholarships
+R: qatar-university-admission, qatar-university-fees, qatar-scholarship
+=== qatar-scholarship | qatar scholarship | 3600 | 🎁
+T: Qatar scholarships for international students: every option
+D: Fully funded and partial scholarships in Qatar at bachelor's, master's and PhD level, with monthly stipends compared.
+M: topic=scholarship
+A: The best scholarships in Qatar are the Qatar University award for bachelor's students, HBKU's waivers and stipends for graduates, the Doha Institute's full scholarship for social science and policy, and Qatar Foundation aid in Education City. Several cover tuition, housing and living costs.
+[[sch c=QA who=intl n=14 cap=Open_to_international_students_in_Qatar]]
+## Monthly money compared
+- **Qatar University bachelor's:** QAR 500 plus a free room
+- **HBKU master's:** QAR 7,000 a month for international students, for 21 months
+- **HBKU PhD:** QAR 9,000 a month for 45 months
+- **Doha Institute:** full waiver, housing, stipend and insurance
+- **Education City:** loans and grants that reduce fees, with no cash stipend
+## Choose by stage
+A school leaver should apply to Qatar University and two Education City campuses. A graduate should look at HBKU first, then the Doha Institute if the subject fits.
+## Prepare by October
+Tests, attested papers and two references. Most calls close between November and March.
+?? Does the Qatari government sponsor foreign students?
+Through its universities, foundations and charities, yes. There isn't a single national programme for everyone.
+S: HBKU | https://www.hbku.edu.qa
+S: Qatar University scholarships | https://www.qu.edu.qa/en-us/students/admission/scholarships
+=== hbku-scholarship | hbku scholarship | 1600 | 🔭
+T: HBKU scholarship: 100% PhD waiver and QAR 9,000 a month
+D: Tuition waivers and stipends at Hamad Bin Khalifa University for master's and PhD students, and how to apply.
+M: uni=hamad-bin-khalifa-university topic=scholarship
+A: Hamad Bin Khalifa University waives 100% of PhD tuition, 75% for master's degrees in science and technology, and 60% for others. International students can also receive a stipend: QAR 7,000 a month for a master's (up to 21 months) and QAR 9,000 for a PhD (up to 45 months).
+[[uni s=hamad-bin-khalifa-university]]
+## What it covers in practice
+A PhD student pays no tuition and receives about QAR 108,000 a year, enough to live alone in Doha. A master's student in computing pays a quarter of the fee and earns more than that back through the stipend.
+## Colleges
+Science and engineering, Islamic studies, law, humanities and social sciences, public policy, health and life sciences, and economics and management.
+## Apply well
+- The main deadline is in winter for an August start. Funding goes first to early applicants.
+- IELTS 6.5 or higher for most programmes, 7.0 for law and some others
+- A statement that names a research centre, such as QCRI for computing or QEERI for energy
+- For PhD: contact a supervisor before you apply
+## Work after
+Graduates find jobs in ministries, research centres and Qatar Foundation itself.
+?? Does HBKU have bachelor's degrees?
+It is mainly a graduate university. Look at Qatar University for a bachelor's.
+S: HBKU admissions and funding | https://www.hbku.edu.qa
+=== doha-institute-scholarship | doha institute for graduate studies scholarship | 390 | 📖
+T: Doha Institute scholarship for graduate students
+D: The Tamim Scholarship at the Doha Institute for Graduate Studies: full waiver, housing, stipend, subjects and language.
+M: uni=doha-institute-for-graduate-studies topic=scholarship sub=humanities
+A: The Doha Institute for Graduate Studies offers full scholarships, including the Tamim Scholarship, that cover tuition, housing, a monthly stipend and insurance. It teaches master's and PhD degrees in social sciences, humanities, public administration, economics and media, mostly in Arabic with a lot of reading in English.
+[[uni s=doha-institute-for-graduate-studies]]
+## Who should apply
+Arabic speakers who want to become researchers, policy makers, journalists or psychologists. Programmes include sociology, history, political science, comparative literature, conflict studies, development economics, psychology and human rights.
+## What you need
+- A bachelor's with a good GPA
+- Strong academic Arabic and working English
+- A writing sample. This decides many applications, so send your best work and not your longest
+- A statement about the question you want to study
+- An interview
+## Calendar
+Applications usually open in autumn and close early in the new year. Results come in spring and classes start in late summer.
+## The campus
+New buildings in Doha with homes for students and families, a good library and visiting scholars from all over the Arab world.
+?? Can non-Arabic speakers study at the Doha Institute?
+Only with a high level of Arabic. If you don't have it, HBKU teaches in English.
+S: Doha Institute for Graduate Studies | https://www.dohainstitute.edu.qa
+=== study-in-qatar | study in qatar | 880 | 🧭
+T: Study in Qatar: how it works for international students
+D: Choosing between Qatar University, Education City and private campuses, with costs, visa, safety and life in Doha.
+M: topic=study
+A: Qatar suits students who want small classes, strong funding and a compact city. The choice is narrower than in the UAE, but the support for good students is better. You apply directly to each university, and it sponsors your residence permit.
+## What a month costs
+[[cost city=doha]]
+University housing makes it much cheaper. Many scholarship students live on QAR 1,000 to 1,500 a month.
+## The steps
+1. Choose your group: [public, Education City or private](@universities-in-qatar).
+2. Take English and any subject tests by autumn.
+3. Apply between October and February.
+4. Apply for aid in the same period.
+5. After acceptance the university starts your [residence permit](@qatar-student-visa).
+6. Move into housing a week before orientation.
+## Daily life
+The metro is modern and cheap, and museums are world class. Winter is made for the Corniche, the desert and football. Summer is extremely hot. The city is small enough to know in a month, which some love and some find limiting.
+## Work
+Student work rules have become clearer with a 2026 law that recognises part-time work. [Part-time jobs for students](@part-time-jobs-in-qatar-for-students).
+?? Is Qatar good for international students?
+Yes for motivated students who like a quiet base. If you want huge choice and night life, look at Dubai.
+S: Qatar University admission | https://www.qu.edu.qa/en-us/students/admission/undergraduate
+S: Qatar Foundation | https://www.qf.org.qa
+=== qatar-student-visa | qatar student visa | 140 | 🛂
+T: Qatar student visa and residence permit, step by step
+D: How your university sponsors you in Qatar, papers you need, the medical test, the Qatar ID and rules on travel.
+M: topic=visa
+A: In Qatar your university sponsors your student residence permit. After you accept your place, it asks for your entry visa. Once you arrive, you take a medical test and give fingerprints, and then you receive your Qatar ID, the card you use for everything.
+## Papers
+- Passport valid for at least six months
+- Admission letter
+- Photos with a white background
+- Attested school or degree certificate
+- Police clearance from your country
+- Medical fitness form, if your country is on the list
+- Health insurance
+## Time
+Allow six to eight weeks. In some countries you do the medical test and fingerprints at a Qatar Visa Centre before you travel, which saves time in Doha.
+## If your parents live in Qatar
+You can often stay on the family permit while you study. Sons need to check the age limit and send proof of study each year.
+## Rules to remember
+- Renew the ID before it expires. Late renewals bring fines.
+- Six months abroad without permission can end your residence.
+- Download the Metrash app. It handles permits, travel and traffic.
+- Bringing medicine? Some common painkillers are controlled. Carry the prescription and check first.
+?? Can I work on a Qatar student visa?
+Only with the right permission. Ask your university before you accept anything.
+S: Ministry of Interior, Qatar | https://portal.moi.gov.qa
+=== part-time-jobs-in-qatar-for-students | part time jobs in qatar for students | 140 | 🕒
+T: Part-time jobs in Qatar for students: the 2026 rules
+D: What Qatar's 2026 law says about part-time work, where students find jobs in Doha and how to stay legal.
+M: topic=work
+A: Qatar recognised part-time work in its labour law in 2026 (Law No. 9), which makes student jobs easier to arrange legally. You still need permission: the employer must register the work, and your university or sponsor must agree. Jobs on campus remain the simplest.
+## On campus first
+Libraries, labs, IT help, event teams, tour guides and research assistants. Education City universities have hundreds of these jobs, with hours that fit your classes.
+## Off campus
+- Events and matches: hosts, media helpers, translators
+- Cafés and shops in malls
+- Tutoring younger students
+- Social media and design for small firms
+- Museums and festivals in winter
+## How to do it properly
+1. Ask your student affairs office for the current form.
+2. Get a written offer with hours and pay.
+3. Wait for the approval before the first shift.
+4. Keep your payslips.
+## Is it worth your time?
+Your grades protect your scholarship, which is worth much more than any café salary. A job linked to your degree, even for fewer hours, pays off later.
+?? How many hours can students work in Qatar?
+Universities often limit campus work to around 20 hours a week in term. Follow the figure in your approval.
+S: Ministry of Labour, Qatar | https://www.mol.gov.qa
+=== cost-of-living-in-qatar | cost of living in qatar | 1900 | 💰
+T: Cost of living in Qatar and Doha for students
+D: Rent, food, metro and phone costs in Doha in riyals, with a student budget and tips to keep it low.
+M: topic=cost
+A: A student who rents privately in Doha needs about QAR 3,500 to 6,000 a month. A shared room costs QAR 1,830 to 3,800 and a studio QAR 3,000 to 6,000. A monthly metro and bus pass is about QAR 110. In university housing, QAR 1,200 to 2,000 is enough.
+[[cost city=doha,dubai,manama,kuwait-city cap=Doha_and_its_neighbours]]
+## Student budget with a private room
+- Room: QAR 2,200
+- Food: QAR 1,000
+- Transport: QAR 110
+- Phone: QAR 100
+- Fun and extras: QAR 400
+**About QAR 3,800 a month**
+## Areas
+Al Sadd, Bin Mahmoud and Najma are central and on the metro. Al Rayyan and Muaither are cheaper and close to Education City. The Pearl and West Bay are for company budgets.
+## Prices that help
+There is no VAT in Qatar at the moment and no income tax. Karwa buses are cheap, and Metrolink minibuses from stations are free. Old markets and canteens in Najma serve a meal for the price of a mall coffee.
+## Prices that hurt
+Vegetables in summer, imported brands and anything delivered at midnight.
+?? Is Doha more expensive than Dubai?
+Rent is often lower now, and transport is cheaper. Restaurants cost about the same.
+S: Numbeo: Doha | https://www.numbeo.com/cost-of-living/in/Doha
+=== average-salary-in-qatar | average salary in qatar | 1900 | 💼
+T: Average salary in Qatar by job, in riyals
+D: Qatar's national average wage and what engineers, accountants, nurses and managers report, with benefits explained.
+M: topic=work
+A: The average monthly wage in Qatar was QAR 12,303 in December 2025, across all workers and nationalities. Jobseeker data shows QAR 5,244 for accountants, QAR 8,441 for civil engineers and QAR 21,344 for project managers. Salaries aren't taxed.
+[[pay c=QA n=17]]
+## Why the national average looks high
+It includes well-paid citizens and senior staff in energy and government. A new expat graduate usually starts between QAR 4,000 and 7,000.
+## The legal minimum
+Qatar has a minimum wage of QAR 1,000 a month for all workers, plus QAR 500 for housing and QAR 300 for food if the employer doesn't provide them. It is a floor for basic jobs and not a target for graduates.
+## Look at the full offer
+Housing allowance, flights, schooling, health card and bonus. Energy companies and banks are the most generous.
+## Who is hiring
+Gas expansion, health, education, sport and events, logistics and technology. The number of openings is smaller than in the UAE, and companies like people who are already in Doha.
+?? Is QAR 7,000 a good salary in Qatar?
+For a single person who shares a flat, yes. You could save a third of it.
+S: CEIC: Qatar monthly earnings | https://www.ceicdata.com/en/indicator/qatar/monthly-earnings
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+=== nurse-salary-in-qatar | nurse salary in qatar | 1900 | 🩺
+T: Nurse salary in Qatar: Hamad, Sidra and private clinics
+D: What nurses earn in Qatar, how packages differ between public hospitals and clinics and how to get the DHP licence.
+M: sub=health topic=work
+A: Staff nurses in Qatar report about QAR 6,722 a month on average and QAR 5,772 in their first year, the highest nurse average we found in the Gulf. Public hospitals such as Hamad Medical Corporation usually add housing, flights and family benefits.
+[[pay r=staff-nurse cap=Nurse_pay_in_six_countries]]
+## Public or private?
+**Hamad Medical Corporation, Sidra and primary care centres** pay the most and choose carefully. They like two or more years in an acute ward. **Private hospitals and clinics** hire faster and pay less, sometimes without housing.
+## The licence
+The Department of Healthcare Professions (DHP) licenses you. You need document verification, two years of experience in most cases, an exam and a good standing certificate from your last country.
+## Three questions for the interview
+1. How many patients will I have on a night shift?
+2. Is the housing shared, and where is it?
+3. When can I bring my family?
+## Study nursing in Qatar
+Qatar University and UDST teach nursing in English. Local graduates find work quickly.
+?? Can nurses save money in Qatar?
+Yes. With free housing, many save half of their salary.
+S: Naukrigulf nurse salaries | https://www.naukrigulf.com/salaries
+S: Ministry of Public Health, Qatar | https://www.moph.gov.qa
+=== teacher-salary-in-qatar | teacher salary in qatar | 720 | 🍎
+T: Teacher salary in Qatar: international and public schools
+D: Teacher pay in Qatar by school type, benefits, hiring season and the qualifications schools accept.
+M: sub=education topic=work
+A: Teachers in Qatar report about QAR 5,408 a month on average and QAR 4,518 in the first year. British, American and IB schools pay licensed teachers much more, often QAR 10,000 to 16,000 with housing, flights and medical cover.
+[[pay r=teacher cap=Teacher_pay_in_six_countries]]
+## What schools look for
+A degree in the subject, a PGCE, B.Ed or state licence, two years of experience and attested papers. For early years, a recognised diploma may do.
+## Choose the school, not only the salary
+Doha is small, and teachers know which schools treat people well. Search for the school's inspection result, ask how long teachers stay, and speak to one who left.
+## A teacher's week
+Sunday to Thursday, about 7am to 2:30pm, with clubs after. You have long holidays in summer and at Eid.
+## For families
+Many contracts include one or two free school places. With fees of QAR 25,000 to 60,000 a year, that benefit is worth more than a raise.
+?? Does Qatar hire teachers without experience?
+Smaller private schools and nurseries do. Internships in your training year help a lot.
+S: Naukrigulf teacher salaries | https://www.naukrigulf.com/salaries
+S: Ministry of Education and Higher Education, Qatar | https://www.edu.gov.qa
+=== engineer-salary-in-qatar | engineer salary in qatar | 320 | ⚙️
+T: Engineer salary in Qatar: the best averages in the Gulf
+D: Pay for civil, mechanical, electrical and software engineers in Qatar, UPDA registration and where the jobs are.
+M: sub=engineering topic=work
+A: Engineers in Qatar report the highest averages in our Gulf data: QAR 8,441 a month for civil, QAR 8,703 for mechanical, QAR 9,197 for electrical and QAR 11,283 for software engineers. First-year pay is about QAR 4,000 to 5,750.
+[[pay r=civil-engineer,mechanical-engineer,electrical-engineer cap=Engineers_in_six_countries]]
+## UPDA: the exam you need
+Engineers who sign or lead work register with **UPDA**, the engineers' committee. You need an attested degree, experience and a pass in an exam on your field. The grade on your card limits the projects you may lead, so employers ask for it in the first call.
+## Where the jobs are
+Liquefied gas expansion, power and cooling, rail, roads, maintenance of stadiums and buildings, and data centres. Construction is quieter than before the 2022 World Cup, while energy is busier.
+## Breaking in
+Contractors in energy often hire for short shutdown projects. One or two of these give you Qatar experience, which opens permanent jobs.
+?? Is it easy to get an engineering job in Qatar?
+With Gulf experience and UPDA, yes. New graduates from abroad find it hard, so start with an internship or study there.
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+=== masters-in-qatar | masters in qatar | 390 | 🎓
+T: Master's in Qatar: funded degrees and entry requirements
+D: Master's programmes at HBKU, Qatar University, Doha Institute, HEC Paris and others, with waivers and monthly stipends.
+M: topic=postgrad
+A: Qatar is one of the best places in the world for a funded master's. HBKU waives 60 to 75% of tuition and pays international students QAR 7,000 a month. The Doha Institute covers everything. Qatar University charges by credit hour and offers assistant posts.
+[[unis c=QA level=master n=14 cap=Universities_with_a_master's_in_Qatar]]
+## Match the place to your goal
+- **AI, energy, health science, law, policy:** HBKU
+- **Engineering, business, education, Arabic studies:** Qatar University
+- **Sociology, politics, media in Arabic:** Doha Institute
+- **Design:** VCUarts
+- **Executives:** HEC Paris, Georgetown's executive master's
+## Entry
+A bachelor's with a GPA of about 3.0, IELTS 6.5, references, a statement and sometimes GRE or GMAT.
+## Money in detail
+Two years at HBKU with the stipend is QAR 147,000 over 21 months. Rent for a shared room takes about a third. Couples should ask for family housing early.
+## Deadlines
+Most close between December and March. Apply in the first weeks if you need funding.
+?? Can I work after a master's in Qatar?
+Yes with an employer as sponsor. Local degrees are valued, and professors often know who is hiring.
+S: HBKU | https://www.hbku.edu.qa
+S: Qatar University graduate admission | https://www.qu.edu.qa/en-us/students/admission/graduate
+=== texas-am-qatar-closing | texas a&m university at qatar | 6600 | 🤠
+T: Texas A&M Qatar is closing in 2028: what students should do
+D: Why Texas A&M is leaving Education City by August 2028, what happens to current students and the best alternatives.
+M: uni=texas-a-m-university-at-qatar sub=engineering
+A: Texas A&M University will close its Qatar campus by 31 August 2028. The university's board voted in February 2024 to end the contract. Current students are being taught out, and new students should choose another engineering school.
+## If you are enrolled now
+- Ask your adviser for a written plan with every course you still need
+- Don't delay courses. Each may be offered for the last time
+- Your degree is from Texas A&M in Texas and stays valid after the closure
+- Ask about finishing in College Station if you can't finish in time
+## If you wanted to apply
+Look at these instead:
+- **Qatar University:** the strongest engineering choice in the country, ABET-accredited, with scholarships
+- **Carnegie Mellon in Qatar:** computer science and information systems
+- **UDST:** applied engineering technology
+- **KFUPM** in Saudi Arabia and **Khalifa University** in Abu Dhabi: both with funding for international students
+[[unis only=qatar-university,university-of-doha-for-science-and-technology,king-fahd-university-of-petroleum-and-minerals,khalifa-university,carnegie-mellon-university-in-qatar]]
+## Does the closure say something about Education City?
+The other campuses have their own contracts and continue. It is still fair to ask any university about its agreement with Qatar Foundation and what happens if it ends.
+?? Will old degrees lose value?
+No. They are Texas A&M degrees, like those from the main campus.
+S: Texas A&M University at Qatar | https://www.qatar.tamu.edu
+=== georgetown-qatar-acceptance-rate | georgetown qatar acceptance rate | 320 | 🕊️
+T: Georgetown Qatar acceptance rate and how to apply
+D: How selective Georgetown University in Qatar is, what it looks for, financial aid and majors in international affairs.
+M: uni=georgetown-university-in-qatar
+A: Georgetown's acceptance rate was reported at under 9% for the class of 2030, across the university. Georgetown University in Qatar runs its own admission for a class of around a hundred, and doesn't always publish a separate figure. Expect it to be very selective.
+[[uni s=georgetown-university-in-qatar]]
+## What it teaches
+One degree: a Bachelor of Science in Foreign Service, with majors in international politics, economics, history, and culture and politics. If you want engineering or business only, this isn't your place.
+## What they look for
+- Curiosity about the world, shown in reading, writing or action
+- Strong essays. Georgetown asks for more writing than most
+- Good grades in history, languages and maths
+- An interview with an alumnus or staff member
+## Paying for it
+Tuition is about QAR 272,000 a year. Qatar Foundation offers need-based loans and grants, and there are merit scholarships. File the aid form together with your application.
+## Similar places
+Northwestern in Qatar for media, NYU Abu Dhabi for liberal arts, and Sorbonne Abu Dhabi for law and politics.
+?? Is a Georgetown Qatar degree the same as in Washington?
+Yes, it is the same degree, and students can spend a term in Washington, DC.
+S: Georgetown University in Qatar admissions | https://www.qatar.georgetown.edu/admissions/
+S: Georgetown acceptance rates | https://toptieradmissions.com/resources/college-acceptance-rates/georgetown-university/
+=== northwestern-qatar-acceptance-rate | northwestern qatar acceptance rate | 210 | 🎥
+T: Northwestern Qatar acceptance rate: about one in six
+D: Admission odds at Northwestern University in Qatar, the majors, portfolio tips and scholarships that make it affordable.
+M: uni=northwestern-university-in-qatar sub=media
+A: Northwestern University in Qatar admits roughly one in six applicants, far more than the main campus near Chicago, which takes around 7%. The bar is still high: strong English writing, a real interest in media and good grades.
+[[uni s=northwestern-university-in-qatar]]
+## Two majors
+**Journalism and strategic communication**, and **communication** with media, film and culture. You can add minors, some with Georgetown next door.
+## Show your work
+A portfolio isn't always required, but a link helps: a short film, a school magazine, a podcast, a photo essay. One piece with a clear idea is better than ten posts.
+## Scholarships
+Merit awards from Northwestern, Qatar Foundation's TAMAIUYZ and TAFAWQ scholarships, sponsorship for citizens and need-based aid. Tuition without help is about QAR 269,000 a year.
+## After graduation
+Graduates work at Al Jazeera, beIN, museums, agencies, NGOs and in graduate schools abroad. The campus has studios most television stations would be happy with.
+?? Do I need IELTS for Northwestern Qatar?
+You need to prove English if you didn't study in it. TOEFL, IELTS and Duolingo are commonly accepted.
+S: Northwestern Qatar admissions | https://www.qatar.northwestern.edu/admissions/undergraduate/application.html
+S: Northwestern acceptance rate | https://toptieradmissions.com/northwestern-acceptance-rate-class-of-2030/
+=== weill-cornell-qatar-acceptance-rate | weill cornell medicine qatar acceptance rate | 210 | 🥼
+T: Weill Cornell Medicine-Qatar: chances and requirements
+D: How to get into Cornell's medical school in Doha: subjects, tests, interview, fees and Qatar Foundation support.
+M: uni=weill-cornell-medicine-qatar sub=medicine
+A: Weill Cornell Medicine-Qatar doesn't publish an acceptance rate for its six-year programme. Classes are small, around forty to fifty students a year, and applicants come from many countries, so competition is strong. Science grades, English and the interview decide.
+[[uni s=weill-cornell-medicine-qatar]]
+## What you need from school
+- Biology, chemistry, physics and maths at the highest level available
+- Excellent grades in the last three years
+- English test, and science or aptitude tests as listed for the year
+- Two letters from teachers, one in science
+- Essays about why medicine, and why this school
+## The interview
+They look for honesty and calm. Expect a question about a time you failed, and one about an ethical problem. Volunteering in a clinic, a care home or a first-aid team gives you true answers.
+## Cost
+The price is that of an American medical school. Qatar Foundation can lend up to the full cost without interest, and part of the loan may be reduced if you work in Qatar later. Read the loan contract with your parents.
+## Results
+Graduates get a Cornell MD and match into residencies in the USA, including famous hospitals.
+?? Is Weill Cornell Qatar as good as New York?
+The degree is the same, and the curriculum matches it closely.
+S: WCM-Q frequently asked questions | https://qatar-weill.cornell.edu/admissions/medical-program/six-year-medical-program/frequently-asked-questions
+=== qatar-university-ranking | qatar university ranking | 1300 | 📊
+T: Qatar University ranking 2027: QS, THE and Arab tables
+D: Where Qatar University stands in 2027, its strongest subjects and how it compares with KFUPM and Khalifa University.
+M: uni=qatar-university
+A: Qatar University is 109th in QS World 2027 and 222nd in THE World 2027. It is third in the QS Arab Region and fifth in the THE Arab ranking, and it is in the 601–700 band of ShanghaiRanking 2026.
+[[uni s=qatar-university]]
+## Among the Gulf's leaders
+[[rank n=10 cap=The_Gulf's_top_ten_in_QS_World]]
+## What it does well
+Engineering, especially petroleum, chemical and civil. Pharmacy, business, education, Sharia and Arabic for non-native speakers. The College of Medicine is young and growing.
+## A national university with room for others
+Most students are Qatari, and most teaching outside science and business is in Arabic. International students come through scholarships, or because their families live in Doha. Women make up the majority on campus, and many classes are separate for women and men.
+?? Is Qatar University hard to get into?
+The minimum school average is 75% for many colleges, and much more for medicine, pharmacy and scholarships.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+S: Qatar University | https://www.qu.edu.qa
+=== qatar-university-admission | qatar university admission | 720 | ✍️
+T: Qatar University admission: averages, tests and dates
+D: Entry requirements for Qatar University by college, English and maths tests, foundation programme and application windows.
+M: uni=qatar-university
+A: To enter Qatar University you need a secondary certificate with at least about 75%, more for engineering, pharmacy, law and medicine. For programmes in English you also need English and maths scores, or you start in the Foundation Program.
+## By college
+- **Arts, Sharia, education:** from the lower minimum, with Arabic teaching
+- **Business, engineering, science:** higher averages, plus English and maths
+- **Pharmacy, medicine, dentistry:** the highest averages, and interviews
+Seats for non-Qataris are limited, so the real cut-off can be well above the published one.
+## Tests that count
+IELTS 5.5, or TOEFL or an equal test, for programmes in English, and SAT, ACT or the university's test for maths. Without them you spend up to a year in Foundation.
+## When to apply
+For autumn, the window usually opens early in the year and closes in spring. For spring entry, apply in autumn. International applicants for the [scholarship](@qatar-university-scholarship) should be ready in January.
+## Transfer students
+You can bring credits from other universities if the content matches and grades are good.
+?? Can expats in Qatar study at Qatar University?
+Yes. They pay by the credit hour and can win academic scholarships.
+S: Qatar University undergraduate admission | https://www.qu.edu.qa/en-us/students/admission/undergraduate
+=== qatar-university-fees | qatar university fees | 260 | 🧾
+T: Qatar University fees per credit hour, with a yearly total
+D: Current tuition at Qatar University by college, graduate fees and a worked example for expat students.
+M: uni=qatar-university topic=cost
+A: Undergraduates admitted since autumn 2023 pay by the credit hour at Qatar University: QAR 1,100 for education, QAR 1,200 for business and health sciences, and QAR 1,400 for engineering. A year of 30 credits costs QAR 33,000 to 42,000. Medicine and dentistry have annual fees.
+## Worked example
+An engineering degree has about 136 credits. At QAR 1,400 each, tuition is about QAR 190,000 for the whole degree. A business degree of 120 credits comes to QAR 144,000.
+## Graduate fees
+Master's and PhD courses, and the PharmD, were set at QAR 2,200 per credit hour.
+## Older students pay less
+People who joined before 2023 keep an older price, for example QAR 1,000 in engineering. Don't use a friend's bill to plan yours.
+## Lower it
+- Academic scholarships for high GPAs, open to residents too
+- The [International Students Scholarship](@qatar-university-scholarship)
+- Student jobs on campus
+- A payment plan each term
+?? Do Qataris pay at Qatar University?
+Qatari citizens study without tuition fees in most cases.
+S: Qatar University undergraduate admission and tuition | https://www.qu.edu.qa/en-us/students/admission/undergraduate
+=== is-qatar-safe | is qatar safe | 6600 | 🛡️
+T: Is Qatar safe right now? For students and parents
+D: Qatar's low crime, the 2026 regional conflict, current travel advice and what to ask your university in Doha before you go.
+M: topic=safety aud=parent
+A: Everyday crime in Qatar is very low, among the lowest in the world on Numbeo's 2026 index. The risk is the regional conflict. Qatar was hit by Iranian missiles and drones in spring 2026, and universities taught online for weeks. In December 2026 the UK doesn't advise against travel, but says the risk of sudden escalation is high. The US says to reconsider travel.
+## What happened to students in 2026
+When attacks began on 28 February, Education City closed its classrooms, students were told to shelter indoors and some travelled home. Teaching went online, and in-person classes returned step by step from the end of March. That is worth knowing, both as a warning and as proof that universities could keep teaching.
+## Questions for your university
+1. Where do students in your halls shelter?
+2. How will you contact my parents, and how fast?
+3. If campus closes, do classes, visas and scholarships continue?
+4. What do we get back if I have to leave?
+## Everyday risks
+Heat from May to September, fast traffic, and laws you may not know: public affection, insults online, drunkenness, filming security sites and some medicines can all lead to arrest.
+## Before you fly
+Read your government's advice, check your insurance, register with your embassy and keep some money for a sudden ticket. Universities linked to the USA have been named in Iranian threats, so ask American campuses directly about their security.
+?? Is Doha safe for women at night?
+Everyday crime is low, and most women say they feel comfortable. Use the metro or registered taxis.
+S: UK travel advice: Qatar | https://www.gov.uk/foreign-travel-advice/qatar
+S: THE: Education City amid airstrikes | https://www.timeshighereducation.com/node/741937
+S: Numbeo safety index 2026 | https://www.numbeo.com/crime/rankings_by_country.jsp

@@ -400,8 +400,12 @@ export async function adminState(u: Me) {
     (SELECT count(*)::int FROM app_targets WHERE route = 'direct') AS direct, (SELECT count(*)::int FROM app_targets WHERE route = 'self') AS self`;
   // Demand per university helps decide which ones to invite next.
   const demand = await s`SELECT uni_slug, count(*)::int AS n FROM app_targets GROUP BY uni_slug ORDER BY n DESC LIMIT 25`;
+  const alumni = await s`SELECT id, name, email, uni_slug, year, home, lives, job, employer, link, tip, status, created_at FROM alumni ORDER BY (status = 'pending') DESC, created_at DESC LIMIT 200`;
+  const messages = await s`SELECT id, kind, name, email, phone, role, message, page, created_at FROM leads WHERE kind <> 'reminder' ORDER BY created_at DESC LIMIT 60`;
   return {
     counts: c,
+    alumni: alumni.map((a) => ({ ...a, uni: uniBySlug(a.uni_slug as string)?.name ?? a.uni_slug })),
+    messages,
     demand: demand.map((d) => ({ uni: uniBySlug(d.uni_slug as string)?.name ?? d.uni_slug, n: d.n })),
     members: rows.map((r) => {
       const uni = uniBySlug(r.uni_slug as string);
@@ -414,6 +418,14 @@ export async function adminAction(u: Me, b: Record<string, unknown>) {
   if (!u.admin) throw new Oops("not_found", 404);
   const s = await db();
   const st = b.status;
+  if (b.alum) {
+    // "removed" deletes the entry for good, so a removal request is really honoured.
+    if (st === "removed") await s`DELETE FROM alumni WHERE id = ${id(b.alum)}`;
+    else if (st === "approved") await s`UPDATE alumni SET status = 'approved', decided_at = now(), decided_by = ${u.email} WHERE id = ${id(b.alum)}`;
+    else throw new Oops("status");
+    await audit(u, `alumni_${st}`, b.alum as string);
+    return {};
+  }
   if (st !== "approved" && st !== "rejected") throw new Oops("status");
   const r = await s`UPDATE uni_members SET status = ${st}, decided_at = now(), decided_by = ${u.email} WHERE id = ${id(b.member)} RETURNING email, uni_slug`;
   if (!r.length) throw new Oops("not_found", 404);

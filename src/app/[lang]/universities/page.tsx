@@ -7,6 +7,7 @@ import { fmt } from "@/i18n/format";
 import { pageMeta } from "@/lib/seo";
 import { siteUrl } from "@/lib/site";
 import { universities, slimUniversities } from "@/data/universities";
+import { Feedback } from "@/components/Feedback";
 import { Directory } from "@/components/Directory";
 import { Breadcrumbs, Container, JsonLd } from "@/components/ui";
 
@@ -22,7 +23,7 @@ export default async function UniversitiesPage({ params }: PageProps<"/[lang]/un
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const d = await getDictionary(lang);
-  const labels = { types: d.types, emirates: d.emirates, levels: d.levels, common: d.common, uni: d.uni, v2: d.v2, v4: d.v4, v5: d.v5, subjects: d.subjects, modes: d.modes, filterLabels: d.filters };
+  const labels = { types: d.types, emirates: d.emirates, levels: d.levels, common: d.common, uni: d.uni, v2: d.v2, v4: d.v4, v5: d.v5, n1: d.n1, subjects: d.subjects, modes: d.modes, filterLabels: d.filters };
   return (
     <Container className="py-4 sm:py-10">
       <JsonLd
@@ -40,6 +41,7 @@ export default async function UniversitiesPage({ params }: PageProps<"/[lang]/un
       <div className="mt-4 sm:mt-6">
           <Directory lang={lang} intl={htmlLang[lang]} unis={slimUniversities()} d={labels} fl={filterLabels(d)} />
       </div>
+      <Feedback lang={lang} d={d} />
     </Container>
   );
 }

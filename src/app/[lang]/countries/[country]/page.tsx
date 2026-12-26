@@ -12,7 +12,9 @@ import { gulf, countryBySlug, cOf } from "@/data/countries-gcc";
 import { guides } from "@/data/country-guides";
 import { rankings, rankNum } from "@/data/rankings";
 import { countryName } from "@/data/countries";
+import { SecurityNote } from "@/components/SecurityNote";
 import { PageHeader } from "@/components/PageHeader";
+import { PostLinks } from "@/components/PostLinks";
 import { Container, JsonLd, PrimaryLink, SectionTitle, UniCard } from "@/components/ui";
 import { MediaWall } from "@/components/MediaWall";
 import { siteUrl } from "@/lib/site";
@@ -103,6 +105,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
           </Link>
         </div>
       </PageHeader>
+      <Container className="pt-6"><SecurityNote lang={lang} d={d} country={g.id} /></Container>
 
       {gd ? (
         <>
@@ -403,6 +406,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
           </ul>
         </Container>
       </section>
+      <Container className="pb-12"><PostLinks lang={lang} d={d} country={g.id} topics={["unis", "study", "cost", "scholarship"]} n={9} /></Container>
     </>
   );
 }

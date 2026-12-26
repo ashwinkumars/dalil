@@ -1,0 +1,636 @@
+# uae-courses | Courses and subjects in Dubai | 📐 | Medicine, engineering, design, aviation and more, course by course.
+M: c=AE topic=course city=dubai
+=== courses-in-dubai | courses in dubai | 880 | 📐
+T: Courses in Dubai: how to choose a degree, diploma or short course
+D: From one-week certificates to medical degrees: what each type of course in Dubai costs, how long it takes and what it is worth to employers.
+M: pillar
+A: Courses in Dubai fall into four groups: short skill courses (days to months), diplomas (one to two years), bachelor's degrees (three to six years) and postgraduate degrees (one to two years for a master's). Choose by the job or place you want at the end, and then by price.
+## What each type gives you
+- **Short course:** one skill, a certificate of attendance or a professional title. No student visa. [Short courses](@short-courses-in-dubai).
+- **Diploma:** a practical qualification that can lead into year two of a degree. [Diplomas](@diploma-courses-in-dubai).
+- **Bachelor's:** what most graduate jobs and visas ask for. [Degrees after Class 12](@bachelor-degree-in-dubai).
+- **Master's or MBA:** a move up or a change of career. [Master's](@masters-in-dubai) and [MBAs](@mba-in-dubai).
+## Popular subjects and where they lead
+- **Health:** [medicine](@medical-universities-in-dubai), [dentistry](@dentistry-in-dubai) and [nursing](@nursing-colleges-in-dubai) are long or demanding, with licences and steady demand.
+- **Technology:** [cyber security](@cyber-security-courses-in-dubai) and [AI](@artificial-intelligence-courses-in-dubai) pay well for people who can show projects.
+- **Engineering:** [compare the colleges](@engineering-colleges-in-dubai).
+- **Creative work:** [interior](@interior-design-courses-in-dubai), [fashion](@fashion-design-courses-in-dubai) and [graphic design](@graphic-design-courses-in-dubai) need a portfolio more than high marks.
+- **Aviation:** [flying, fixing or managing](@aviation-colleges-in-dubai).
+## What graduates earn
+[[pay c=AE r=software-engineer,civil-engineer,staff-nurse,accountant,teacher,graphic-designer,marketing-manager,architect]]
+## Check the licence first
+Degrees need a higher-education licence, and short courses need a training permit from KHDA. The two are not the same. A polished website proves neither, so search the official directory.
+?? Which course is best in Dubai for jobs?
+Nursing, accounting, engineering and computing have the clearest path to a first job. The best course is still the one you will finish well.
+S: KHDA education directory | https://web.khda.gov.ae/en/education-directory/Higher-Education
+=== medical-universities-in-dubai | medical universities in dubai | 8100 | 🩺
+T: Medical universities in Dubai: MBRU, DMU and nearby options
+D: Where to study medicine in Dubai and the northern emirates, what an MBBS costs, how hard entry is and what happens after you graduate.
+M: sub=medicine
+A: Dubai has two main medical universities: Mohammed Bin Rashid University of Medicine and Health Sciences (MBRU) and Dubai Medical University. Many Dubai families also apply to Gulf Medical University and Ajman University in Ajman, the University of Sharjah and RAK Medical University. Expect about AED 126,000 to 160,000 a year.
+## Medical schools across the UAE
+[[unis c=AE sub=medicine n=12 cap=UAE_universities_that_teach_medicine]]
+## How to choose between them
+**MBRU** is the city's newest and most selective, linked to Dubai's public health system. **Dubai Medical University** began as a college for women and has a long record in the city. **Gulf Medical University** in Ajman is the largest private option, with its own hospitals and AED 155,000 a year for the MD. **RAK Medical University** and **Sharjah** also run respected programmes.
+## What entry looks like
+- About 85 to 90% or more, with biology and chemistry
+- Good English, usually IELTS 6.0 to 6.5
+- An interview, and sometimes an aptitude test
+- Health screening and vaccinations
+## Three checks before you pay
+1. **Your home council.** Ask whether it accepts this school. Indian students must also qualify in NEET to practise in India later.
+2. **Clinical training.** Which hospitals, from which year, and how many students for each bed?
+3. **Internship.** Doctors in the UAE must complete a one-year internship before they can be licensed.
+?? How long is medicine in Dubai?
+Five or six years, plus a one-year internship.
+?? Can I work as a doctor in Dubai after graduating there?
+Yes, after your internship and the licensing exam of the Dubai Health Authority. Foreign-trained general practitioners also need two years of experience.
+S: Gulf Medical University fees | https://gmu.ac.ae/fee-structure/
+S: Dubai Health Authority | https://www.dha.gov.ae
+R: mbbs-in-dubai, mbbs-fees-in-uae, doctor-salary-in-dubai
+=== medical-colleges-in-uae | medical colleges in uae | 590 | 🏥
+T: Medical colleges in the UAE by emirate
+D: Medical schools in Abu Dhabi, Al Ain, Sharjah, Ajman, Dubai and Ras Al Khaimah: public or private, fees, hospitals and who can apply.
+M: sub=medicine city=
+A: You can study medicine in six emirates. Khalifa University in Abu Dhabi and UAE University in Al Ain are government-backed, while the schools in Dubai, Sharjah, Ajman and Ras Al Khaimah are mostly private and open to every nationality.
+## Emirate by emirate
+- **Abu Dhabi:** Khalifa University runs a graduate-entry MD, so you need a bachelor's first.
+- **Al Ain:** UAE University has the country's oldest medical college. Emiratis have priority.
+- **Dubai:** MBRU and Dubai Medical University.
+- **Sharjah:** the University of Sharjah's College of Medicine works with several public hospitals.
+- **Ajman:** Gulf Medical University (AED 155,000 a year) and Ajman University (AED 127,050 a year).
+- **Ras Al Khaimah:** RAK Medical and Health Sciences University (from about AED 134,000 a year).
+[[unis c=AE sub=medicine n=12]]
+## MBBS, MD or graduate entry?
+The names differ more than the training. MBBS follows the British pattern of five or six years after school. An MD here can be a six-year first degree or a four-year degree after a bachelor's. Your home council cares about total years, clinical hours and accreditation, not the letters.
+## Health degrees that are easier to enter
+If your marks fall short for medicine, look at [nursing](@nursing-colleges-in-dubai), pharmacy, physiotherapy or medical imaging. These cost AED 40,000 to 63,000 a year at Gulf Medical University and lead to licensed work.
+?? Do UAE medical colleges accept students from abroad?
+The private ones do, for any nationality. Apply early, because seats and clinical places are limited.
+S: Khalifa University | https://www.ku.ac.ae
+S: Ajman University fee booklet | https://www.ajman.ac.ae/upload/files/financial_documents/2026-27/Booklet_2026-2027_V02.pdf
+=== mbbs-in-dubai | mbbs in dubai | 590 | 👩‍⚕️
+T: MBBS in Dubai for international students: eligibility and steps
+D: Marks, NEET, English, documents and a month-by-month plan for getting into an MBBS or MD programme in or near Dubai.
+M: sub=medicine
+A: To study MBBS in or near Dubai you normally need biology and chemistry with around 85% or more, a good English score and an interview. Applications for September open in the winter before, and strong candidates apply by March.
+## A simple timeline
+1. **October to December:** shortlist four or five schools and check your home council's rules.
+2. **January to March:** apply, send marks or predicted grades, take IELTS.
+3. **March to June:** interviews and offers. Pay the seat deposit only after you read the refund rule.
+4. **June to August:** attestation, equivalency, visa and medical fitness test.
+5. **September:** classes start.
+## Rules for Indian students
+Since 2018, Indian citizens who want to practise in India after a foreign medical degree must first qualify in **NEET-UG**. The National Medical Commission also sets rules on course length, English teaching and internship. Read them yourself, and don't rely on an agent's summary.
+## Rules for Pakistani, Egyptian and other students
+Each country keeps its own list and exam for graduates from abroad. Email your council the exact name of the university and degree, and save the reply.
+## What families underestimate
+Six years is a long time to live away. Add rent, exam fees, instruments and a slower first income to the tuition. Our [MBBS fees guide](@mbbs-fees-in-uae) works through the total.
+?? Can I study MBBS in Dubai without NEET?
+Dubai's universities may admit you without it. If you are Indian and want to practise in India, you still need it.
+S: National Medical Commission, India | https://www.nmc.org.in
+=== mbbs-fees-in-uae | mbbs fees in uae | 320 | 💉
+T: MBBS fees in the UAE: yearly tuition and the six-year total
+D: Published medical fees at Gulf Medical University, Ajman University and others, with a worked six-year total and ways to fund it.
+M: sub=medicine topic=cost city=
+A: Medicine in the UAE costs about AED 126,000 to 160,000 a year in tuition. Over five or six years that is roughly AED 700,000 to 950,000, before rent and living costs. Gulf Medical University publishes AED 155,000 a year for its MD, and Ajman University AED 127,050.
+[[unis c=AE sub=medicine sort=fee n=10 cap=Published_health_and_medicine_fees]]
+## A worked example
+Six years at AED 155,000 is AED 930,000. Add a shared room and food in Ajman at around AED 45,000 a year, which comes to AED 270,000. The total is about **AED 1.2 million**. Fees may rise during the course, so ask whether yours is fixed.
+## The bills after year one
+- Seat deposit: AED 25,000 for medicine at Ajman University, counted towards fees
+- Application fee: AED 2,400 at Gulf Medical University
+- Internship year: AED 42,000 at Gulf Medical University for its own graduates
+## Ways to bring it down
+Merit places are rare in medicine but do exist: ask MBRU and the University of Sharjah about them. Sibling discounts are more common. For a loan, compare lenders in [your home country](/student-loans) before you sign with a private one. Bahrain and Oman are also worth a look: [RCSI Bahrain](@rcsi-bahrain-fees) charges US$49,400 a year for international students.
+?? Which medical college has the lowest fees in the UAE?
+Among those with published prices, Ajman University's medicine at AED 127,050 a year is one of the lowest.
+S: Gulf Medical University fee structure | https://gmu.ac.ae/fee-structure/
+S: Ajman University fee booklet | https://www.ajman.ac.ae/upload/files/financial_documents/2026-27/Booklet_2026-2027_V02.pdf
+=== dentistry-in-dubai | dentistry in dubai university | 880 | 🦷
+T: Study dentistry in Dubai and the UAE: schools, fees, licence
+D: Where to study dental surgery in the UAE, what BDS costs, entry marks and how you become a licensed dentist.
+M: sub=medicine
+A: Most dentistry students in the UAE take a five-year Bachelor of Dental Surgery (BDS) in Ajman, Sharjah, Abu Dhabi or Ras Al Khaimah. Dubai itself mostly teaches postgraduate dentistry, at MBRU. Fees run around AED 80,000 to 135,000 a year.
+## Where to apply
+- **Gulf Medical University, Ajman:** BDS at AED 132,300 a year, with up to 10% merit discount in year one.
+- **Ajman University:** the largest dental college in the country, billed at AED 2,668 per credit hour.
+- **Al Ain University, Abu Dhabi campus:** AED 2,700 per credit hour.
+- **University of Sharjah** and **RAK Medical University** also teach dentistry.
+- **MBRU, Dubai:** master's and specialist training after you qualify.
+## What you need
+High marks in biology and chemistry, usually 85% or more, IELTS around 6.0 and, at some schools, a manual skills test or interview. Drawing, models or craft work show the steady hands they look for.
+## After the degree
+You complete a one-year internship, then pass the exam of the authority where you want to work: DHA in Dubai, DoH in Abu Dhabi or MoHAP elsewhere. Gulf Medical University's own graduates pay AED 63,000 for its dental internship, so include that in your plan.
+## What dentists earn
+Dentists report an average of AED 8,850 a month, and AED 7,162 in the first year. Good clinics pay a share of income, so earnings vary widely. [Dentist salary in Dubai](@dentist-salary-in-dubai).
+?? Is dentistry cheaper than medicine in the UAE?
+A little, and it is a year shorter. Instruments and the internship add to the cost.
+S: Gulf Medical University fees | https://gmu.ac.ae/fee-structure/
+S: Al Ain University fees | https://aau.ac.ae/en/admission/financial-info/financial-information
+=== nursing-colleges-in-dubai | nursing colleges in dubai | 390 | 💊
+T: Nursing colleges in Dubai and the UAE: fees, entry, jobs
+D: Where to study a BSc Nursing in the UAE, what it costs, the DHA licence and what nurses earn.
+M: sub=health
+A: For a Bachelor of Science in Nursing, look at Gulf Medical University (AED 44,400 a year), Ajman University (AED 1,502 per credit hour), Al Ain University in Abu Dhabi, Fatima College and the University of Sharjah. In Dubai, MBRU and Batterjee Medical College teach nursing and health sciences.
+[[unis c=AE sub=health n=14 cap=Health_sciences_in_the_UAE]]
+## What you study
+Four years: anatomy, medicines, patient care and community health, with practice in simulation labs before you meet patients. You spend hundreds of hours on hospital wards.
+## Entry
+Most colleges ask for biology or chemistry, about 70 to 80%, IELTS 5.0 to 6.0, vaccinations and a police clearance. You don't need perfect marks. You do need patience, and to be fine with shifts.
+## Getting licensed
+Nurses register with DHA, DoH or MoHAP after a computer-based exam and a check of their documents. Experience rules differ by authority and change now and then, so read the current guideline before you apply.
+## Money and work
+Nurses in the UAE report about AED 6,455 a month on average, and AED 5,503 in the first year. Hospital packages can add housing, flights and insurance. [Nurse salary in Dubai](@nurse-salary-in-dubai).
+?? Can men study nursing in the UAE?
+Yes, at most colleges. A few programmes are for women only, so check before applying.
+S: Gulf Medical University fees | https://gmu.ac.ae/fee-structure/
+S: Dubai Health Authority | https://www.dha.gov.ae
+=== aviation-colleges-in-dubai | aviation college in dubai | 27100 | ✈️
+T: Aviation colleges in Dubai: fly, fix or manage?
+D: Emirates Aviation University, the Emirates Flight Training Academy and other aviation routes in Dubai, with fees, entry and jobs.
+M: sub=aviation
+A: There are three separate aviation routes in Dubai. Emirates Aviation University teaches engineering and management degrees, from about AED 86,000 a year. The Emirates Flight Training Academy trains pilots in about two years for US$220,500. Cabin crew are trained by the airlines for free.
+## Which route is yours?
+- **Fly:** a commercial pilot licence from an academy. High cost, medical exam first, big reward later. [Pilot training](@pilot-training-in-dubai).
+- **Fix:** aeronautical or aircraft maintenance engineering. Steady work with a licence.
+- **Manage:** airline, airport and logistics management. Office and operations roles, and easier to change career from.
+- **Serve:** cabin crew. No degree needed. [Cabin crew courses](@cabin-crew-course-in-dubai).
+## Emirates Aviation University
+[[uni s=emirates-aviation-university]]
+The university is part of the Emirates Group and sits in Academic City. It teaches aeronautical, computer and software engineering, aviation management, and safety at master's level. [Full fees](@emirates-aviation-university-fees).
+## Other places
+Middlesex Dubai has an MBA in aviation management, and Khalifa University in Abu Dhabi teaches aerospace engineering at the highest academic level. For the wider picture, see the [aviation subject guide](/subjects/aviation).
+## Before you pay anyone
+Never pay for a promise of an airline job. No college can guarantee one. For pilot training, take a **Class 1 medical** first, because one eye or heart finding can end the plan.
+?? Does studying at Emirates Aviation University guarantee a job with Emirates?
+No. It helps you understand the industry and meet people, but hiring is separate.
+S: Emirates Flight Training Academy | https://www.emiratesflighttrainingacademy.com/en/admissions/
+S: Emirates Aviation University | https://www.eau.ac.ae
+=== pilot-training-in-dubai | pilot training in dubai | 1000 | 👨‍✈️
+T: Pilot training in Dubai: cost, time, medical and job odds
+D: What it takes to become a commercial pilot from Dubai: the academy, US$220,500 fee, Class 1 medical, licence and honest job prospects.
+M: sub=aviation
+A: Full pilot training at the Emirates Flight Training Academy takes about 104 weeks and costs US$220,500. You finish with a commercial licence, but not with a guaranteed airline job. Airlines then add type training and look at your hours.
+## The steps
+1. **Class 1 medical** from an approved aviation doctor. Do this before you pay a deposit.
+2. **Entry checks:** school certificate with maths and physics, good English, aptitude tests and an interview.
+3. **Ground school:** navigation, weather, law and aircraft systems.
+4. **Flying phase:** small aircraft first, then a light jet, plus simulators.
+5. **Licence and ratings:** commercial, instrument and multi-crew.
+6. **Airline selection:** a separate competition.
+## What it really costs
+The course fee covers training, but check for housing, exam retakes, extra flying hours and visas. Many students borrow. Work out the loan payment on a junior pilot's income, and again on no income for a year.
+## What pilots earn
+Naukrigulf shows an average of AED 32,665 a month for pilots in the UAE, but from only 13 reports. Captains on long-haul jets earn far more than new first officers. [Pilot salary](@pilot-salary-in-dubai).
+## Cheaper routes
+Some students train in India, South Africa, the Philippines or Europe and then convert the licence to the UAE's GCAA. Conversion takes exams and time, and airlines may prefer candidates from schools they know.
+?? What is the age limit for pilot training?
+Academies usually start at 17 or 18. Airlines have few strict upper limits, but starting after 30 leaves less time to earn back the cost.
+S: Emirates Flight Training Academy admissions | https://www.emiratesflighttrainingacademy.com/en/admissions/
+S: General Civil Aviation Authority | https://www.gcaa.gov.ae
+=== aviation-courses-in-dubai | aviation courses in dubai | 170 | 🛫
+T: Aviation courses in Dubai after Class 12
+D: Degrees and short courses in aviation management, aeronautical engineering, safety and airport operations, and how to pick one.
+M: sub=aviation
+A: After Class 12 with maths and physics you can take aeronautical engineering. With commerce or arts, take aviation management. If you want to start work quickly, look at airport operations, cargo or ticketing certificates, which take weeks and not years.
+## Match your school subjects to a course
+- **Physics and maths:** aeronautical engineering, aircraft maintenance, pilot training
+- **Commerce:** aviation or logistics management, airline finance
+- **Arts:** cabin crew, customer service, airport operations
+- **Computing:** aviation software, data and cyber security
+## Degree or licence?
+An engineering degree lets you design and manage. A **maintenance licence** (CAR-66 or Part-66) lets you sign that an aircraft is safe to fly. Some students do both. If you love tools more than theory, ask about the licence route first.
+## Short courses worth the money
+IATA certificates in ground operations, cargo, dangerous goods and ticketing are known across the industry. They help you get an interview, though they don't replace experience.
+## Where the jobs are
+Dubai's two airports, Emirates, flydubai, dnata and dozens of cargo firms hire for the ground as well as the air. Ground roles start lower but are easier to enter.
+?? Is aviation management a good degree?
+It is useful if you are sure about the industry. If you are not, a business degree with an airline internship keeps more doors open.
+S: IATA training | https://www.iata.org/en/training/
+R: aviation-colleges-in-dubai, emirates-aviation-university-fees
+=== cabin-crew-course-in-dubai | cabin crew course in dubai | 140 | 🧳
+T: Cabin crew courses in Dubai: do you need one?
+D: Airlines train their own crew for free. See Emirates' requirements, what private cabin crew courses are good for and what the job pays.
+M: sub=aviation topic=work
+A: You don't need a cabin crew course to become cabin crew. Emirates, flydubai, Etihad and others train new crew themselves at no cost. A private course can improve your grooming, English and interview skills, but it doesn't get you hired.
+## What Emirates asks for
+- At least 21 years old when you join
+- At least 160 cm tall, and able to reach 212 cm on tiptoes
+- High school certificate and fluent English
+- At least one year in hospitality or customer service
+- No visible tattoos in uniform
+## A better way to spend the money
+Spend six months in a hotel, café or shop where you deal with guests all day. It pays you, counts as experience and gives you true stories for the interview. A short first-aid course and a swimming certificate also help.
+## If you still want a course
+Choose one with an IATA certificate and practical training, and ask how many of last year's students were hired, by which airline. Leave if they promise a job or ask for a "placement fee".
+## Pay
+Crew report about AED 10,698 a month on average, and AED 9,321 in their first year, mostly tax free. Many airlines add shared housing and transport.
+?? Can I become cabin crew after Class 12?
+Yes, once you are 21 and have a year of customer service. Use the years between for a diploma or hotel work.
+S: Emirates Group careers: cabin crew | https://www.emiratesgroupcareers.com/cabin-crew/
+S: Naukrigulf cabin crew salaries | https://www.naukrigulf.com/salaries/cabin-crew-salary-in-uae
+=== engineering-colleges-in-dubai | engineering colleges in dubai | 720 | ⚙️
+T: Engineering colleges in Dubai compared: fees, entry, branches
+D: BITS Pilani, Heriot-Watt, Birmingham, Manipal, RIT and more for engineering in Dubai, with fees, entry marks and which branch to choose.
+M: sub=engineering
+A: The best-known engineering colleges in Dubai are BITS Pilani, Heriot-Watt, Birmingham, RIT Dubai, Manipal and Wollongong. Tuition runs from about AED 45,700 a year for evening courses to over AED 146,000 at Birmingham. BITS and Manipal suit Indian-curriculum students, and Heriot-Watt suits A levels.
+[[unis c=AE city=dubai sub=engineering n=16 cap=Engineering_in_Dubai]]
+## Picking a college
+- **BITS Pilani:** strong name in India, a demanding timetable and entry on Class 12 marks with 60% in physics, chemistry and maths.
+- **Heriot-Watt:** strong in civil, mechanical and architectural engineering, with degrees recognised by UK engineering bodies.
+- **RIT Dubai:** an American degree with paid work placements built in.
+- **Manipal:** seven day-time BTech branches at AED 64,050 a year, and evening BTech degrees for diploma holders at AED 49,875.
+## Picking a branch
+Civil has the most jobs. Computer science pays more in the first five years. Mechatronics and robotics are popular but have fewer adverts with that exact title. Electrical is a quiet winner, thanks to solar power and data centres.
+[[pay c=AE r=civil-engineer,mechanical-engineer,electrical-engineer,software-engineer,architect]]
+## Don't forget the licence
+To sign drawings you register with the Society of Engineers or the municipality. That needs an attested degree, so choose an accredited programme.
+?? Is BITS Pilani Dubai good for engineering?
+Yes, for students who want an Indian-style course and network in the Gulf. Read [is BITS Pilani Dubai worth it](@is-bits-pilani-dubai-worth-it).
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+S: BITS Pilani Dubai in KHDA directory | https://web.khda.gov.ae/en/Education-Directory/Higher-Education/Higher-Education-Details?CenterID=777
+=== engineering-in-uae | engineering in uae | 140 | 🏗️
+T: Study engineering in the UAE: Khalifa, AUS, UAEU or Dubai?
+D: Compare engineering across all emirates, from fully funded places at Khalifa University to private colleges, and see what engineers earn.
+M: sub=engineering city=
+A: If your maths and physics are excellent, apply first to Khalifa University, then AUS and UAE University. They lead the country's rankings and give scholarships. Dubai's branch campuses are the better answer if you want a British, Indian or American degree or need a second intake.
+[[unis c=AE sub=engineering ranked n=12 cap=Ranked_universities_teaching_engineering]]
+## What each region needs
+- **Abu Dhabi:** energy, petroleum, nuclear, aerospace
+- **Dubai:** construction, transport, building services, software
+- **Sharjah and the north:** manufacturing, marine, materials
+Choose a branch that fits where you would like to work.
+## Entry in short
+Khalifa asks for at least 80% in maths and one science, and IELTS 6.0. AUS asks for an 85% average and at least a B in maths and physics. Indian-style colleges look at your physics, chemistry and maths total.
+## First job, honestly
+Engineers in the UAE average AED 6,645 a month across all fields, and about AED 4,929 in the first year. Pay rises quickly after three to five years and a chartered title. A strong internship is worth more than a small difference in ranking.
+?? Which engineering is best for jobs in the UAE?
+Civil has by far the most adverts. Electrical, mechanical and software pay a little more on average.
+S: Khalifa University undergraduate admissions | https://www.ku.ac.ae/undergraduate-admissions
+S: AUS application requirements | https://www.aus.edu/admissions/bachelors-degrees/application-requirements
+=== business-schools-in-dubai | business schools in dubai | 880 | 💼
+T: Business schools in Dubai: from BBA to executive MBA
+D: Compare business schools in Dubai by level, fee and accreditation, from low-cost BBAs to London Business School and IIM Ahmedabad.
+M: sub=business
+A: Dubai has around 40 places to study business. For a first degree, compare AUD, Heriot-Watt, Middlesex, Wollongong and SP Jain. For an MBA, look at Manchester, Strathclyde, SP Jain, Hult and IIM Ahmedabad. London Business School mainly teaches executives here.
+[[unis c=AE city=dubai sub=business n=24 cap=Business_in_Dubai]]
+## Three labels that matter
+**AACSB, EQUIS and AMBA** are the main quality marks for business schools. A school with one has passed an outside review. Many good small schools have none, so treat a label as a plus and not a rule.
+## Choose by stage
+- **Just finished school:** a [BBA](@bba-in-dubai) or BSc with a clear track, such as accounting or finance.
+- **Working for two to five years:** an [MBA](@mba-in-dubai).
+- **Ten years in, leading people:** an [executive MBA](@executive-mba-dubai).
+- **Changing field:** a one-year [master's](@masters-in-dubai) in finance, marketing or data.
+## What pays off
+Internships in term time, a second language and real numbers in your CV. "Managed the club's AED 20,000 budget" says more than "strong leadership skills".
+?? Which business school in Dubai is best?
+For global name, London Business School and INSEAD in Abu Dhabi. For value at bachelor's level, compare Middlesex, Manipal and Symbiosis.
+S: AACSB accredited schools | https://www.aacsb.edu/accredited
+=== bba-in-dubai | bba in dubai | 320 | 📊
+T: BBA in Dubai: fees, best options and what comes after
+D: Yearly fees for a BBA or business bachelor's in Dubai, how to choose a major and what graduates do next.
+M: sub=business
+A: A BBA or business bachelor's in Dubai costs from about AED 42,000 a year at Symbiosis to over AED 100,000 at AUD. Middlesex charges AED 64,557 and Manipal AED 55,020 for the day course. It takes three years at UK and Indian campuses and four at American-style ones.
+[[unis c=AE city=dubai sub=business sort=fee n=16 cap=Business_bachelor's_by_fee]]
+## Three years or four?
+Three-year degrees save a year of fees and rent. Four-year degrees give you general courses and more time for internships. If you plan a master's in the USA or Canada, ask whether a three-year degree is enough for them.
+## The major matters
+- **Accounting and finance:** the clearest path to a first job, with ACCA or CFA on top
+- **Business analytics:** good if you like numbers and code
+- **Marketing:** choose it only if you will build a portfolio
+- **General management:** flexible, but the hardest to sell at 21
+## SP Jain's city-to-city BBA
+SP Jain's BBA moves between Singapore, Dubai and Sydney. The January 2027 intake pays US$28,300 for its first year in Singapore and US$30,800 for the Dubai year. It is exciting, and expensive. [See the fees](@sp-jain-dubai-fees).
+?? Is a BBA enough to get a job in Dubai?
+Yes for entry roles such as sales, accounts and coordination, at roughly AED 3,500 to 6,000 a month. An internship lifts your chances more than your grade.
+S: Middlesex University Dubai fees | https://www.mdx.ac.ae/studentfinance/tuition-fees
+S: SP Jain BBA fees | https://www.spjain.org/programs/undergraduate/bba/fees
+=== accounting-courses-in-dubai | accounting courses in dubai | 260 | 🧾
+T: Accounting courses in Dubai: degree, ACCA, CMA or CPA?
+D: Which accounting qualification to choose in Dubai, how long each takes, what they cost and what accountants earn.
+M: sub=business
+A: For a career in accounting, take a degree with ACCA exemptions if you have just finished school, or go straight to ACCA, CMA or CPA if you already have a degree. Accountants in the UAE average AED 4,896 a month, and a professional title moves you well above that.
+## Which title for which job
+- **ACCA:** audit and general accounting, known across the Gulf, the UK and South Asia. About 13 exams, minus exemptions.
+- **CMA:** management accounting inside companies. Two exams.
+- **CPA:** American firms and US reporting. Four exams, and rules on credit hours.
+- **CFA:** investment and analysis. It is not an accounting title.
+## Degrees that shorten the road
+Middlesex teaches a BA in Accounting and Finance at AED 64,557 a year. Manipal's BCom with ACCA costs AED 47,250 plus AED 12,600 for the ACCA part, and the exam fees are extra. Ask each university for its written list of exemptions.
+## New skills employers ask for
+Corporate tax arrived in the UAE in 2023 and VAT in 2018, so tax knowledge is in demand. Add good Excel, one accounting system and basic data tools.
+[[pay c=AE r=accountant,financial-analyst,business-analyst]]
+?? How long does ACCA take in Dubai?
+Most people take two to three years while working. A related degree can remove up to nine exams.
+S: ACCA | https://www.accaglobal.com
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+R: accountant-salary-in-dubai, bba-in-dubai
+=== architecture-in-dubai | architecture in dubai university | 140 | 📏
+T: Study architecture in Dubai: five years, studio life, licence
+D: Universities for architecture in Dubai, Sharjah and Ajman, with fees, portfolio advice and what happens after the degree.
+M: sub=architecture
+A: Architecture in the UAE is normally a five-year degree. AUD, Canadian University Dubai, Manipal and Heriot-Watt teach it in Dubai, and AUS in Sharjah and Ajman University are strong choices close by. Manipal's BArch costs AED 64,050 a year.
+[[unis c=AE sub=architecture n=12 cap=Architecture_in_the_UAE]]
+## Architecture or architectural engineering?
+Architects design space and lead the idea. Architectural engineers make buildings stand up, stay cool and work. The second is a four-year engineering degree with stronger entry in maths and a slightly easier first job.
+## Your portfolio
+Ten to fifteen pages are enough. Show how you think: sketches from life, a model, photos you took and one idea you improved over several tries. Computer renders are not needed. AUS asks architecture applicants for a portfolio.
+## The hidden costs
+Models, printing, software and a strong laptop can add several thousand dirhams a year. Ask about studio space at night, because you will use it.
+## Working afterwards
+Architects average AED 7,027 a month in the UAE, and AED 5,092 at the start. Skills in BIM software get you hired faster. Check that a UAE degree meets the rules of the country where you want to register.
+?? Do I need physics to study architecture?
+Often yes, together with maths. AUS asks for maths and one science subject.
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+S: AUS application requirements | https://www.aus.edu/admissions/bachelors-degrees/application-requirements
+=== psychology-in-dubai | psychology in dubai university | 140 | 🧠
+T: Study psychology in Dubai: degrees, fees and real careers
+D: Where to study psychology in Dubai, from Middlesex to Heriot-Watt, why accreditation matters and what you can do with it.
+M: sub=humanities
+A: Middlesex, Heriot-Watt, Murdoch, Birmingham, Curtin and Manipal all teach psychology in Dubai. Fees run from about AED 55,000 a year at Manipal to AED 67,785 at Middlesex and much more at Birmingham. A bachelor's alone does not make you a psychologist.
+## Why accreditation decides everything
+If you may want to become a clinical or educational psychologist, choose a degree accredited by a professional body, such as the British Psychological Society for UK degrees or the Australian council for Australian ones. Without it, your next step abroad gets much harder.
+## The ladder
+1. **Bachelor's:** three to four years
+2. **Master's** in clinical, counselling or educational psychology
+3. **Supervised practice**
+4. **Licence** from DHA, DoH, or the community authority for social care roles
+## Jobs with only a bachelor's
+Human resources, recruitment, user research, school support, marketing research and learning support. These are good jobs, and none of them is "therapist".
+## Middlesex's combinations
+Middlesex offers psychology with counselling skills, criminology, education, HRM and marketing. Combinations help you explain your degree to employers outside health.
+?? Is psychology a good career in the UAE?
+Demand for school counsellors and clinical psychologists is growing. The path takes six years or more, so plan the money for a master's too.
+S: Middlesex University Dubai fees | https://www.mdx.ac.ae/studentfinance/tuition-fees
+S: British Psychological Society | https://www.bps.org.uk
+=== fashion-design-courses-in-dubai | fashion design courses in dubai | 390 | 👗
+T: Fashion design courses in Dubai: ESMOD, DIDI, Marangoni
+D: Compare fashion schools in Dubai by degree, fee and style of teaching, and learn how to build a portfolio that gets you in.
+M: sub=design
+A: Three names stand out for fashion in Dubai: ESMOD, the French fashion school in Academic City, the Dubai Institute of Design and Innovation (DIDI) in Dubai Design District, and Istituto Marangoni, the Italian school. AUD and others teach fashion within wider design degrees.
+[[unis only=esmod-dubai,didi,istituto-marangoni-dubai,american-university-in-dubai,vcuarts-qatar cap=Fashion_and_design_schools]]
+## How they feel
+**ESMOD** teaches pattern cutting and sewing the French way, with a foundation year at AED 75,000. **DIDI** treats fashion as one of several design fields, and pushes ideas and technology. **Marangoni** leans towards styling, luxury and the business of fashion.
+## Can you sew, sketch or sell?
+Fashion has more jobs in buying, merchandising, e-commerce and marketing than in design. If you love clothes but not the sewing machine, look at fashion business instead.
+## A portfolio in six weeks
+- Week 1 and 2: fill a sketchbook with what people really wear in your city
+- Week 3: pick one theme and research it
+- Week 4 and 5: draw a small collection, and make one piece, even badly
+- Week 6: photograph everything in daylight and write two lines for each page
+?? Can I study fashion in Dubai without drawing skills?
+Yes. Foundation courses teach drawing. Curiosity and finished work matter more.
+S: ESMOD Dubai | https://www.esmod-dubai.com
+S: DIDI | https://didi.ac.ae
+R: didi-dubai-fees, interior-design-courses-in-dubai
+=== interior-design-courses-in-dubai | interior design courses in dubai | 720 | 🛋️
+T: Interior design courses in Dubai: degrees and certificates
+D: From AED 56,175-a-year degrees to evening certificates: how to study interior design in Dubai and find work with it.
+M: sub=design
+A: For a career, take a four-year degree at Manipal (AED 56,175 a year), AUD, DIDI, Heriot-Watt or Ajman University (AED 1,573 per credit hour). For your own home or a quick career test, take an evening certificate first. Interior designers in the UAE average AED 5,827 a month.
+## Degree, diploma or certificate?
+- **Degree:** needed for design firms, visas that ask for a bachelor's, and any later master's
+- **Diploma, one to two years:** for people who already work near the field, such as sales in furniture or fit-out
+- **Certificate, weeks to months:** colour, space planning and one software tool
+## What employers test
+They open your portfolio, then ask about software: AutoCAD, SketchUp or Revit, 3ds Max and a renderer. They also ask about budgets and site visits. A beautiful render of an impossible room is a common reason to say no.
+## Where the work is
+Hotels, restaurants, villas and shops, all year round. Many designers start in fit-out companies, which teach you materials and deadlines fast.
+[[pay c=AE r=graphic-designer,architect x=interior-designer cap=Design_pay_in_the_UAE]]
+?? Is interior design a good career in Dubai?
+Yes, if you accept a modest start of about AED 4,400 a month and keep improving your portfolio.
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+S: Ajman University fee booklet | https://www.ajman.ac.ae/upload/files/financial_documents/2026-27/Booklet_2026-2027_V02.pdf
+=== graphic-design-courses-in-dubai | graphic design courses in dubai | 260 | 🖌️
+T: Graphic design courses in Dubai: from beginner to degree
+D: Where to learn graphic design in Dubai, how a degree differs from a short course and how to get your first paid work.
+M: sub=design
+A: You can learn graphic design in Dubai through a bachelor's degree at places such as AUD, DIDI, SAE or Middlesex, or through short software courses. A degree teaches you to think, and a short course teaches you to use tools. Employers want to see both in your portfolio.
+[[unis c=AE city=dubai sub=design n=12 cap=Design_degrees_in_Dubai]]
+## Will AI take the job?
+AI tools now do quick banners and simple images. Designers who can listen to a client, build a system and explain a choice are still hired. Learn the tools, and learn typography and layout first.
+## Four projects to put in your portfolio
+1. A brand for a real small shop near you
+2. A menu or poster in Arabic **and** English
+3. An app screen that solves one annoying problem
+4. A redesign of something ugly, with your reasons
+Bilingual layout is rare and valuable here.
+## Pay
+Graphic designers report AED 4,809 a month on average in the UAE, and AED 3,714 in the first year. Designers who move into user experience or motion usually earn more.
+?? Can I be a graphic designer without a degree in Dubai?
+Yes, with a strong portfolio. Some work visas and larger companies still ask for a bachelor's.
+S: Naukrigulf graphic designer salaries | https://www.naukrigulf.com/salaries/graphic-designer-salary-in-uae
+=== hospitality-courses-in-dubai | hospitality courses in dubai | 590 | 🏨
+T: Hospitality courses in Dubai: where hotel careers start
+D: Hotel schools and hospitality degrees in Dubai and Abu Dhabi, what they cost, paid internships and first jobs.
+M: sub=hospitality
+A: Hospitality courses in Dubai run from short certificates to full degrees, with paid internships in real hotels. Les Roches in Abu Dhabi is the luxury option at AED 227,200 a year. Many students do just as well with a business or hospitality degree at a third of that price plus hotel experience.
+[[unis c=AE sub=hospitality n=10 cap=Hospitality_and_tourism_in_the_UAE]]
+## What you learn
+Front desk, food and beverage, housekeeping, events, revenue and people management. The first year is practical: you will carry trays and make beds, so that you can manage people who do.
+## Is an expensive hotel school worth it?
+It buys you a network and a fast start with luxury groups. If the fee means heavy debt, compare it with starting in a hotel at 18 and studying part time. After five years, many managers can't remember who took which road.
+## Work while you study
+Hotels, restaurants and events are the easiest places for students to find legal part-time work. [How permits work](@part-time-work-permit-uae).
+?? Do hospitality courses include a hotel job?
+Good ones include an internship, often with a small salary, meals and transport. No course should promise a permanent job.
+S: Les Roches | https://lesroches.edu
+R: hotel-management-courses-in-dubai, part-time-jobs-in-dubai
+=== hotel-management-courses-in-dubai | hotel management courses in dubai | 170 | 🛎️
+T: Hotel management courses in Dubai after Class 12
+D: A step-by-step look at hotel management in Dubai: entry, fees, a typical week, internships and promotion to manager.
+M: sub=hospitality
+A: You can enter hotel management straight after Class 12 with average marks, good English and a friendly interview. A degree takes three to four years. Expect to become a supervisor two or three years after graduation, and a department head after six to eight.
+## A typical week in year one
+Two days of theory, such as costs, hygiene and service. Two days in a training kitchen or mock hotel. One day of language or computing. Many students then work a weekend event shift.
+## Skills that get you promoted
+- Staying polite when a guest is wrong
+- Knowing your numbers: occupancy, average rate and food cost
+- A third language, such as Russian, Chinese or French
+- Turning up early, every time
+## Career steps
+Guest service agent, supervisor, assistant manager, department head, then hotel manager. International chains move good people between countries, and your staff discount follows you.
+## Is it right for you?
+You will work evenings, weekends and holidays, when others rest. If that sounds fine, the job is lively and hard to replace with a machine. If not, look at [business](@bba-in-dubai) and keep hotels as a specialism.
+?? What salary do hotel management graduates get in Dubai?
+Entry-level pay is modest, but many employers add a room, meals and transport, which are worth a lot in Dubai.
+R: hospitality-courses-in-dubai, bba-in-dubai
+=== digital-marketing-courses-in-dubai | digital marketing courses in dubai | 1000 | 📱
+T: Digital marketing courses in Dubai: which ones get you hired?
+D: Free, short and degree-level digital marketing courses in Dubai, what each is worth and a 90-day plan to get your first client.
+M: sub=media
+A: Start with free certificates from Google, Meta and HubSpot, then pay only for a course that makes you run real campaigns with real money. A degree in marketing or communication is worth it if you also want a visa, a network or a manager's job later.
+## Three levels
+- **Free, 20 to 40 hours:** Google Ads and Analytics, Meta Blueprint, HubSpot content marketing
+- **Paid, 6 to 12 weeks:** a Dubai training centre with a KHDA permit, live projects and feedback
+- **Degree, 1 to 4 years:** a bachelor's at Middlesex, Curtin or Murdoch, or a master's in digital marketing
+## Questions for a training centre
+1. Will I spend a real advertising budget? How much?
+2. Who teaches it, and what do they run today?
+3. Can I see three student projects?
+4. Is the certificate KHDA-attested?
+## A 90-day plan
+In the first month, take the free courses. In the second, run a small shop's page for free, with permission to share the numbers. In the third, write up what you did, with before and after figures, and send it to twenty companies.
+## Pay
+Marketing managers in the UAE report AED 9,526 a month on average. Junior posts begin around half of that. Arabic is the skill that raises an offer fastest.
+?? Is digital marketing still a good career?
+Yes, but basic posting is a crowded field. Analytics, paid search and bilingual content are where people are still short.
+S: Google Skillshop | https://skillshop.withgoogle.com
+S: Naukrigulf marketing manager salaries | https://www.naukrigulf.com/salaries/marketing-manager-salary-in-uae
+=== cyber-security-courses-in-dubai | cyber security courses in dubai | 480 | 🔐
+T: Cyber security courses in Dubai: degree or certificate first?
+D: Cyber security degrees and certificates in Dubai compared, with fees, the skills employers test and a plan for beginners.
+M: sub=computing
+A: If you have just finished school, take a computing degree with a security track. Middlesex teaches Cyber Security and Digital Forensics at AED 64,557 a year, and Ajman University offers a cyber security degree at AED 1,531 per credit hour. If you already work in IT, a certificate such as Security+ or CEH is faster.
+## Places that teach it
+[[unis c=AE sub=computing n=14 cap=Computing_and_IT_in_the_UAE]]
+## Certificates in the right order
+1. **CompTIA Network+ and Security+** for the basics
+2. **A practical one**, such as eJPT, or many hours in online labs
+3. **CEH**, which local job adverts often name
+4. **CISSP or CISM** after about five years of work
+## Build your own lab
+An old laptop, two virtual machines and a free practice platform teach you more than slides. Write short reports of what you broke and how you fixed it. That is what an interviewer wants to read. Only test systems you own or have permission to test. UAE cybercrime law is strict.
+## Who hires
+Banks, telecoms, energy companies, airlines and government suppliers. Many public-sector roles are for citizens, so expats should aim at banks and consultancies first.
+?? Is cyber security in demand in the UAE?
+Yes. Companies face constant attacks and strict rules. Beginners still need proof of hands-on skill.
+S: Middlesex University Dubai fees | https://www.mdx.ac.ae/studentfinance/tuition-fees
+=== artificial-intelligence-courses-in-dubai | artificial intelligence courses in dubai | 110 | 🤖
+T: AI courses in Dubai and Abu Dhabi: from first code to MBZUAI
+D: Where to study artificial intelligence in the UAE, from fully funded MBZUAI degrees to bachelor's options and short courses.
+M: sub=computing
+A: The UAE's best place for AI is MBZUAI in Abu Dhabi, a university that teaches only artificial intelligence and funds its research master's and PhD students. For a first degree, compare Middlesex, Manipal, Heriot-Watt, Ajman University and Al Ain University. Short courses help professionals, not beginners.
+[[unis only=mbzuai,khalifa-university,manipal-dubai,middlesex-university-dubai,heriot-watt-university-dubai,ajman-university,al-ain-university,university-of-birmingham-dubai cap=Where_to_study_AI]]
+## Bachelor's fees to compare
+- Manipal's BTech in Robotics and AI: AED 64,050 a year
+- Middlesex's BSc in AI and Data Science: AED 64,557 a year
+- Al Ain University's AI and Robotics: AED 1,300 to 1,500 per credit hour
+- Ajman University's AI degree: AED 1,531 per credit hour
+## The maths question
+AI at university is mostly linear algebra, probability and programming. If you like using AI tools but not maths, study business analytics or design with technology instead.
+## Free start
+Learn Python, then take one full free course in machine learning and finish a small project with data you collected yourself. You will know within two months whether you enjoy it.
+?? Is MBZUAI free?
+Its research MSc and PhD students get tuition, a stipend and travel support. Some applied master's programmes charge fees. See [the MBZUAI scholarship](@mbzuai-scholarship).
+S: MBZUAI fees and funding | https://mbzuai.ac.ae/admissions/fees-funding-and-scholarships
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+=== b-ed-in-dubai | b.ed in dubai | 390 | 🍎
+T: B.Ed in Dubai: teaching degrees for the UAE and home
+D: Where to study education in Dubai and the UAE, how a B.Ed differs from a PGCE and what schools and KHDA ask for.
+M: sub=education
+A: A full B.Ed is less common in Dubai than in India. Emirates College for Advanced Education, UAE University, Al Ain University and some branch campuses teach education degrees. If you already have a bachelor's, a one-year PGCE or postgraduate diploma is the quicker way into a classroom.
+## Two different needs
+- **To teach in the UAE:** schools want a bachelor's in your subject plus a teaching qualification.
+- **To teach in India:** you need an NCTE-recognised B.Ed. A UAE teaching diploma is not a substitute, so ask before you enrol.
+## Options in the UAE
+[[unis c=AE sub=education n=14 cap=Education_degrees_in_the_UAE]]
+Al Ain University runs a Postgraduate Professional Diploma in Teaching at AED 1,000 per credit hour, and a bachelor's in special education at AED 1,200 to 1,300 per credit hour.
+## Shortages worth knowing
+Schools struggle to find teachers of physics, maths and special needs. If you enjoy one of these, say so early in your studies and choose your practice school to match.
+?? Can I teach in Dubai with only a B.Ed?
+A B.Ed counts as a degree with a teaching qualification at many schools. The regulator approves each teacher by subject, so your subject must match.
+S: Al Ain University fees | https://aau.ac.ae/en/admission/financial-info/financial-information
+S: KHDA | https://web.khda.gov.ae
+R: pgce-in-dubai, teaching-courses-in-dubai, teacher-salary-in-dubai
+=== pgce-in-dubai | pgce in dubai | 170 | 👩‍🏫
+T: PGCE in Dubai: who offers it, cost and QTS explained
+D: How to earn a PGCE while living in Dubai, the difference between PGCE, PGCEi and QTS, and what British schools ask for.
+M: sub=education
+A: You can earn a PGCE from Dubai in two ways: in person with a UK university campus, or online through a UK university while you practise in a local school. Most of these are international PGCEs, which are valued by schools here but do **not** give Qualified Teacher Status (QTS) for England.
+## Three labels, one confusing topic
+- **PGCE:** an academic award at postgraduate level
+- **PGCEi or iPGCE:** the international version, usually without QTS
+- **QTS:** the legal status to teach in state schools in England. It needs assessed teaching.
+British schools in Dubai like QTS, and many accept a PGCEi with good experience.
+## What to ask a provider
+1. Will I get QTS, and if not, how can I add it?
+2. Who finds my practice school?
+3. How many observed lessons are there?
+4. Does the KHDA teacher process accept it for my subject?
+## What it costs
+Budget roughly the price of half a master's, and ask about paying monthly. A PGCE often carries credits you can use towards a full master's in education later.
+## Is it worth it?
+If you already teach on a local contract, a PGCE is one of the few courses that can change your salary band within a year.
+?? Can I do a PGCE without a degree?
+No. You need a bachelor's first, ideally in the subject you want to teach.
+S: UK government: qualified teacher status | https://www.gov.uk/guidance/qualified-teacher-status-qts
+=== teaching-courses-in-dubai | teaching courses in dubai | 170 | 📓
+T: Teaching courses in Dubai for career changers and parents
+D: Teaching assistant, CELTA, Montessori, PGCE and more: which teaching course fits your degree, time and budget in Dubai.
+M: sub=education
+A: Without a degree, start with a teaching assistant or early-years certificate. With a degree, take a CELTA to teach English to adults, or a PGCE to teach in schools. Check what the school you want actually accepts before you book.
+## Match the course to the job
+- **Teaching assistant (Level 2 or 3):** a few months, a good way to test the job
+- **Early years or Montessori:** nurseries, ages 0 to 6
+- **CELTA:** four weeks full time, for adult English teaching anywhere in the world
+- **PGCE or PGDE:** school teaching, about a year
+- **SEN certificates:** learning support, in short supply
+## Volunteer first
+Ask a nursery or school if you can observe for a week. Schools run background checks, so bring your ID and a police clearance. You will learn quickly whether you like the noise.
+## For parents returning to work
+School hours match your children's, and staff often get a discount on fees. A teaching assistant job with a part-time course is a common way back.
+[[pay c=AE r=teacher]]
+?? Which teaching course is recognised in Dubai?
+For school teachers, a recognised degree plus a PGCE, B.Ed or equal qualification. CELTA is for language centres, not for class teachers.
+S: Cambridge CELTA | https://www.cambridgeenglish.org/teaching-english/teaching-qualifications/celta/
+R: b-ed-in-dubai, pgce-in-dubai
+=== bachelor-degree-in-dubai | bachelor degree in dubai | 170 | 🎓
+T: Bachelor's degree in Dubai: length, entry and total cost
+D: What a bachelor's in Dubai takes from start to finish: entry by school system, three or four years, and the full budget.
+A: A bachelor's degree in Dubai takes three years at UK, Indian and Australian-style campuses and four at American-style and engineering programmes. The total cost, with living, is about AED 300,000 to 500,000 for most students who don't live with family.
+## Entry by school system
+- **CBSE or ISC:** direct entry, often from 60 to 75%
+- **A levels:** two or three passes
+- **American diploma:** direct entry to American-style universities, sometimes with SAT. UK campuses may ask for a foundation year
+- **UAE national curriculum:** direct entry, depending on stream and average
+- **IB:** from about 24 points, higher for top courses
+## A three-year budget
+Take tuition of AED 64,557 a year at Middlesex and living costs of AED 55,000. That is about AED 359,000 in three years, plus visa and books. Living at home cuts it almost in half.
+## If you are below the entry mark
+A foundation year costs AED 34,125 at Manipal and AED 51,559 at Middlesex. It is a real year of study, not a punishment, and it leads to the same degree.
+## Pick your direction
+Read our [subject guides](/subjects), then let the [matching tool](/match) suggest universities that fit your grades and budget.
+?? Can I work while doing a bachelor's in Dubai?
+Yes, part time and with the right permit. [Part-time jobs for students](@part-time-jobs-in-dubai-for-students).
+S: Middlesex University Dubai fees | https://www.mdx.ac.ae/studentfinance/tuition-fees
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+=== diploma-courses-in-dubai | diploma courses in dubai | 260 | 📜
+T: Diploma courses in Dubai: when a diploma beats a degree
+D: What a diploma in Dubai is worth, how it leads to a degree, where to study and which "diplomas" to avoid.
+A: A higher-education diploma in Dubai takes one to two years, costs less than a degree and can let you join the second year of a bachelor's. It is a smart start if your grades are low, your budget is tight or you want to work soon.
+[[unis c=AE level=diploma n=16 fee=diploma cap=Universities_with_diploma_programmes]]
+## Two very different things share the name
+A **university diploma** carries credits and leads to a degree. A **training-centre diploma** proves you attended a course. Ask one question: "Which university accepts this for year two, in writing?"
+## Good uses of a diploma
+- Business, IT and media, with a switch into year two at Murdoch, Curtin or SAE
+- Engineering diplomas, followed by an evening BTech at Manipal, which takes three years
+- Early childhood and health support, where jobs ask for exactly that
+## Poor uses
+Don't take a diploma hoping it will count as a bachelor's for a visa or licence. For skilled-worker levels, authorities look for a degree or for proof of skill, and not only a diploma.
+?? Can I get a job in Dubai with a diploma?
+Yes in IT support, hospitality, sales, design and technical trades. Your salary will rise faster once you complete a degree.
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+=== short-courses-in-dubai | short courses in dubai | 480 | ⏱️
+T: Short courses in Dubai worth paying for
+D: The short courses in Dubai that help with jobs, what they cost in time, how to check a training centre and what to learn for free instead.
+A: Pay for a short course when it gives you a recognised title, live practice or an exam you need, such as first aid, PMP, IELTS preparation or a food-safety card. Learn general skills such as Excel, coding basics and design tools online for free first.
+## Worth paying for
+- **First aid and lifeguarding:** opens event, school and pool jobs
+- **Food hygiene:** needed in kitchens
+- **PMP or CAPM:** for project roles
+- **IATA certificates:** for airlines and cargo
+- **Arabic for beginners:** the best return for anyone who wants to stay in the Gulf
+## Learn free first
+Spreadsheets, basic Python, Canva, public speaking and typing. Local libraries, YouTube and university websites cover these well.
+## Check the centre
+1. Look for a KHDA training permit.
+2. Read the newest reviews, not the best ones.
+3. Ask to sit in on ten minutes of a class.
+4. Pay by card, and get a refund rule in writing.
+## A note on visas
+Short courses don't give you a student visa. People usually take them on a residence visa or while visiting family.
+?? Are short course certificates accepted by employers?
+Employers trust the ones with an outside exam. Certificates of attendance mostly show that you are curious, which is still something.
+S: KHDA | https://web.khda.gov.ae

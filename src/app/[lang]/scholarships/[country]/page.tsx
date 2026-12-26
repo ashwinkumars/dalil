@@ -11,6 +11,7 @@ import { scholarshipRows } from "@/lib/scholarships";
 import { filterLabels } from "@/lib/filter-labels";
 import { ScholarshipFinder } from "@/components/ScholarshipFinder";
 import { PageHeader } from "@/components/PageHeader";
+import { PostLinks } from "@/components/PostLinks";
 import { Container, JsonLd } from "@/components/ui";
 
 export const dynamicParams = false;
@@ -44,6 +45,7 @@ export default async function Page({ params }: PageProps<"/[lang]/scholarships/[
         </nav>
         <p className="mt-8 text-xs text-muted">{v.contentEnglish}</p>
       </Container>
+      <Container className="pb-12"><PostLinks lang={lang} d={d} country={g.id} topics={["scholarship"]} n={9} /></Container>
     </>
   );
 }

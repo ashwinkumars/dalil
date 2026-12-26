@@ -10,6 +10,7 @@ import { countryName } from "@/data/countries";
 import { feeStats, local, yearCost } from "@/lib/big4";
 import { Faq } from "@/components/Faq";
 import { PageHeader } from "@/components/PageHeader";
+import { PostLinks } from "@/components/PostLinks";
 import { Container, PrimaryLink } from "@/components/ui";
 
 export const dynamicParams = false;
@@ -77,6 +78,7 @@ export default async function Page({ params }: PageProps<"/[lang]/cost/[country]
           {gulf.filter((x) => x.id !== g.id).map((x) => <Link key={x.id} href={`/${lang}/cost/${x.slug}`} className="btn-pop inline-flex min-h-11 items-center rounded-full bg-white px-4 text-sm font-bold">{x.emoji} {countryName(x.id, htmlLang[lang])}</Link>)}
         </nav>
       </Container>
+      <Container className="pb-12"><PostLinks lang={lang} d={d} country={g.id} topics={["cost"]} n={6} /></Container>
     </>
   );
 }

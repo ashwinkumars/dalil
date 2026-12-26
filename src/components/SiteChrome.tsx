@@ -15,21 +15,32 @@ export function Header({ lang, d }: { lang: Locale; d: Dict }) {
   const primary = [
     { href: p("/universities"), label: d.nav.universities, emoji: "🎓" },
     { href: p("/countries"), label: d.v4.nav_countries, emoji: "🌍" },
-    { href: p("/compare"), label: d.common.compare, emoji: "⚖️" },
+    { href: p("/rankings"), label: d.n1.navRank, emoji: "🏆" },
+    { href: p("/subjects"), label: d.n1.navSubj, emoji: "📚" },
+    { href: p("/life"), label: d.n1.navLife, emoji: "🏙️" },
     { href: p("/scholarships"), label: d.v3.nav_scholarships, emoji: "🏅" },
-    { href: p("/virtual-tours"), label: d.v3.nav_tours, emoji: "🥽" },
     { href: p("/careers"), label: d.v3.nav_careers, emoji: "🚀" },
+    { href: p("/compare"), label: d.common.compare, emoji: "⚖️" },
+  ];
+  /** Second row on large screens: everything else people look for by name */
+  const more = [
     { href: p("/parents"), label: d.nav.parents, emoji: "👨‍👩‍👧" },
+    { href: p("/virtual-tours"), label: d.v3.nav_tours, emoji: "🥽" },
+    { href: "/en/blog", label: d.n1.navBlog, emoji: "📖" },
+    { href: p("/faq"), label: d.n1.navFaq, emoji: "❓" },
+    { href: p("/alumni"), label: d.n1.navAlumni, emoji: "🎓" },
   ];
   const all = [
     { href: p("/apply"), label: d.ap.nav, emoji: "📝" },
     ...primary,
+    ...more,
     { href: p("/checklist"), label: d.r2.navChecklist, emoji: "✅" },
     { href: p("/student-loans"), label: d.r2.navLoans, emoji: "🏦" },
     { href: p("/employer-sponsorship"), label: d.r2.navSponsor, emoji: "🤝" },
     { href: p("/deadlines"), label: d.nav.deadlines, emoji: "🗓️" },
     { href: p("/cost-calculator"), label: d.nav.cost, emoji: "🧮" },
     { href: p("/match"), label: d.nav.match, emoji: "✨" },
+    { href: p("/for-universities"), label: d.n1.navForUni, emoji: "🏛️" },
     { href: p("/about"), label: d.nav.about, emoji: "ℹ️" },
     { href: p("/contact"), label: d.common.talkToHuman, emoji: "💬" },
   ];
@@ -60,6 +71,11 @@ export function Header({ lang, d }: { lang: Locale; d: Dict }) {
           <MobileMenu items={all} cta={{ href: p("/match"), label: d.common.startMatch }} labels={{ menu: d.nav.menu, close: d.nav.close }} />
         </div>
       </div>
+      <nav className="hidden border-t border-night/10 bg-sand-50 xl:block" aria-label="More">
+        <div className="mx-auto flex max-w-7xl items-center gap-1 px-4 sm:px-6">
+          {[...more, { href: p("/for-universities"), label: d.n1.navForUni, emoji: "🏛️" }, { href: p("/about"), label: d.nav.about, emoji: "ℹ️" }].map((i) => <Link key={i.href} href={i.href} className="inline-flex h-9 items-center gap-1.5 rounded-full px-3 text-sm font-medium text-night/80 hover:bg-gold hover:text-night"><span aria-hidden>{i.emoji}</span>{i.label}</Link>)}
+        </div>
+      </nav>
     </header>
   );
 }
@@ -82,6 +98,12 @@ export function Footer({ lang, d }: { lang: Locale; d: Dict }) {
           <FLink href={p("/virtual-tours")}>{d.v3.nav_tours}</FLink>
           <FLink href={p("/scholarships")}>{d.v3.nav_scholarships}</FLink>
           <FLink href={p("/careers")}>{d.v3.nav_careers}</FLink>
+          <FLink href={p("/rankings")}>{d.n1.navRank}</FLink>
+          <FLink href={p("/subjects")}>{d.n1.navSubj}</FLink>
+          <FLink href={p("/life")}>{d.n1.navLife}</FLink>
+          <FLink href={p("/faq")}>{d.n1.navFaq}</FLink>
+          <FLink href="/en/blog">{d.n1.navBlog}</FLink>
+          <FLink href={p("/alumni")}>{d.n1.navAlumni}</FLink>
           <FLink href={p("/cost-calculator")}>{d.nav.cost}</FLink>
           <FLink href={p("/compare")}>{d.common.compare}</FLink>
           <FLink href={p("/deadlines")}>{d.nav.deadlines}</FLink>
@@ -109,6 +131,7 @@ export function Footer({ lang, d }: { lang: Locale; d: Dict }) {
           <p>{fmt(d.footer.rights, { year })}</p>
           <p className="flex flex-wrap gap-x-5 gap-y-2 [&_a]:inline-flex [&_a]:min-h-8 [&_a]:items-center">
             <Link href={p("/privacy")} className="hover:text-white">{d.r2.pvT}</Link>
+            <Link href={p("/for-universities")} className="hover:text-white">{d.n1.navForUni}</Link>
             <Link href={p("/about")} className="hover:text-white">{d.nav.about}</Link>
             <Link href={p("/contact")} className="hover:text-white">{d.common.talkToHuman}</Link>
           </p>

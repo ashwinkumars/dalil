@@ -11,6 +11,7 @@ import { universities } from "@/data/universities";
 import { loans } from "@/data/loans";
 import { CountryCosts } from "@/components/CountryCosts";
 import { estimateCost } from "@/lib/cost";
+import { SecurityNote } from "@/components/SecurityNote";
 import { PageHeader } from "@/components/PageHeader";
 import { Container, JsonLd, PrimaryLink, SectionTitle, UniCard } from "@/components/ui";
 
@@ -84,6 +85,7 @@ export default async function CountryHub({ params }: PageProps<"/[lang]/study-fr
           <PrimaryLink href={`/${lang}/match?c=${c.iso}`}>{d.countryHub.startHere} <ArrowRight className="flip-rtl size-4" aria-hidden /></PrimaryLink>
         </div>
       </PageHeader>
+      <Container className="pt-6"><SecurityNote lang={lang} d={d} /></Container>
 
       <Container className="py-10">
         <section className="card p-6">

@@ -9,6 +9,7 @@ import { emirates } from "@/data/emirates";
 import type { EmirateId } from "@/data/types";
 import { keyFacts } from "@/data/facts";
 import { universities } from "@/data/universities";
+import { SecurityNote } from "@/components/SecurityNote";
 import { PageHeader } from "@/components/PageHeader";
 import { Container, JsonLd, SectionTitle, UniCard } from "@/components/ui";
 import { siteUrl } from "@/lib/site";
@@ -51,6 +52,7 @@ export default async function EmiratePage({ params }: PageProps<"/[lang]/emirate
           ))}
         </nav>
       </PageHeader>
+      <Container className="pt-6"><SecurityNote lang={lang} d={d} country="AE" /></Container>
       <Container className="grid grid-cols-1 gap-4 py-8 sm:grid-cols-2 lg:grid-cols-4">
         <div className="card p-5">
           <h2 className="flex items-center gap-2 text-sm font-semibold text-palm"><Home className="size-4" aria-hidden /> {d.emirate.rent}</h2>

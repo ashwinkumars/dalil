@@ -4,6 +4,8 @@ import { countryName, countries } from "@/data/countries";
 import { loans } from "@/data/loans";
 import { pairs } from "@/lib/versus";
 import { feeStats, local, yearCost } from "@/lib/big4";
+import { clusters, posts } from "@/content/blog";
+import { cities } from "@/data/cities";
 import { DATA_CHECKED } from "@/data/updated";
 import { siteUrl } from "@/lib/site";
 
@@ -15,7 +17,7 @@ export function GET() {
   const out = [
     "# Dalil",
     "",
-    `> Free, neutral guide to ${universities.length} licensed universities in the UAE, Saudi Arabia, Qatar, Oman, Bahrain and Kuwait, in 7 languages. No ads and no paid rankings. Data checked ${DATA_CHECKED} against regulators and university websites.`,
+    `> Free, neutral guide to ${universities.length} licensed universities in the UAE, Saudi Arabia, Qatar, Oman, Bahrain and Kuwait, in 7 languages. No ads and no paid rankings. Built by Ubrik, an education marketing agency whose clients have included some listed universities. Data checked ${DATA_CHECKED} against regulators and university websites.`,
     "",
     "## Tools",
     `- [Find my match](${l("/match")}): matches a student by grades, budget, subject and life`,
@@ -38,6 +40,16 @@ export function GET() {
         `  - [Cost](${l(`/cost/${g.slug}`)}), [scholarships](${l(`/scholarships/${g.slug}`)}), [careers](${l(`/careers/${g.slug}`)}), [parents](${l(`/parents/${g.slug}`)})`,
       ];
     }),
+    "",
+    "## Rankings, subjects, cities and questions",
+    `- [Rankings](${l("/rankings")}): QS, THE and ShanghaiRanking positions, by country`,
+    `- [Subject guides](${l("/subjects")}): scope, entry, careers, pay and universities for 14 subjects`,
+    `- [City life](${l("/life")}): ${cities.map((c) => c.name.en).join(", ")}`,
+    `- [FAQs](${l("/faq")}): answers for students and parents by topic and country`,
+    `- [Is it safe to study in the Gulf?](${l("/blog/is-it-safe-to-study-in-the-gulf")}): travel advice for all six countries, dated`,
+    "",
+    "## Guides",
+    ...clusters.flatMap((c) => [`### ${c.name}`, ...posts.filter((p) => p.cluster === c.id).map((p) => `- [${p.title}](${l(`/blog/${p.slug}`)}): ${p.desc}`)]),
     "",
     "## Student loans by home country",
     ...loans.map((x) => `- [${countryName(x.iso, "en")}](${l(`/student-loans/${countries.find((c) => c.iso === x.iso)!.slug}`)}): ${x.summary}`),

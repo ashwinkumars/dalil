@@ -1,0 +1,298 @@
+# uae-cost | Living costs and housing in the UAE | 🏠 | Rent, rooms, transport and monthly budgets for students.
+M: c=AE topic=cost
+=== cost-of-living-in-dubai | cost of living in dubai | 14800 | 🏠
+T: Cost of living in Dubai for students: a real monthly budget
+D: What a student spends in Dubai each month on rent, food, transport and phone, with three sample budgets and ways to spend less.
+M: pillar city=dubai
+A: A student in Dubai needs about AED 4,000 to 6,500 a month without tuition. Rent takes half of it. A bed or shared room costs AED 1,000 to 4,650, food about AED 800 to 1,500, transport AED 175 to 275 with a student discount, and phone and fun the rest.
+[[cost city=dubai,abu-dhabi,sharjah,ajman,ras-al-khaimah]]
+## Three real-life budgets
+- **Careful, AED 3,500:** shared room outside the centre, cooking at home, student nol card, free beaches
+- **Normal, AED 5,000:** room in a student residence or shared flat, lunch on campus, one night out a week
+- **Comfortable, AED 8,000 and up:** own studio, taxis, gym and restaurants
+## Where the money goes
+**Rent** depends on the area more than the flat. International City, Al Nahda and Silicon Oasis cost far less than Marina or Downtown. [Rent in Dubai](@rent-in-dubai).
+**Food** is cheap in Deira, Karama and Al Quoz, and expensive in malls. Cooking for two or three people saves the most.
+**Transport** is half price for students with a personal [nol card](@nol-student-card).
+**Phone:** a basic plan costs about AED 100 to 150. Campus and home Wi-Fi cover most of your use.
+## First-month shock
+Expect to pay a deposit, agency fee, utilities deposit, bedding and visa costs at once. Keep AED 6,000 to 10,000 ready on top of your first rent.
+## Work it out for yourself
+Our [cost calculator](/cost-calculator) adds tuition, visa and insurance for any university in the Gulf.
+?? Is Dubai expensive for students?
+Rent is. Food, transport and fun can be cheap if you live like a student and not like a tourist.
+?? How much money does a student need per month in Dubai?
+AED 5,000 is a fair middle for someone who shares a room and cooks a few times a week.
+S: Numbeo: Dubai | https://www.numbeo.com/cost-of-living/in/Dubai
+S: RTA | https://www.rta.ae
+=== cost-of-living-in-abu-dhabi | cost of living in abu dhabi | 2400 | 🕌
+T: Cost of living in Abu Dhabi for students and families
+D: Monthly costs in Abu Dhabi: rooms, food, buses and campus housing, compared with Dubai and Al Ain.
+M: city=abu-dhabi
+A: Abu Dhabi costs a little less than Dubai. Plan AED 3,800 to 6,000 a month as a student, without tuition. A shared room runs from about AED 2,000 to 3,500 and a studio from AED 4,000 to 6,500. Many students here live on campus, which can cut the bill.
+[[cost city=abu-dhabi,al-ain,dubai]]
+## Live on campus if you can
+NYU Abu Dhabi, Khalifa University, Sorbonne and Abu Dhabi University have student housing. It often includes water, electricity and Wi-Fi, and you save the time of commuting.
+## Cheaper areas
+Mussafah, Mohammed Bin Zayed City, Baniyas and Khalifa City have lower rents than the main island. Check the bus route to your campus on a weekday morning, not on a map at night.
+## Getting around
+City buses cost a couple of dirhams a trip with a Hafilat card, and monthly passes are good value. There is no metro. Taxis are cheaper than in many European cities, but they add up.
+## Free and almost free
+The Corniche beach has free sections, the Grand Mosque is free, parks cost little and museums give student prices.
+?? Is Abu Dhabi cheaper than Dubai?
+For rent, slightly. For transport and entertainment, it is similar. [Compare the two cities](@dubai-vs-abu-dhabi).
+S: Numbeo: Abu Dhabi | https://www.numbeo.com/cost-of-living/in/Abu-Dhabi
+=== cost-of-living-in-uae | cost of living in uae | 1600 | 💰
+T: Cost of living in the UAE: all seven emirates compared
+D: Rooms, studios and monthly living costs in each emirate, and which one gives students the best balance.
+A: The cheapest emirates for students are Ajman, Umm Al Quwain, Fujairah and Ras Al Khaimah, and the dearest is Dubai. The difference is mostly rent: a shared room starts near AED 1,200 a month in Ajman and AED 2,650 in Dubai.
+[[cost c=AE cap=Every_emirate_side_by_side]]
+## The commuting question
+Living in Sharjah and studying in Dubai looks cheap on paper. Add AED 12 for each bus trip, one to two hours a day and missed evening events. If you save less than AED 800 a month, stay near your campus.
+## Prices that are the same everywhere
+Supermarkets, fuel, phone plans and online shopping cost about the same in every emirate. Restaurants and gyms are cheaper in the north.
+## VAT and hidden costs
+Most goods carry 5% VAT. Tenancy contracts can add agency fees, deposits and a municipality charge on your utility bill. Ask for the full first-day amount.
+## The best balance
+For a student with a fixed budget, Sharjah's University City, Ajman and Al Ain give the best mix of university, price and daily life.
+?? How much does a family need in the UAE?
+Much more than a student: rent for two or three bedrooms and school fees decide it. Families should start with [our parents' page](/parents/uae).
+S: Numbeo: United Arab Emirates | https://www.numbeo.com/cost-of-living/country_result.jsp?country=United+Arab+Emirates
+=== cost-of-living-in-sharjah | cost of living in sharjah | 390 | 🌇
+T: Cost of living in Sharjah for students
+D: Rent, food, transport and campus housing in Sharjah, and whether living there and studying in Dubai saves money.
+M: city=sharjah
+A: A student can live in Sharjah on about AED 2,800 to 4,200 a month. A shared room costs AED 1,400 to 2,500 and a studio AED 2,800 to 4,200. It is one of the best-value places to study in the UAE, especially at a university in University City.
+[[cost city=sharjah,ajman,dubai]]
+## Where students live
+Muwaileh and Al Nahda are the popular areas. Muwaileh is next to University City. Al Nahda is on the border with Dubai and is good for commuting, though traffic can be heavy.
+## On campus
+AUS and the University of Sharjah have separate halls for women and men. Compare the yearly price with twelve months of private rent, and count the summer months you won't need.
+## Eating and shopping
+Sharjah is excellent for cheap food, from Indian canteens to Syrian bakeries. The markets around Rolla and the Al Jubail fish and vegetable market are good for groceries.
+## Rules that affect daily life
+Alcohol isn't sold, some buildings don't rent to groups of single people, and dress is modest. Ask the landlord about sharing before you pay.
+?? Can I live in Sharjah and study in Dubai?
+Yes, thousands do. Try the trip at 7am before you sign. [Buses from Sharjah to Dubai](@sharjah-to-dubai-bus).
+S: Numbeo: Sharjah | https://www.numbeo.com/cost-of-living/in/Sharjah
+=== rent-in-dubai | rent in dubai | 18100 | 🔑
+T: Rent in Dubai: what students and new arrivals should know
+D: Typical rents in Dubai, cheaper areas, how cheques, deposits and Ejari work, and the 2026 rules on sharing a flat.
+M: city=dubai
+A: In Dubai a studio outside the centre costs about AED 4,000 to 7,000 a month, and a room in a shared flat AED 2,650 to 4,650. Leases are yearly, usually paid in one to six cheques, and must be registered in Ejari. Since September 2026, shared homes need a municipal permit.
+## Cheaper areas that work for students
+- **Dubai Silicon Oasis:** near Academic City. Apartments average about AED 46,700 a year for a studio.
+- **International City:** about AED 47,200 a year, simple and busy
+- **Al Nahda, Al Qusais:** on the Green Line, close to Sharjah
+- **Discovery Gardens, Al Furjan:** on the Red Line
+- **Deira and Bur Dubai:** old, central, full of cheap food
+## What you pay on day one
+Security deposit (often 5% of the year), agency fee (about 5%), Ejari registration, DEWA deposit and the first cheque. For a AED 48,000 studio with four cheques, that can reach AED 20,000.
+## The new law on sharing
+Dubai's Law No. 4 of 2026 took effect on 8 September 2026. Shared housing needs a permit, is allowed only in approved areas, must give each person at least 5 square metres, and tenants can't sublet bed spaces themselves. Fines run from AED 500 to AED 500,000. Existing homes have one year to follow the rules.
+## Avoid losing money
+View the flat in person, check the owner's title deed and the agent's RERA card, and never pay a "reservation" by cash or crypto. Compare your rent with the official rental index.
+?? Can international students rent in Dubai?
+Yes, with an Emirates ID and post-dated cheques. In your first year, a student residence is far simpler.
+S: Dubai Municipality | https://www.dm.gov.ae
+S: Bayut | https://www.bayut.com
+=== studio-rent-in-dubai | studio rent in dubai | 14800 | 🛏️
+T: Studio rent in Dubai: cheapest areas and total cost
+D: Average studio rents by area in Dubai, monthly or yearly deals, and when a studio beats sharing for a student.
+M: city=dubai
+A: Studios in Dubai start around AED 35,000 to 47,000 a year in the cheaper suburbs and pass AED 80,000 in the Marina or Business Bay. In Silicon Oasis the average is about AED 46,700 and in International City about AED 47,200 a year.
+## Yearly, monthly or student studio?
+- **Yearly lease:** the lowest price. You need cheques, furniture and a deposit.
+- **Monthly furnished:** 30 to 60% more, and no commitment. Good for the first weeks.
+- **Studio in a student residence:** bills, security and study rooms included. Compare the total and not the rent.
+## The real monthly cost
+Take a AED 46,700 studio, which is AED 3,890 a month. Add water, electricity and cooling of AED 300 to 600, internet of AED 300 and the first year's furniture. You arrive at about AED 4,800.
+## When a studio makes sense
+If you are a couple, a mature student or working full time, yes. For an 18-year-old in the first year, sharing is cheaper and less lonely.
+## Before you sign
+Check who pays for cooling ("chiller free" is a real saving), how thick the walls are, where the bus stops and whether the building allows visitors. Then read the notice rule twice.
+?? What is the cheapest area for a studio in Dubai?
+International City, Deira, Al Quoz and parts of Silicon Oasis are usually the lowest. Prices move each quarter.
+S: Bayut: Dubai rents | https://www.bayut.com
+S: Numbeo: Dubai | https://www.numbeo.com/cost-of-living/in/Dubai
+=== bed-space-in-dubai | bed space in dubai | 6600 | 🛌
+T: Bed space in Dubai: price, new law and safer choices
+D: What bed spaces cost in Dubai, what the 2026 shared housing law changed and better options for students on a small budget.
+M: city=dubai
+A: A bed space means renting one bed in a shared room, usually for AED 600 to 1,500 a month. Dubai's shared housing law, in force since 8 September 2026, only allows it in approved areas and buildings with a permit. A tenant can no longer rent out beds in a normal flat.
+## What the law asks for
+- A permit for the property, held by the owner or an approved operator
+- At least 5 square metres for each person
+- Only in areas the municipality allows, more than 40 so far
+- No subletting of beds by tenants
+- Fines from AED 500, up to AED 500,000 for repeated breaches
+Landlords have a year from September 2026 to put things right.
+## Protect yourself
+1. Ask to see the permit, and take a photo of it.
+2. Pay by bank transfer to the name on the contract.
+3. Count the beds and the bathrooms.
+4. Look for a fire exit and a working smoke alarm.
+5. Never hand over your passport.
+## Better for students
+A shared twin room in a student residence costs more, from about AED 2,650 a month, but it is legal, clean and close to other students. Ajman and Sharjah also have rooms for the price of a Dubai bed. [Student accommodation](@student-accommodation-dubai).
+?? Is sharing a room illegal in Dubai?
+No, if the home has a permit and follows the space rules. Overcrowded and unpermitted sharing is.
+S: Dubai Municipality | https://www.dm.gov.ae
+=== student-accommodation-dubai | student accommodation dubai | 2400 | 🏘️
+T: Student accommodation in Dubai: residences and prices
+D: The main student residences in Dubai with starting prices, what is included, and how they compare with private flats.
+M: city=dubai
+A: Dubai's purpose-built student residences include The Myriad in Academic City, from about AED 2,850 a month, and KSK Homes, from about AED 2,645. Prices usually include bills, Wi-Fi, security and a bus to campuses. Single rooms cost much more than shared ones.
+## What you get for the price
+Furnished room, water and electricity, internet, gym, study rooms, cleaning, a front desk day and night, and separate floors for women and men. You sign for a term or a year, with no agency fee.
+## Compare three ways to live
+- **Residence:** simple and social, higher price for each square metre
+- **University housing:** often the best supervised. Manipal's hostel costs AED 30,000 to 40,000 a year plus VAT, without food
+- **Shared flat:** the cheapest if you find good people. It needs a permit under the 2026 law
+## When to book
+For September, book by May. The cheapest shared rooms go first. For January, book in October. Ask about the refund if your visa is refused.
+## Questions for the tour
+1. How many people share a bathroom?
+2. Is there a kitchen I can really cook in?
+3. When does the last campus bus leave?
+4. What happens in the summer months?
+5. Can my parents stay one night?
+?? Do Dubai universities have dorms?
+Some do or work with a partner. Ask your university first, since partner prices can be lower.
+S: The Myriad Dubai | https://www.themyriad.com
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+=== hostels-in-dubai-for-students | hostels in dubai for students | 170 | 🏨
+T: Hostels in Dubai for students: weekly beds to full terms
+D: The difference between backpacker hostels and student hostels in Dubai, prices, rules for women and men and how to choose.
+M: city=dubai
+A: "Hostel" means two things in Dubai. A backpacker hostel rents beds by the night and suits your first week. A student hostel rents beds by the term, with rules, meals or a bus. For a full degree you want the second kind.
+## Your first week
+Book five to seven nights in a tourist hostel or cheap hotel near a metro station. Use the time to see rooms with your own eyes. Never pay a term's rent from abroad for a place you found in a chat group.
+## Student hostels: what to compare
+- Women's and men's buildings, visiting hours and curfew
+- Meals: vegetarian, halal, and at what hours
+- Bus to your campus, and on which days
+- Laundry, cooling and Wi-Fi inside the price
+- Deposit, and how you get it back
+## A price check
+Manipal publishes AED 30,000 a year for a bed in a triple room, AED 33,000 in a double and AED 40,000 for a single, plus 5% VAT. Use these as a guide when someone quotes you a price.
+## For parents
+Ask the warden three things: who is there at night, what happens when a student is ill, and how they inform you. A good hostel answers without a pause.
+?? Are there girls-only hostels in Dubai?
+Yes. Student residences have women-only floors or buildings, and some hostels are for women only.
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+R: student-accommodation-dubai, bed-space-in-dubai
+=== monthly-expenses-in-dubai | monthly expenses in dubai | 880 | 📒
+T: Monthly expenses in Dubai: a line-by-line student budget
+D: A full monthly budget for a student in Dubai with typical prices for food, phone, transport, laundry and fun, and a simple savings plan.
+M: city=dubai
+A: A typical student month in Dubai without tuition comes to about AED 4,900: rent AED 2,700, food AED 1,100, transport AED 175, phone AED 120, fun AED 400, and the rest for clothes, laundry, health and surprises. Rent decides whether the total starts with a 3 or a 7.
+## The budget
+- Room, bills included: AED 2,700
+- Groceries: AED 700
+- Eating out: AED 400
+- Student transport pass: about AED 175
+- Phone: AED 120
+- Laundry and home: AED 100
+- Fun and gym: AED 400
+- Clothes, haircuts, pharmacy: AED 200
+- Reserve: AED 100
+**Total: about AED 4,900**
+## Four habits that save AED 1,000
+1. Cook on Sunday for four days.
+2. Move lunch from the mall to the canteen.
+3. Walk or take the metro for short trips, and share a taxi late at night.
+4. Keep one free day a week: beach, park, library, campus sport.
+## Money that comes once a year
+Visa renewal, insurance, flights home and books. Add them up, divide by twelve and put that amount aside each month. For many students it is AED 700 to 1,000.
+## Tell your parents the truth
+Agree on a monthly amount and a small emergency fund, and send one summary a month. It prevents most arguments.
+?? Can a student live in Dubai on AED 2,000 a month?
+Only with free housing or by living with family.
+S: Numbeo: Dubai | https://www.numbeo.com/cost-of-living/in/Dubai
+S: RTA | https://www.rta.ae
+=== nol-student-card | nol student card | 1000 | 🚇
+T: Student nol card: half-price metro, tram and bus in Dubai
+D: Who can get a student nol card, the documents, how to apply in the nol Pay app and what to do if it is refused.
+M: city=dubai
+A: Students aged 6 to 23 can get 50% off Dubai's metro, tram and buses with a personalised student nol card. You apply in the nol Pay app or on the RTA site with your Emirates ID, a photo and proof that you are enrolled.
+## How to apply
+1. Install the **nol Pay** app and choose a personal card with the student discount.
+2. Enter your Emirates ID details.
+3. Upload a photo and an enrolment certificate from this term.
+4. Pay for the card and choose delivery or pickup.
+5. Top it up, and travel at half price.
+## If your application is refused
+- The enrolment letter is old or has no date
+- The university isn't on RTA's list yet
+- The name differs from your Emirates ID
+- You are over 23
+Fix the point and send it again. Your student affairs office can issue a fresh letter in a day.
+## Older than 23?
+A normal monthly pass is then the best deal if you travel daily. People of determination and seniors have their own cards with a free or lower fare.
+## Handy facts
+Fares depend on zones, so living in the same zone as your campus saves money. Eating, drinking and chewing gum on the metro bring a fine. Each train has a women-and-children section.
+?? Does the student nol card work on intercity buses?
+The discount is for Dubai's network. Check the RTA site for the buses you use.
+S: RTA: nol card | https://www.rta.ae
+=== sharjah-to-dubai-bus | sharjah to dubai bus | 1000 | 🚌
+T: Sharjah to Dubai bus: routes, fares and tips for students
+D: Which buses run between Sharjah and Dubai, what they cost, when to travel and whether daily commuting is worth it.
+M: city=sharjah
+A: Direct buses between Sharjah and Dubai cost about AED 10 to 12 a trip. Popular RTA routes are E303 and E307 (AED 12) and E306 (AED 10), and a newer route is E308. You pay with a nol card, so load it before you travel.
+## Which bus for which student
+- **From Al Jubail station in central Sharjah:** several routes go to Union, Deira and Al Ghubaiba
+- **From Al Nahda:** walk or take a local bus to Stadium or Al Nahda station on the Green Line
+- **To Academic City:** you usually change, so check the RTA journey planner or use a university bus
+## The true cost of commuting
+Two trips a day for 22 days at AED 12 is AED 528 a month. Add one and a half to three hours a day. University buses are easier: Middlesex charges AED 6,700 a year from Sharjah and Manipal AED 2,950 a semester.
+## Beat the traffic
+Leave before 6:30 or after 9:00. Friday mornings are lighter. Sit where you can read, and download lectures, because an hour each way can be two hours of study.
+## Last bus
+Night service is thinner. Plan your way home before a late event, and share a taxi if you miss the bus.
+?? Can I use my nol card in Sharjah?
+It works on RTA intercity buses. Sharjah's own city buses use the Sayer card.
+S: RTA | https://www.rta.ae
+=== driving-licence-age-uae | driving licence age uae | 390 | 🚗
+T: Driving licence age in the UAE: the new rule for 17-year-olds
+D: From what age you can drive in the UAE, how the licence for young drivers works, steps, and whether a student needs a car.
+A: You can now get a car licence in the UAE from the age of 17. You can start your file and lessons a little earlier. From January 2027, drivers aged 17 to 21 get a licence valid for one year at a time.
+## Steps to a licence
+1. Open a traffic file at a driving school with your Emirates ID.
+2. Take an eye test.
+3. Study theory and pass the theory test.
+4. Take lessons, usually 20 hours for beginners.
+5. Pass the parking and road tests.
+## Can you swap a foreign licence?
+Holders of licences from many countries, such as the UK, most of Europe, the USA and Australia, can exchange theirs when they become residents. Others take a test, and some schools shorten the course for experienced drivers.
+## Does a student need a car?
+In Dubai, usually not. A small used car costs more each month than you think: insurance is high for young drivers, and parking, Salik road tolls and fuel add up. In Ras Al Khaimah, Fujairah or Al Ain, a car is much more useful.
+## Zero tolerance
+Drinking and driving is a crime here at any level. Phones and speeding bring heavy fines, and serious offences can lead to deportation.
+?? How much does a driving licence cost in the UAE?
+Beginners often spend AED 4,000 to 7,000 on lessons, tests and fees. It depends on the school and on how many tests you need.
+S: RTA | https://www.rta.ae
+S: UAE government: driving licence | https://u.ae/en/information-and-services/transportation
+=== student-bank-account-dubai | student bank account dubai | 110 | 🏦
+T: Student bank account in Dubai: how to open one without salary
+D: Banks in Dubai with student accounts, the papers you need, minimum balances and how to receive money from home.
+M: city=dubai
+A: Students can open a bank account in Dubai without a salary. Emirates NBD has a youth package for ages 18 to 25 with no minimum balance, and Abu Dhabi Islamic Bank has a student account. Digital banks such as Liv and Wio also work with just an Emirates ID and a phone.
+## What to bring
+- Emirates ID, or the application form if the card is still coming
+- Passport with visa
+- Student ID or enrolment letter
+- UAE phone number
+- Proof of address, such as a residence letter
+## Under 18?
+A parent opens the account with you. Some banks offer a prepaid card that parents can load and watch.
+## Money from home
+Compare three things: the exchange rate, the fee and the days it takes. Bank transfers suit tuition. Transfer apps are often better for monthly money. Keep each receipt, because universities may ask where a payment came from.
+## Avoid these fees
+- Falling below a minimum balance on a normal account
+- Cash withdrawals at other banks
+- A credit card you don't need. Missed payments can affect your visa and travel
+?? Can I open an account before I arrive in Dubai?
+Usually not. Bring enough on a travel card for three to four weeks while your Emirates ID is made.
+S: Emirates NBD | https://www.emiratesnbd.com
+S: ADIB | https://www.adib.ae

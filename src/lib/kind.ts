@@ -44,3 +44,12 @@ export const kindStyle: Record<Kind, { bg: string; fg: string; emoji: string }> 
   branch: { bg: "bg-sun", fg: "text-white", emoji: "✈️" },
   freezone: { bg: "bg-white", fg: "text-night", emoji: "🧭" },
 };
+
+/** Gulf-wide grouping: means the same thing in all six countries */
+export type Group = "pub" | "priv" | "bran";
+export const groups: Group[] = ["pub", "priv", "bran"];
+export function groupOf(u: Pick<University, "slug" | "type" | "regulators" | "country">): Group {
+  if (u.type === "branch") return "bran";
+  const k = kindOf(u);
+  return k === "federal" || k === "emirate" || k === "public" ? "pub" : "priv";
+}

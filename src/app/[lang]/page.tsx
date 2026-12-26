@@ -19,7 +19,10 @@ import { media } from "@/data/media";
 import { details } from "@/data/details";
 import { rankings, rankingEditions, rankNum } from "@/data/rankings";
 import { flag as flagEmoji } from "@/data/countries";
-import { kinds, kindOf, kindStyle } from "@/lib/kind";
+import { PostLinks } from "@/components/PostLinks";
+import { SecurityNote } from "@/components/SecurityNote";
+import { groupOf } from "@/lib/kind";
+import { rankRows } from "@/lib/rank-rows";
 import { gulf, cOf } from "@/data/countries-gcc";
 import { notFound } from "next/navigation";
 
@@ -77,6 +80,17 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     [d.parents.q4, d.parents.a4],
     [d.parents.q5, d.parents.a5],
     [d.parents.q6, d.parents.a6],
+  ];
+
+  const n1 = d.n1;
+  const nOf = (g: string) => universities.filter((u) => groupOf(u) === g).length;
+  const kindCards: { e: string; t: string; d: string; href: string; bg: string; n?: number }[] = [
+    { e: "🏛️", t: n1.kPub, d: n1.kPubD, href: "/universities?kind=pub", bg: "bg-palm text-white", n: nOf("pub") },
+    { e: "🎓", t: n1.kPriv, d: n1.kPrivD, href: "/universities?kind=priv", bg: "bg-gold text-night", n: nOf("priv") },
+    { e: "✈️", t: n1.kBranch, d: n1.kBranchD, href: "/universities?kind=bran", bg: "bg-sun text-white", n: nOf("bran") },
+    { e: "👩‍🎓", t: n1.kWom, d: n1.kWomD, href: "/universities?gender=women", bg: "bg-mango-soft text-night", n: universities.filter((u) => u.gender === "women").length },
+    { e: "🎯", t: n1.kSpec, d: n1.kSpecD, href: "/subjects", bg: "bg-white text-night" },
+    { e: "🏆", t: n1.kRank, d: n1.kRankD, href: "/rankings", bg: "bg-electric text-white", n: rankRows().filter((x) => x.r.qsWorld || x.r.theWorld || x.r.arwu).length },
   ];
 
   return (
@@ -173,10 +187,13 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 ["/virtual-tours", "🥽", d.v3.nav_tours, fmt(d.v3.tours_sub, { n: tourCount }), "bg-electric text-white"],
                 ["/scholarships", "🏅", d.v3.nav_scholarships, fmt(d.v3.sch_sub, { n: schCount, u: schUnis }), "bg-gold"],
                 ["/careers", "🚀", d.v3.nav_careers, d.v3.careers_sub, "bg-sun text-white"],
+                ["/rankings", "🏆", n1.navRank, n1.rkMetaD, "bg-white"],
+                ["/subjects", "📚", n1.navSubj, n1.sbIntro, "bg-palm text-white"],
+                ["/life", "🏙️", n1.navLife, n1.lfIntro, "bg-mango-soft"],
               ] as const
             ).map(([href, e, t, sub, tone], i) => (
               <li key={href} className="min-w-[78%] snap-start sm:min-w-0">
-                <Link href={p(href)} className={`card flex h-full flex-col p-6 ${tone} ${i === 1 ? "md:-rotate-1" : ""}`}>
+                <Link href={p(href)} className={`card flex h-full flex-col p-6 ${tone} ${i % 3 === 1 ? "md:-rotate-1" : ""}`}>
                   <span className="text-5xl" aria-hidden>{e}</span>
                   <h2 className="mt-3 font-display text-3xl font-extrabold">{t}</h2>
                   <p className="mt-2 flex-1 font-medium opacity-90">{sub}</p>
@@ -193,6 +210,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       {/* COUNTRIES */}
       <section className="pt-10 sm:pt-20">
         <Container>
+          <SecurityNote lang={lang} d={d} className="mb-10" />
           <SectionTitle title={d.v4.countries_title} sub={d.v4.countries_sub} />
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             {gulf.map((g, i) => {
@@ -214,26 +232,16 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       {/* KINDS */}
       <section className="py-10 sm:py-20">
         <Container>
-          <SectionTitle title={v.kindsTitle} sub={v.kindsSub} />
+          <SectionTitle title={d.n1.kTitle} sub={d.n1.kSub} />
           <div className="no-scrollbar -mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-3 sm:mx-0 sm:grid sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 sm:grid-cols-2 lg:grid-cols-3">
-            {kinds.map((k, n) => {
-              const st = kindStyle[k];
-              const count = universities.filter((u) => kindOf(u) === k).length;
-              return (
-                <Link
-                  key={k}
-                  href={p(`/universities?kind=${k}`)}
-                  className={`card flex min-w-[78%] snap-start flex-col p-5 sm:min-w-0 ${st.bg} ${st.fg} ${n % 3 === 1 ? "lg:mt-6" : ""}`}
-                >
-                  <span className="text-4xl" aria-hidden>{st.emoji}</span>
-                  <h3 className="mt-3 font-display text-xl font-extrabold leading-tight">{v[`kind_${k}`]}</h3>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed opacity-90">{v[`kindD_${k}`]}</p>
-                  <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold">
-                    {fmt(v.kindCount, { n: count })} <ArrowRight className="flip-rtl size-4" aria-hidden />
-                  </span>
-                </Link>
-              );
-            })}
+            {kindCards.map((k, n) => (
+              <Link key={k.t} href={p(k.href)} className={`card flex min-w-[78%] snap-start flex-col p-5 sm:min-w-0 ${k.bg} ${n % 3 === 1 ? "lg:mt-6" : ""}`}>
+                <span className="text-4xl" aria-hidden>{k.e}</span>
+                <h3 className="mt-3 font-display text-xl font-extrabold leading-tight">{k.t}</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed opacity-90">{k.d}</p>
+                <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold">{k.n ? fmt(v.kindCount, { n: k.n }) : d.common.learnMore} <ArrowRight className="flip-rtl size-4" aria-hidden /></span>
+              </Link>
+            ))}
           </div>
         </Container>
       </section>
@@ -429,6 +437,17 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 <p className="mt-3 leading-relaxed text-muted">{a}</p>
               </details>
             ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* GUIDES */}
+      <section className="pt-8 sm:pt-14">
+        <Container>
+          <PostLinks lang={lang} d={d} topics={["study", "unis"]} n={6} />
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Link href="/en/blog" hrefLang="en" className="btn-pop inline-flex min-h-12 items-center rounded-2xl bg-white px-5 font-bold">📖&nbsp;{n1.navBlog}</Link>
+            <Link href={p("/faq")} className="btn-pop inline-flex min-h-12 items-center rounded-2xl bg-white px-5 font-bold">❓&nbsp;{n1.navFaq}</Link>
           </div>
         </Container>
       </section>

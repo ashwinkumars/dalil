@@ -1,0 +1,391 @@
+# uae-study | Studying in the UAE: visas and papers | 🛂 | Student visas, work rights, attestation and how the system works.
+M: c=AE topic=visa
+=== study-in-dubai | study in dubai | 1600 | ✈️
+T: Study in Dubai: the complete guide for international students
+D: Choosing a university, fees, entry, student visa, housing, part-time work and life after graduation in Dubai, in the order you need them.
+M: pillar city=dubai topic=study
+A: To study in Dubai you choose a licensed university, get an offer, pay a deposit, and the university sponsors your one-year renewable student visa. Plan on AED 90,000 to 150,000 a year for tuition and living. You can work part time with a permit and look for a job after you graduate.
+## Step 1: choose (8 to 12 months before)
+Dubai has more than 50 universities, most of them campuses of foreign ones. Start from your subject and budget. [All universities in Dubai](@universities-in-dubai), or [get matched](/match) in a few minutes.
+## Step 2: check you qualify
+Most bachelor's degrees want 60 to 80% in your school exams and IELTS 5.5 to 6.5. The national EmSAT test stopped being a general entry requirement in November 2024. [What replaced EmSAT](@emsat-exam).
+## Step 3: plan the money
+[[cost city=dubai,sharjah,ajman,abu-dhabi]]
+[University fees](@university-fees-in-dubai), [cost of living](@cost-of-living-in-dubai) and [scholarships](@scholarships-in-dubai) give you the full picture.
+## Step 4: visa and papers
+The university applies for your visa after you pay the deposit. You need a passport, photo, attested school certificate, medical test and insurance. [Student visa steps](@dubai-student-visa) and [document attestation](@certificate-attestation-uae).
+## Step 5: arrive and settle
+Get your Emirates ID, a phone number, a bank account and a [student nol card](@nol-student-card) for half-price transport. Book a room for the first month only, and choose a longer home after you have seen it.
+## Step 6: work and stay
+Part-time work and internships are allowed with permits. After graduation, a job offer, a [job-seeker visa](@dubai-job-seeker-visa) or, for top graduates, a [golden visa](@golden-visa-for-students) can keep you here.
+?? Is Dubai good for international students?
+Yes if you want work experience, low crime and a very international city, and you can afford the rent. If a classic campus town matters more, look at Sharjah, Al Ain or Doha's Education City.
+?? Do I need to speak Arabic?
+No. Classes and daily life work in English. Some Arabic will still help you find a job.
+S: UAE government: residence visa for studying | https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae
+R: universities-in-dubai, dubai-student-visa, cost-of-living-in-dubai, study-in-uae
+=== study-in-uae | study in uae | 720 | 🇦🇪
+T: Study in the UAE: is it right for you?
+D: Honest pros and cons of studying in the UAE, how it compares with the UK, USA and Canada, and which emirate to choose.
+M: topic=study
+A: The UAE suits students who want a recognised degree, low everyday crime and quick access to work, within a short flight of Asia, Africa and Europe. It suits you less if you want low rent, old campus towns or a path to citizenship.
+## The good
+- A UK, US, Australian, French or Indian degree in one country
+- Low crime and good public transport in Dubai
+- No income tax on salaries
+- Several start dates a year
+- Family is often only a few hours away
+## The hard
+- Rent, especially in Dubai
+- Hot summers from June to September
+- A tense region. The 2026 conflict moved classes online for weeks. [Read this first](@is-dubai-safe)
+- Your right to stay depends on study or work, and citizenship is rare
+- Fewer research labs than in Europe or North America, outside Abu Dhabi
+## Compared with the Big Four
+Fees are often lower than for international students in the UK, USA, Canada and Australia, and visas are usually simpler. On the other side, those countries offer longer post-study work periods and clearer routes to stay. Our [country pages](/countries/uae) put the numbers next to each other.
+## Which emirate?
+Dubai for choice, Abu Dhabi for funding, Sharjah for campus life, Ajman and Ras Al Khaimah for low rent, Al Ain for calm. [Compare universities by emirate](@universities-in-uae).
+?? Can I get permanent residence after studying in the UAE?
+There is no automatic permanent residence. Work visas renew, and golden visas last ten years for people who qualify.
+S: UAE government portal | https://u.ae/en/information-and-services/education/higher-education
+=== study-in-dubai-for-indian-students | study in dubai for indian students | 320 | 🇮🇳
+T: Study in Dubai for Indian students: costs, marks and loans
+D: What Indian students need for Dubai: Class 12 marks, budget in rupees, education loans, recognition in India and the visa.
+M: city=dubai topic=study
+A: Indian students can enter most Dubai universities directly after Class 12, usually with 60 to 75% and good marks in English. A year costs about AED 90,000 to 130,000 with living costs. Flights take three to four hours, and many campuses follow the Indian calendar.
+## Marks and tests
+CBSE, ISC and most state boards are accepted. English marks of around 70% in Class 12 can replace IELTS at many universities. You don't need JEE for BITS Pilani Dubai. For medicine, qualify in NEET if you want to practise in India.
+## Money from home
+- Under India's Liberalised Remittance Scheme your family can send money for education abroad. The bank handles tax collected at source, so ask how much applies this year.
+- Banks lend for the UAE, often with a parent as co-borrower. [Compare loans for Indian students](/student-loans/india).
+- Many families pay in two or three instalments a year.
+## Attestation chain
+State education department or HRD, then India's Ministry of External Affairs, then the UAE Embassy, then UAE MoFA. Start eight weeks before you travel. [Attestation explained](@degree-attestation-uae).
+## The honest comparison
+If you can enter an IIT, NIT, AIIMS or a top central university, compare carefully before paying Dubai fees. If your other option is an average private college with high fees at home, Dubai can offer more.
+?? Which university in Dubai is best for Indian students?
+BITS Pilani for engineering, Manipal and Amity for choice, Heriot-Watt and Birmingham for UK degrees. [All Indian universities in the UAE](@indian-universities-in-dubai).
+S: Ministry of External Affairs, India: attestation | https://www.mea.gov.in/apostille.htm
+=== study-in-dubai-for-international-students | study in dubai for international students | 140 | 🌏
+T: Study in Dubai: application checklist by nationality
+D: Documents, tests, money and timing for students coming to Dubai from Africa, South Asia, Central Asia, China and Europe.
+M: city=dubai topic=study
+A: The steps to study in Dubai are the same for every nationality, but timing and paperwork are not. Students from some countries need more time for attestation, embassy appointments and money transfers. Start at least six months ahead, and keep every receipt.
+## By region
+- **Nigeria, Ghana, Kenya:** bank transfers in dollars can take time, so ask the university for a longer payment window. WAEC and NECO results are widely accepted, sometimes with a foundation year.
+- **Pakistan and Bangladesh:** get your board certificate and equivalence done early. FSc and HSC allow direct entry to many degrees.
+- **Russia and Central Asia:** school ends after 11 years in some countries, so expect a foundation year.
+- **China:** a notarised translation and Gaokao or high school transcript are usual. IELTS is the main English test.
+- **Egypt, Jordan, Lebanon:** Thanaweya and Baccalaureate are well known here, and entry is simple.
+- **UK and Europe:** A levels, IB and national diplomas give direct entry.
+## Everyone needs
+1. Passport scan and white-background photo
+2. School certificate and transcript, translated and attested
+3. English score, or a letter proving you studied in English
+4. Personal statement
+5. Deposit
+## Watch out for agents
+A good agent is free for you, because the university pays them. A bad one asks for cash, promises a visa or a job, or won't tell you which university gets your papers. [Apply yourself](/apply) if you can.
+?? How long does it take from application to visa?
+Offers can take days to weeks. Allow three to six weeks for the visa after you pay the deposit.
+S: UAE government: residence visa for studying | https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae
+=== study-and-work-in-dubai | study and work in dubai | 110 | ⚖️
+T: Study and work in Dubai at the same time: what is allowed
+D: How students legally work in Dubai: part-time permits, internships, evening degrees and what you can realistically earn.
+M: city=dubai topic=work
+A: Yes, you can study and work in Dubai, if the employer gets you the right permit. Students usually combine a part-time or student-training permit with their studies. People with a full-time work visa can instead take evening or weekend degrees.
+## Two different plans
+**Plan A: student first.** You hold a student visa from the university and add part-time work. Earnings cover food, phone and transport, and not tuition.
+**Plan B: job first.** You hold a work visa and study in the evening. Your salary pays the fees. It is tiring, and it is how thousands of people here earn degrees.
+## The permits, simply
+- Companies under the labour ministry (MoHRE) need a permit for you, even for a few hours a week.
+- Student training permits exist for people from age 15, for up to three months.
+- Free zones, such as Internet City, have their own rules. Your university's career office knows them.
+Working without a permit can bring heavy fines for the employer and problems for your visa. [How permits work](@part-time-work-permit-uae).
+## Good student jobs
+Events, tutoring with a permit, cafés, retail in the busy season, campus ambassador work and social media for small firms. [Find part-time jobs](@part-time-jobs-in-dubai-for-students).
+?? How many hours can a student work in Dubai?
+It depends on the permit and your university's rules. Keep term-time work under 15 to 20 hours, so your grades survive.
+S: MoHRE work permits | https://www.mohre.gov.ae
+=== dubai-student-visa | dubai student visa | 1300 | 🛂
+T: Dubai student visa: steps, documents and how long it takes
+D: How the Dubai student visa works, who sponsors it, what you need, how to renew it and what to do if it is refused.
+M: city=dubai
+A: Your university or a parent living in the UAE sponsors your student visa. It lasts one year and you renew it each year with proof that you are still enrolled. You don't apply alone at an embassy: after you accept your offer and pay, the university starts the process.
+## The steps
+1. Accept your offer and pay the deposit and visa fee.
+2. Send your passport, photo and documents to the university's visa office.
+3. Receive an entry permit by email. Fly in on it.
+4. Within the allowed days, take a medical fitness test and give fingerprints for your Emirates ID.
+5. Your residence visa is issued and linked to your Emirates ID.
+## Who should sponsor you?
+- **University:** the normal way for students from abroad.
+- **Parents:** if your family lives here, a parent can sponsor you, and sons can usually stay on a parent's visa while they study, up to an age limit.
+## Renewal
+Universities ask for a minimum GPA or attendance, so failing courses can put your visa at risk. Start renewal a month early. If you leave the UAE for more than 180 days in a row, your visa can be cancelled.
+## If it is refused
+Ask for the reason, fix it and apply again. Common causes are a passport close to expiry, a poor photo, a name spelled differently, or an old visa that was never cancelled. Read the university's refund rule before you pay.
+[Requirements](@dubai-student-visa-requirements) and [cost](@dubai-student-visa-cost) have their own pages.
+?? Can I convert a visit visa to a student visa in Dubai?
+Often yes, from inside the country, for a higher fee. Ask your university first.
+S: UAE government: residence visa for studying | https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae
+=== dubai-student-visa-requirements | dubai student visa requirements | 140 | ✅
+T: Dubai student visa requirements: a checklist you can use
+D: Every document for a UAE student visa, with the small mistakes that cause delays and how to avoid them.
+M: city=dubai
+A: For a Dubai student visa you need an offer from a licensed UAE university, a passport valid for at least six months, a photo with a white background, proof of enrolment and payment, health insurance and, after arrival, a medical fitness test.
+## The checklist
+- Passport, with at least six months left and two empty pages
+- Digital photo, white background, recent, no glasses
+- Offer letter and proof of deposit
+- Attested school or degree certificate, if the university asks
+- Health insurance, often arranged by the university
+- Old UAE visa cancelled, if you had one
+- For family sponsorship: parent's passport, visa, Emirates ID, salary proof and tenancy contract
+## Small mistakes, long delays
+- Your name is written in one way on the passport and another on the certificate
+- The photo is a selfie, or has a shadow
+- The scan cuts off the bottom lines of the passport
+- The parent's tenancy contract has expired
+## The medical test
+Everyone aged 18 and over takes a blood test and a chest X-ray in the UAE. Ask your university what happens if a result needs a second check, so that you are not surprised.
+?? Do I need IELTS for a Dubai student visa?
+The visa doesn't need it. Your university may.
+?? Do I need to show a bank statement?
+Usually not when a university sponsors you, because you have paid fees. Parents who sponsor must show income.
+S: ICP services | https://icp.gov.ae/en/
+=== dubai-student-visa-cost | dubai student visa cost | 110 | 💳
+T: Dubai student visa cost: real prices from a university
+D: What a UAE student visa costs in total, with a university's published prices for new visas, deposits and in-country changes.
+M: city=dubai
+A: Budget AED 4,000 to 9,000 in your first year for a student visa arranged by a university. Manipal Dubai publishes AED 5,460 for a new visa from outside the country, AED 7,350 from inside, and a refundable AED 3,000 deposit. Renewals cost less.
+## Published example: Manipal Dubai
+- New visa, outside the UAE, normal: AED 5,460
+- Same, express: AED 7,100
+- New visa, inside the UAE, normal: AED 7,350
+- Same, express: AED 8,715
+- Refundable visa deposit: AED 3,000
+Other universities charge a different package. The government part of the fee is smaller, and the rest covers the entry permit, medical test, Emirates ID, typing and service.
+## Save money
+- Don't travel on a visit visa and change inside the country, because that costs about AED 1,900 more in this example.
+- Avoid express unless classes have started.
+- Ask if insurance is inside the package or extra.
+- Get the deposit back when you graduate or leave. You need to cancel the visa properly.
+## Each year
+Renewal means a new medical test, insurance and Emirates ID period. Ask for the yearly renewal price when you compare universities, as it adds up over three or four years.
+?? Is the visa fee refundable if my visa is refused?
+Usually not the government part. Tuition deposits often are. Ask for the rule in writing.
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+S: ICP services and fees | https://icp.gov.ae/en/
+=== uae-student-visa | uae student visa | 590 | 🇦🇪
+T: UAE student visa: rules that apply in every emirate
+D: Length, renewal, sponsors, time abroad, working and changing university on a UAE student visa, in plain English.
+A: A UAE student visa is a one-year residence visa, renewable while you study. A licensed university or a parent sponsors it. The federal rules are the same in all emirates. Dubai handles visas through GDRFA, and the other emirates through ICP.
+## Know these rules
+- **Length:** one year at a time, renewed with proof of enrolment.
+- **Outstanding students** may get a longer visa. Ask your university if your grades qualify.
+- **Time abroad:** more than 180 days outside the country in a row can cancel it.
+- **Work:** allowed only with a permit.
+- **Changing university:** the new one takes over your sponsorship. Don't let the old one cancel you before the new one is ready.
+- **Finishing:** you have a period to leave, find a job or change status. Ask for your exact date in writing.
+## Dubai or another emirate?
+The entry permit comes from the emirate where your university is. You can live in one emirate and study in another. Check that your health insurance works in both.
+## Family visits
+Parents can visit on a tourist visa, and some nationalities get one on arrival. A student normally can't sponsor parents.
+?? What is the difference between a student visa and a residence visa?
+A student visa is one type of residence visa. You get an Emirates ID and can open a bank account, rent and get a phone line.
+S: UAE government: residence visa for studying | https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae
+=== dubai-job-seeker-visa | job seeker visa dubai | 3600 | 🔎
+T: Job-seeker visa for the UAE: 60, 90 or 120 days
+D: Who can get the UAE job-seeker visa, how much it costs, which graduates qualify and how to use the days well.
+M: city=dubai topic=after
+A: The UAE's job-seeker visit visa lets you stay 60, 90 or 120 days to look for work, without a sponsor. You need at least a bachelor's degree and must either fit the ministry's skill levels 1 to 3 or have graduated within two years from one of the world's top 500 universities.
+## Who qualifies
+- A bachelor's degree or equivalent, attested
+- Skill level 1, 2 or 3 under MoHRE: managers, professionals and technicians
+- **or** a graduate of the last two years from a top-500 university
+- Proof that you can pay for your stay
+## What it costs
+Press reports put the total at about AED 1,495 for 60 days, AED 1,655 for 90 and AED 1,815 for 120, including a refundable deposit. Fees change, so check the official page.
+## Make the days count
+**Before you fly:** send thirty tailored applications, book ten coffee meetings and attest your degree.
+**Week 1 and 2:** meet people in person, visit recruitment firms, fix your CV after feedback.
+**Week 3 to 8:** interviews. Ask every company when they will decide.
+**Last three weeks:** choose, or plan your exit. Never overstay, because fines grow every day.
+## Is it better than a visit visa?
+Employers can hire people on either. The job-seeker visa gives you more days in one go and shows that you are here for work. It doesn't let you work before you have a permit.
+?? Can I extend a job-seeker visa?
+Plan as if you can't. Check the official page for the current rule on extension.
+S: UAE government: visa to explore job opportunities | https://u.ae/en/information-and-services/visa-and-emirates-id
+=== golden-visa-for-students | golden visa for students in uae | 110 | 🏅
+T: Golden visa for students and graduates in the UAE
+D: The GPA you need, the time limit after graduation and the documents for a ten-year UAE golden visa as a top student.
+M: topic=after
+A: Outstanding students can get a UAE golden visa. School leavers need about 95% in the final year. University graduates need a GPA of at least 3.5 from a class A university or 3.8 from class B, and must apply within two years of graduating. The visa lets you live here without an employer as sponsor.
+## School students
+You need a high average, around 95%, a recommendation and usually an application through the education authority. The visa for school leavers is normally shorter and can be extended while you study.
+## University graduates
+- GPA of 3.5 or more from a class A university, or 3.8 from class B
+- Graduated no more than two years ago
+- Degree recognised in the UAE
+- A letter from your university
+The ministry decides which class a university belongs to. Ask your registrar.
+## Why it matters
+- You don't lose your home here if you leave a job
+- You can sponsor your family
+- You can spend a long time abroad without losing the visa
+## If you miss the GPA
+Other golden visa routes look at salary, a scarce skill, investment or a start-up. Many people qualify in their thirties, not at 22.
+?? Do graduates of foreign universities qualify?
+There is a route for graduates of the world's top 100 universities. Check the current rule on the official page.
+S: Abu Dhabi Residents Office | https://www.adro.gov.ae
+S: UAE government: golden visa | https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa
+=== freelance-visa-dubai | freelance visa dubai | 8100 | 🧑‍💻
+T: Freelance visa in Dubai: permits, costs and who it suits
+D: How to freelance legally in Dubai: GoFreelance, DMCC and the green visa, with prices, conditions and advice for new graduates.
+M: city=dubai topic=work
+A: To freelance legally in Dubai you need a freelance permit, and then a residence visa linked to it if you don't have one. A GoFreelance permit costs AED 7,500 a year. Visa, establishment card and Emirates ID are extra. The five-year green visa has stricter conditions.
+## Three routes
+- **GoFreelance (TECOM free zones):** media, tech, education and design. AED 7,500 a year for the permit.
+- **DMCC freelance licence:** AED 4,020 for the licence, with visa costs on top.
+- **Green visa for freelancers:** five years, no sponsor. You need a MoHRE freelance permit, a bachelor's or specialised diploma, and income of at least AED 360,000 over the last two years.
+## Can students freelance?
+If you are on a parent's or spouse's visa, you may only need the permit. On a university-sponsored student visa, ask the university first, because its rules decide.
+## Do the maths first
+Add the permit, visa, insurance, co-working and a bad month. Many freelancers need AED 5,000 to 6,000 a month before they pay themselves. Start with two paying clients, not zero.
+## Get paid safely
+Take 40 to 50% before you start, write the scope on one page and use a business account. Late payment is the main reason freelancers give up.
+?? Is a freelance visa the same as a work visa?
+No. With a work visa, one employer sponsors you. With a freelance permit you work for many clients in your approved activity only.
+S: GoFreelance | https://gofreelance.ae
+S: UAE government: green visa | https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/green-visa
+=== equivalency-certificate-uae | equivalency certificate uae | 8100 | 📄
+T: Equivalency certificate in the UAE: school and degree
+D: When you need an equivalency certificate in the UAE, how school equivalency differs from degree recognition, and how to prepare.
+M: topic=papers
+A: "Equivalency" means two things in the UAE. **School equivalency** confirms that your Class 12, A levels or diploma equals the UAE secondary certificate, and universities often ask for it. **Degree recognition** confirms a foreign university degree for work or further study, and the higher-education ministry handles it.
+## School certificate equivalency
+You normally need it if you finished school outside the UAE's national system and want to join a UAE-licensed university. You apply online to the education ministry, with:
+- your final certificate and transcripts, attested
+- marks for the last two or three years
+- passport and Emirates ID
+- subject proof for American, British or other systems. AUS, for example, asks American-curriculum students for a score of at least 450 in SAT Maths
+Ask the university which form it wants. Branch campuses in free zones may not need it.
+## Degree recognition
+The Ministry of Higher Education and Scientific Research runs this. Your degree is first checked by an approved verification partner, and then the ministry decides. Prepare the certificate, transcript, passport and proof of where you studied. If documents are missing, you get a short time to add them.
+## Common reasons for refusal
+- The university isn't accredited in its own country
+- The degree was online or mostly by distance
+- Total study time was too short
+- Names or dates don't match
+?? How long does an equivalency certificate take in the UAE?
+From a few days to several weeks, depending on verification abroad. Don't leave it for the week before your visa.
+?? Who needs degree recognition?
+People applying for government jobs, regulated professions and some master's degrees. Many private employers don't ask.
+S: Ministry of Higher Education and Scientific Research | https://www.mohesr.gov.ae
+S: Ministry of Education | https://www.moe.gov.ae
+=== degree-attestation-uae | degree attestation uae | 1900 | 🖋️
+T: Degree attestation for the UAE: the chain, step by step
+D: How to attest a degree for the UAE from India, Pakistan, the UK, the USA and other countries, with order, time and common mistakes.
+M: topic=papers
+A: Attestation proves that your degree is real. It always follows the same chain: a local authority in the country that issued it, then that country's foreign ministry, then the UAE Embassy there, and finally the UAE's Ministry of Foreign Affairs (MoFA), which charges AED 150 for an educational certificate.
+## The chain by country
+- **India:** university check or state HRD, Ministry of External Affairs, UAE Embassy, UAE MoFA
+- **Pakistan:** Higher Education Commission, Ministry of Foreign Affairs, UAE Embassy, UAE MoFA
+- **UK:** solicitor or notary, Foreign Office legalisation, UAE Embassy, UAE MoFA
+- **USA:** notary, state, US Department of State, UAE Embassy, UAE MoFA
+- **Philippines:** CHED or school, DFA, UAE Embassy, UAE MoFA
+## Good to know
+1. Do it **before** you travel. From inside the UAE you must courier your original home.
+2. Attest the **degree**. Ask before you pay to attest every marksheet.
+3. Keep the original flat and never laminate it.
+4. Use a tracked service, and photograph the document front and back before you send it.
+## Time and cost
+Allow three to eight weeks. The government fees are small, and agents charge for the running. Ask an agent for a price that separates official fees from service.
+?? Is the apostille enough for the UAE?
+Not on its own for most countries. The UAE uses embassy and MoFA attestation, so check the latest rule for your country.
+S: UAE Ministry of Foreign Affairs: attestation | https://www.mofa.gov.ae/en/Services
+R: mofa-attestation, certificate-attestation-uae, equivalency-certificate-uae
+=== certificate-attestation-uae | certificate attestation uae | 1600 | 📑
+T: Certificate attestation in the UAE: which papers, and why
+D: Which certificates students and families must attest for the UAE: school, birth, marriage and medical papers, with a simple order.
+M: topic=papers
+A: Students usually attest their final school certificate, and graduates attest their degree. Families who move together may also need birth and marriage certificates. Ask the office that wants the paper, because attesting everything is a waste of money.
+## Who asks for what
+- **University admission:** final school certificate and transcript
+- **Work visa for skilled jobs:** highest degree
+- **Family visa:** marriage certificate, children's birth certificates
+- **Teaching jobs:** degree, teaching qualification, police clearance
+- **Health licence:** degree, internship and experience letters
+## Papers issued inside the UAE
+UAE certificates follow another path. A UAE school or university certificate goes to the education authority and then MoFA, if you want to use it abroad. Do this before you leave the country.
+## Translation
+If a paper isn't in Arabic or English, use a legal translator licensed in the UAE. A translation from abroad may be refused.
+## Avoid fake stamps
+Never accept a "fast" attestation without a receipt from each office. Forged stamps can end in a ban, even if an agent did it. MoFA lets you check attestations online.
+?? Do I need to attest Class 10 and Class 12 certificates?
+Usually Class 12 is enough. Some universities also want Class 10 for equivalency.
+S: UAE Ministry of Foreign Affairs | https://www.mofa.gov.ae/en/Services
+=== mofa-attestation | mofa attestation | 8100 | 🏢
+T: MoFA attestation in the UAE: cost, time and how to do it online
+D: How to get a UAE Ministry of Foreign Affairs attestation online, what it costs for certificates and what must be done first.
+M: topic=papers
+A: MoFA attestation is the last stamp on a document for use in the UAE, and the first one if a UAE document goes abroad. It costs AED 150 for an educational or personal certificate. You apply on the ministry's website or app with UAE Pass, then send or present the document.
+## Before MoFA will accept it
+The document must already carry the stamp of the UAE Embassy in the country that issued it. If it was issued in the UAE, it needs the stamp of the responsible UAE authority, such as the education or health ministry.
+## Online, in five steps
+1. Sign in at mofa.gov.ae with UAE Pass.
+2. Choose attestation of official documents.
+3. Upload a clear colour scan.
+4. Pay AED 150 per certificate and choose the courier if it is offered.
+5. Track the request, then check the stamp or e-sticker.
+## Commercial papers cost more
+Invoices and company contracts have a different, higher fee. If an agent quotes you the commercial price for a degree, ask why.
+## Common problems
+- The embassy stamp is unreadable
+- The certificate is laminated
+- The name differs from the passport
+- The scan is black and white
+?? Can I do MoFA attestation without UAE Pass?
+The website may offer other ways to sign in or approved centres. UAE Pass is the simplest once you have an Emirates ID.
+S: UAE Ministry of Foreign Affairs: services | https://www.mofa.gov.ae/en/Services
+=== education-system-in-uae | education system in uae | 170 | 🏫
+T: The education system in the UAE, from KG to university
+D: Curricula, school years, exams and university entry in the UAE explained for parents who are new to the country.
+M: topic=study
+A: Children in the UAE usually start KG at four and Grade 1 at six, and finish Grade 12 at about 18. Public schools teach the national curriculum, mainly in Arabic. Most expat children go to private schools with Indian, British, American, IB or other curricula.
+## The main choices
+- **Indian (CBSE, ISC):** the lowest fees and the widest network
+- **British:** GCSE and A levels, the most common choice in Dubai
+- **American:** high school diploma, often with SAT or AP
+- **IB:** broad and demanding, usually the most expensive
+- **UAE national curriculum:** Arabic, open to residents in many cases
+## Who runs it
+The Ministry of Education sets national policy. KHDA inspects private schools in Dubai, ADEK in Abu Dhabi and SPEA in Sharjah. Their inspection reports are free, and more useful than any brochure.
+## What it means for university
+Each curriculum gives entry to UAE universities, with different rules. Keep every yearly report from Grade 9 onwards, because universities such as AUS look at the last three years. Pick maths and a science in the final years if your child may want engineering or medicine.
+## Moving in the middle of school
+Avoid changing curriculum after Grade 10. If you must move, ask the new school how it will count the subjects already finished.
+?? Is education free for expats in the UAE?
+Mostly not. Expats pay school and university fees, though some public schools accept residents for a fee.
+S: UAE government: education | https://u.ae/en/information-and-services/education
+S: KHDA | https://web.khda.gov.ae
+=== education-in-uae | education in uae | 1000 | 📖
+T: Education in the UAE: quality, cost and what parents ask
+D: How good are schools and universities in the UAE? Fees, inspections, rankings and planning ahead for families.
+M: topic=study aud=parent
+A: Education in the UAE is strong at the top and uneven in the middle. Six UAE universities are in the QS World top 600 for 2027, and private schools are inspected in public. The price is high, so families who plan fees early have more choice.
+## University quality in numbers
+[[rank c=AE n=8 cap=Leading_UAE_universities]]
+## What families spend
+School fees run from a few thousand dirhams a year in some Indian-curriculum schools to over AED 100,000 in top British and IB schools. University costs AED 45,000 to 90,000 a year at most private places. It pays to start saving when the child is small, or to ask your employer about an education allowance.
+## Three decisions that matter
+1. **Curriculum:** choose one your child can continue if you move.
+2. **Location:** a long bus ride costs more happiness than a small difference in rating.
+3. **University plan:** decide by Grade 10 whether you aim for the UAE, home or a third country.
+## Staying for university
+More families now keep their children here for a first degree and send them abroad for a master's. It saves rent and lets an 18-year-old grow up closer to home. [Our page for parents](/parents/uae) covers safety, housing and visas.
+?? Is a UAE degree good enough for a master's abroad?
+Yes, if the programme is accredited and the grades are good. Graduates go on to the UK, USA, Canada and Europe every year.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+S: UAE government: education | https://u.ae/en/information-and-services/education

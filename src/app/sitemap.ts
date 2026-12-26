@@ -9,6 +9,8 @@ import { studyCombos } from "@/lib/study";
 import { pairs } from "@/lib/versus";
 import { loans } from "@/data/loans";
 import { countries } from "@/data/countries";
+import { cities } from "@/data/cities";
+import { posts } from "@/content/blog";
 import { DATA_CHECKED } from "@/data/updated";
 
 const SUBJECTS = ["business", "engineering", "computing", "health", "medicine", "law", "design", "media", "hospitality", "education", "science", "humanities", "architecture", "aviation"];
@@ -39,6 +41,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...loans.map((l) => ({ path: `/student-loans/${countries.find((c) => c.iso === l.iso)!.slug}`, priority: 0.8, freq: "monthly" as const })),
     ...gulf.flatMap((g) => [`/scholarships/${g.slug}`, `/cost/${g.slug}`].map((path) => ({ path, priority: 0.8, freq: "monthly" as const }))),
     ...pairs().map((x) => ({ path: `/compare/${x.slug}`, priority: 0.7, freq: "monthly" as const })),
+    { path: "/rankings", priority: 0.9, freq: "monthly" },
+    ...gulf.map((g) => ({ path: `/rankings/${g.slug}`, priority: 0.8, freq: "monthly" as const })),
+    { path: "/subjects", priority: 0.9, freq: "monthly" },
+    { path: "/life", priority: 0.9, freq: "monthly" },
+    ...gulf.map((g) => ({ path: `/life/${g.slug}`, priority: 0.7, freq: "monthly" as const })),
+    ...cities.map((c) => ({ path: `/life/${c.id}`, priority: 0.7, freq: "monthly" as const })),
+    { path: "/faq", priority: 0.9, freq: "weekly" },
+    { path: "/alumni", priority: 0.6, freq: "weekly" },
+    { path: "/for-universities", priority: 0.4, freq: "monthly" },
     { path: "/about", priority: 0.4, freq: "monthly" },
     { path: "/contact", priority: 0.4, freq: "monthly" },
     ...universities.map((u) => ({ path: `/universities/${u.slug}`, priority: 0.8, freq: "monthly" as const })),
@@ -46,7 +57,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...hubCountries.map((c) => ({ path: `/study-from/${c.slug}`, priority: 0.8, freq: "monthly" as const })),
     ...SUBJECTS.map((s) => ({ path: `/subjects/${s}`, priority: 0.7, freq: "monthly" as const })),
   ];
-  return paths.flatMap(({ path, priority, freq }) =>
+  // Guides exist in English only
+  const guides = [{ url: `${siteUrl}/en/blog`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.9 }, ...posts.map((p) => ({ url: `${siteUrl}/en/blog/${p.slug}`, lastModified: new Date(p.date), changeFrequency: "monthly" as const, priority: p.pillar ? 0.9 : 0.7 }))];
+  return [...guides, ...paths.flatMap(({ path, priority, freq }) =>
     locales.map((l) => ({
       url: `${siteUrl}/${l}${path}`,
       lastModified: now,
@@ -54,5 +67,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority,
       alternates: { languages: Object.fromEntries(locales.map((x) => [htmlLang[x], `${siteUrl}/${x}${path}`])) },
     })),
-  );
+  )];
 }

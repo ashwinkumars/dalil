@@ -19,6 +19,10 @@ export function pageMeta(opts: {
   noindex?: boolean;
   /** The route has its own opengraph-image file */
   ownImage?: boolean;
+  /** Published in English only: no other language versions to point to */
+  enOnly?: boolean;
+  /** Articles: date in ISO form */
+  published?: string;
 }): Metadata {
   const url = `${siteUrl}/${opts.lang}${opts.path}`;
   // One brand mention, and only when the whole title still fits in a search result.
@@ -28,17 +32,17 @@ export function pageMeta(opts: {
   return {
     title: { absolute: title },
     description: opts.description,
-    alternates: alternates(opts.lang, opts.path),
+    alternates: opts.enOnly ? { canonical: url, languages: { en: url, "x-default": url } } : alternates(opts.lang, opts.path),
     robots: opts.noindex ? { index: false, follow: true } : undefined,
     openGraph: {
-      type: "website",
+      ...(opts.published ? { type: "article" as const, publishedTime: opts.published, modifiedTime: opts.published } : { type: "website" as const }),
       url,
       title: base,
       description: opts.description,
       ...image,
       siteName: opts.siteName,
       locale: ogLocale[opts.lang],
-      alternateLocale: locales.filter((l) => l !== opts.lang).map((l) => ogLocale[l]),
+      alternateLocale: opts.enOnly ? undefined : locales.filter((l) => l !== opts.lang).map((l) => ogLocale[l]),
     },
     twitter: { card: "summary_large_image", title: base, description: opts.description, ...image },
   };

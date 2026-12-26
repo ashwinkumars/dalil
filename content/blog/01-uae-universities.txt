@@ -1,0 +1,523 @@
+# uae-universities | Universities in the UAE | 🎓 | Where to study in each emirate, by type and by budget.
+M: c=AE topic=unis
+=== universities-in-dubai | universities in dubai | 8100 | 🏙️
+T: Universities in Dubai: the full list with fees and rankings
+D: Every degree-awarding university in Dubai in one place, with type, yearly tuition and rankings, plus how to pick the right one for you.
+M: pillar city=dubai
+A: Dubai has more than 50 degree-awarding universities. Most are branch campuses from the UK, India, Australia, France and the USA, and the rest are UAE universities. Bachelor's tuition runs from about AED 27,600 to over AED 160,000 a year, so your shortlist depends on subject and budget first, and on ranking second.
+## The universities, with fees and rankings
+[[unis c=AE city=dubai n=52]]
+## Three kinds of university, and why it matters
+**Branch campuses** give you a degree from the home university, such as Heriot-Watt, Birmingham, BITS Pilani or Murdoch. You study in Dubai and your certificate normally carries the home university's name. **UAE private universities**, such as the American University in Dubai and Canadian University Dubai, award their own degrees, licensed in the UAE. **Specialist schools** teach one or two fields: ESMOD for fashion, DIDI for design, SAE for media.
+None of these is better by default. A branch campus helps if you want to move to that country later. A UAE university often has more clubs, housing and sport on site.
+## Who licenses them
+Dubai's universities are regulated by KHDA, and many also hold a federal licence and programme accreditation from the ministry's Commission for Academic Accreditation. If you may work for the UAE government or continue your studies in a country with strict rules, ask the university which body accredits **your exact programme**, and get the answer in writing.
+## How to build a shortlist in an evening
+1. Pick your subject. Our [subject guides](/subjects) show what each one is really like.
+2. Set a yearly limit that includes rent. See [the cost of living in Dubai](@cost-of-living-in-dubai) before you decide.
+3. Keep three universities you can afford and one that needs a scholarship. [Scholarships in Dubai](@scholarships-in-dubai) lists real ones.
+4. Compare them [side by side](/compare), then visit or take a [virtual tour](/virtual-tours).
+5. Check the entry rules and [start dates](/deadlines). September is the main intake and January is the second.
+## Where the campuses are
+Most students study in one of two clusters. [Dubai International Academic City](@dubai-academic-city) is the larger one, near Silicon Oasis, with cheaper rent close by. [Dubai Knowledge Park](@dubai-knowledge-park) is next to Internet City and Media City, which is handy for internships and dearer for housing.
+?? How many universities are there in Dubai?
+Dalil lists 52 degree-awarding universities in Dubai, not counting training centres and test-prep institutes.
+?? Which is the cheapest university in Dubai?
+Among those that publish fees, Saint Joseph University's law degree, some BITS Pilani and Symbiosis programmes and Dubai Medical University's health courses sit at the lower end. See [the cheapest universities in Dubai and the UAE](@cheapest-universities-in-dubai).
+?? Can I study in Dubai in English?
+Yes. Almost every programme is taught in English. Law and Islamic studies are the main exceptions at some UAE universities.
+S: KHDA higher education directory | https://web.khda.gov.ae/en/education-directory/Higher-Education
+S: Commission for Academic Accreditation | https://caa.ae/Pages/Institutes/All.aspx
+R: best-universities-in-dubai, cheapest-universities-in-dubai, british-universities-in-dubai, study-in-dubai
+=== universities-in-uae | universities in uae | 4400 | 🇦🇪
+T: Universities in the UAE: all seven emirates compared
+D: A map of UAE universities by emirate, with public, private and branch campuses, fees, rankings and advice on which emirate suits you.
+A: The UAE has 89 degree-awarding universities on Dalil. Dubai has the widest choice, Abu Dhabi has the best-funded research universities, and Sharjah has the largest traditional campuses. The three federal universities mainly serve Emirati citizens but also admit international students who pay.
+## The top-ranked twenty
+[[unis c=AE ranked n=20 cap=Ranked_universities_in_the_UAE]]
+## Which emirate fits you?
+- **Dubai:** the most choice and the most internships, at the highest rents. [See the list](@universities-in-dubai).
+- **Abu Dhabi:** Khalifa University, NYU Abu Dhabi, MBZUAI and Sorbonne, with generous scholarships for strong students. [See the list](@universities-in-abu-dhabi).
+- **Sharjah:** University City holds AUS and the University of Sharjah on one huge campus. [See the list](@universities-in-sharjah).
+- **Ajman and Ras Al Khaimah:** lower rents and strong health sciences. [Ajman](@universities-in-ajman) and [Ras Al Khaimah](@universities-in-ras-al-khaimah).
+- **Al Ain:** a calm, green university town, home to UAE University. [See the list](@universities-in-al-ain).
+## Public, private or branch?
+UAE University, Zayed University and the Higher Colleges of Technology are federal. Emiratis study there with state support, and international students pay by the credit hour. Private universities are open to all nationalities. Branch campuses give you a degree from abroad without leaving the Gulf.
+## What it costs
+Published bachelor's fees start near AED 27,600 a year and pass AED 250,000 at NYU Abu Dhabi, where most of the class receives large aid. Add AED 35,000 to 70,000 a year for a modest student life, depending on the emirate. Our [cost calculator](/cost-calculator) does the sum for you.
+?? Are UAE degrees recognised in other countries?
+Usually, if the programme is accredited, but every country and profession has its own rules. Doctors, lawyers, teachers and engineers should always ask their home council first.
+?? Which is the oldest university in the UAE?
+UAE University in Al Ain, founded in 1976 by Sheikh Zayed.
+S: UAE government: higher education | https://u.ae/en/information-and-services/education/higher-education
+S: Commission for Academic Accreditation | https://caa.ae/Pages/Institutes/All.aspx
+=== universities-in-abu-dhabi | universities in abu dhabi | 2400 | 🕌
+T: Universities in Abu Dhabi: list, fees and who they suit
+D: Khalifa, NYU Abu Dhabi, MBZUAI, Sorbonne, IIT Delhi and more: every university in Abu Dhabi with fees, rankings and funding for international students.
+M: city=abu-dhabi
+A: Abu Dhabi is where the UAE keeps its strongest research universities. Khalifa University is the country's highest in the QS World ranking, MBZUAI funds its research students fully, and NYU Abu Dhabi gives large need-based aid. If your grades are excellent, this is the first emirate to look at.
+## All universities in the city of Abu Dhabi
+[[unis c=AE city=abu-dhabi n=20]]
+## Who each one suits
+- **Khalifa University:** engineering, science and medicine, for students with 80% or more in maths and a science.
+- **MBZUAI:** artificial intelligence and nothing else, mostly at master's and PhD level.
+- **NYU Abu Dhabi:** liberal arts with a small, very international class. It is hard to get in and well funded.
+- **Sorbonne University Abu Dhabi:** humanities, law, economics and science. Bachelor's programmes last three years.
+- **IIT Delhi – Abu Dhabi:** Indian-style engineering degrees, through JEE Advanced or its own test.
+- **Abu Dhabi University:** the broadest private choice, and the most flexible for working students.
+## What daily life is like
+The city is calmer than Dubai, with sea paths, museums and good hospitals. Rents are a little lower than in Dubai, though not low. Many of these universities have housing on campus, which makes the first year easier. Read [student life in Abu Dhabi](/life/abu-dhabi) and [what it costs](@cost-of-living-in-abu-dhabi).
+## How to pay less
+Apply early and ask about aid before you ask about fees. [Khalifa University scholarships](@khalifa-university-scholarship) and the [MBZUAI scholarship](@mbzuai-scholarship) can cover everything for strong candidates.
+?? Is Al Ain part of Abu Dhabi?
+Yes, it is a city in the emirate of Abu Dhabi, about 90 minutes from the capital. We cover it [separately](@universities-in-al-ain) because daily life there is very different.
+S: ADEK list of higher education institutions | https://www.adek.gov.ae/en/Education-System/Higher-Education/List-of-Higher-Education-Institutions-in-Abu-Dhabi
+=== universities-in-sharjah | university in sharjah | 12100 | 📚
+T: Universities in Sharjah: University City and beyond
+D: AUS, University of Sharjah, Al Qasimia and more: every university in Sharjah with fees, rankings, housing and what living there is like.
+M: city=sharjah
+A: Sharjah's two big names are the American University of Sharjah (AUS) and the University of Sharjah. Both sit in University City, a planned district of campuses with housing for men and women. Rents nearby are far lower than in Dubai, and the city is quieter and more traditional.
+## The list
+[[unis c=AE city=sharjah n=12]]
+## AUS or the University of Sharjah?
+AUS is smaller, American in style and strong in engineering, architecture and business. It asks for at least an 85% school average, and competition usually pushes that higher. The University of Sharjah is larger and broader, with medicine, dentistry, pharmacy, law and Sharia next to engineering and business. Both appear in the QS and THE rankings. Our [AUS fees](@aus-fees) and [University of Sharjah fees](@university-of-sharjah-fees) pages go into the detail.
+## Before you choose Sharjah
+- Alcohol is not sold, dress is more modest than in Dubai, and housing rules are stricter. Many parents like this, and some students find it hard.
+- Traffic to Dubai at rush hour is slow. If your internship will be in Dubai, plan around [the intercity buses](@sharjah-to-dubai-bus).
+- Al Qasimia University focuses on Arabic, Islamic studies and economics, and offers scholarships to students from many countries.
+?? Can international students live on campus in Sharjah?
+Yes. AUS and the University of Sharjah both have separate residences for women and men. Apply for housing as soon as you have your offer.
+?? Is Sharjah cheaper than Dubai for students?
+For rent, clearly. A shared room starts near AED 1,400 a month, against about AED 2,650 in Dubai. See [Sharjah and Dubai compared](@sharjah-vs-dubai).
+S: University of Sharjah | https://www.sharjah.ac.ae
+S: American University of Sharjah | https://www.aus.edu
+=== universities-in-ras-al-khaimah | university in ras al khaimah | 1300 | ⛰️
+T: Universities in Ras Al Khaimah: fees and entry
+D: AURAK, RAK Medical University and the branch campuses in Ras Al Khaimah, with yearly fees, subjects and how life there compares with Dubai.
+M: city=ras-al-khaimah
+A: Ras Al Khaimah has two main universities: the American University of Ras Al Khaimah (AURAK), which teaches engineering, business and computing, and RAK Medical and Health Sciences University. A few European branch campuses add lower-cost business degrees.
+## Universities and fees
+[[unis c=AE city=ras-al-khaimah n=8]]
+## Why students choose RAK
+Rent is much lower than in Dubai, the mountains and beaches are close, and classes are small. RAK Medical University is one of the emirate's best-known names, with its teaching hospital in the city.
+## What to check first
+Some campuses here are licensed by the emirate and not by the federal ministry. That can be fine for private-sector work, but ask which authority accredits your programme if you may need federal recognition later. The former University of Bolton campus now appears as [Greater Manchester, Ras Al Khaimah](@university-of-bolton-ras-al-khaimah).
+## Getting around
+Buses link the city with Dubai in about two hours, yet a car makes life much easier. Ask your university about its own buses and housing.
+?? Is Ras Al Khaimah safe for students?
+Everyday crime is very low, and it ranks near the top of Numbeo's 2026 index. Read the [regional security guide](@is-it-safe-to-study-in-the-gulf) too.
+S: Ras Al Khaimah Department of Knowledge | https://dok.rak.ae/
+=== universities-in-ajman | university in ajman | 320 | 🌴
+T: Universities in Ajman: health sciences at lower rent
+D: Ajman University, Gulf Medical University and City University Ajman compared by fees, subjects and rankings, with tips on living there.
+M: city=ajman
+A: Ajman is small, and still has three universities worth knowing. Ajman University is the all-rounder, ranked in the QS World table. Gulf Medical University trains doctors, dentists and nurses. City University Ajman has some of the lowest business fees in the country.
+## Compare the three
+[[unis c=AE city=ajman n=5]]
+## Pick by subject
+- **Medicine:** Gulf Medical University charges AED 155,000 a year for its six-year MD. Ajman University's medicine costs AED 127,050 a year.
+- **Dentistry:** AED 132,300 a year at Gulf Medical University. Ajman University bills dentistry by the credit hour, at AED 2,668.
+- **Business, law and media:** Ajman University charges about AED 1,320 to 1,530 per credit hour.
+- **Tight budget:** City University Ajman's bachelor's programmes start near AED 30,900 a year.
+## Living in Ajman
+A shared room costs roughly AED 1,200 to 2,200 a month, the lowest range among the larger emirates. The beach is free and close. The trade-off is transport: there is no metro, and Dubai can take an hour or more at rush hour.
+?? Is Gulf Medical University in Ajman recognised abroad?
+Its programmes are accredited in the UAE. For work in your home country, ask your medical council about this exact university before you pay a deposit.
+S: Ajman University fee booklet 2026-2027 | https://www.ajman.ac.ae/upload/files/financial_documents/2026-27/Booklet_2026-2027_V02.pdf
+S: Gulf Medical University fee structure | https://gmu.ac.ae/fee-structure/
+=== universities-in-al-ain | universities in al ain | 260 | 🌳
+T: Universities in Al Ain: UAEU and Al Ain University
+D: UAE University and Al Ain University compared on fees, subjects, rankings and entry, plus what living in the Garden City is like.
+M: city=al-ain
+A: Al Ain has two universities on Dalil. UAE University is the country's oldest and one of its best ranked. Al Ain University is private, open to all nationalities, and charges less per credit hour. The city is calm, green and cheaper than the coast.
+[[unis c=AE city=al-ain n=4]]
+## UAE University for international students
+UAEU's first job is to educate Emiratis, but it also admits international students. New students in 2026-27 pay AED 2,661 per credit hour, which is about AED 319,000 for a 120-credit degree. Scholarships reduce this for strong applicants. [More on UAEU fees](@uae-university-fees).
+## Al Ain University
+Credit hours at the Al Ain campus cost AED 1,200 for computer science, education and languages, AED 1,300 for business, AED 1,400 for law and AED 1,700 for pharmacy. The Abu Dhabi campus charges a little more.
+## What living here is like
+There is an oasis, a mountain, a zoo and very little nightlife. Families like it, and so do students who want to focus. Buses reach Abu Dhabi and Dubai in roughly two hours.
+?? Can I study at UAE University if I am not Emirati?
+Yes. You apply as an international student, pay by the credit hour or win a scholarship, and need strong grades.
+S: UAEU international student rates | https://www.uaeu.ac.ae/en/dvcsae/student_account_office/program-and-housing-rates-international-students-undergraduate-students.shtml
+S: Al Ain University financial information | https://aau.ac.ae/en/admission/financial-info/financial-information
+=== best-universities-in-dubai | best universities in dubai | 3600 | 🥇
+T: Best universities in Dubai, and how to judge "best"
+D: The best universities in Dubai by ranking, by subject and by value. With an honest look at what rankings can and can't tell you.
+M: city=dubai
+A: Among Dubai's own universities, Canadian University Dubai and the American University in Dubai lead in the QS World 2027 table. Many branch campuses share the rank of their home university abroad: Birmingham, Heriot-Watt, Wollongong and Curtin are strong names. "Best" depends on your subject, so start there.
+## Dubai universities with their own rank
+[[rank c=AE city=dubai n=12 cap=Ranked_as_Dubai_universities]]
+## Why branch campuses are missing from that table
+Ranking bodies score the whole university, and not one campus. Birmingham's rank belongs to the University of Birmingham in England. The Dubai campus shares the degree and the standards, but its size, research and student mix are different. Treat the home rank as a sign of the name on your certificate, and judge the campus by visiting.
+## Best by subject
+- **Engineering:** Heriot-Watt, BITS Pilani, Birmingham and RIT Dubai. [Compare](@engineering-colleges-in-dubai).
+- **Business:** AUD, Heriot-Watt, SP Jain, Hult, Middlesex and Wollongong. [Compare](@business-schools-in-dubai).
+- **Medicine:** Mohammed Bin Rashid University and Dubai Medical University. [Compare](@medical-universities-in-dubai).
+- **Design:** DIDI, AUD and ESMOD. [Compare](@fashion-design-courses-in-dubai).
+## Five questions that beat a ranking
+1. What share of last year's graduates had a job or a master's place after six months, and how was it counted?
+2. Who teaches first-year classes?
+3. Is my programme accredited, and by whom?
+4. What does the whole degree cost, with VAT, visa and housing?
+5. Can I speak to a current student from my country?
+?? What is the number one university in Dubai?
+There is no official number one. In QS World 2027, Canadian University Dubai (616) and AUD (620) are the highest among universities based in Dubai.
+S: QS World University Rankings | https://www.topuniversities.com/world-university-rankings
+R: university-ranking-in-uae, universities-in-dubai
+=== best-universities-in-uae | best universities in uae | 3600 | 🏆
+T: Best universities in the UAE for 2027
+D: The top UAE universities in QS, THE and ShanghaiRanking 2027, what each is strong in, and the best choices by budget and subject.
+A: Khalifa University is the UAE's best-ranked university in QS World 2027, at 147. UAE University (217), the American University of Sharjah (258), the University of Sharjah (283) and Abu Dhabi University (348) complete the top five. NYU Abu Dhabi and MBZUAI are just as selective, but they are not listed as separate universities in QS.
+## The table
+[[rank c=AE n=15]]
+## What each leader is good at
+- **Khalifa University:** engineering, energy, aerospace and medicine, with strong funding.
+- **UAE University:** the broadest public university, strong in agriculture, science and education.
+- **American University of Sharjah:** architecture, engineering and business, in an American format.
+- **University of Sharjah:** medicine, dentistry and health sciences.
+- **Abu Dhabi University:** business and flexible study for people who work.
+## Why the tables disagree
+QS gives a lot of weight to reputation surveys. THE looks more at research and teaching. ShanghaiRanking counts top research papers and prizes. A university can rise in one and fall in another in the same year. Use rankings to build a list, then choose by course, cost and place. Our [rankings page](/rankings/uae) shows all five tables together.
+## Two that rankings hide
+**NYU Abu Dhabi** is part of New York University, so it shares that rank. **MBZUAI** is ranked by CSRankings among the world's strongest for AI research, though it is too specialised for general tables.
+?? Is a higher-ranked university better for jobs in the UAE?
+It helps at large companies and for golden visa rules. For most first jobs, employers care more about internships, Arabic or other languages, and the interview.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+S: THE World University Rankings 2027 | https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking
+=== cheapest-universities-in-dubai | cheapest universities in dubai | 480 | 💸
+T: Cheapest universities in Dubai and the UAE, by yearly fee
+D: UAE universities sorted by their lowest published bachelor's tuition, with the extra costs people forget and safe ways to cut the bill.
+A: The lowest published bachelor's fees in the UAE start near AED 27,600 to 31,000 a year, at Saint Joseph University in Dubai, Liwa University and City University Ajman. BITS Pilani and Symbiosis are among the lower-cost choices in Dubai for engineering and business.
+## Lowest bachelor's fees first
+[[unis c=AE sort=fee n=20 cap=UAE_universities_by_lowest_bachelor's_fee]]
+## A low fee is not a low bill
+Tuition is about half of what most students spend. Before you compare, add:
+- 5% VAT if the price excludes it
+- student visa, medical test and insurance
+- rent, which can differ by AED 15,000 a year between emirates
+- transport: a campus far from cheap housing costs time and money
+A university with AED 8,000 more tuition and a dorm place can work out cheaper.
+## Safe ways to pay less
+- Look at evening and weekend programmes. At Manipal Dubai, the evening BBA costs AED 45,675 a year against AED 55,020 for the day version.
+- Study in Ajman, Sharjah or Al Ain, where rooms are cheaper.
+- Ask about sibling, early-payment and merit discounts, and get the answer in writing.
+- Check [full scholarships](@scholarships-in-uae) before you rule out an expensive name.
+## Warning signs
+Walk away from any "university" that promises a degree in weeks, takes fees by personal transfer, or can't show its licence. Every university on Dalil is on an official register.
+?? Is there free university in the UAE?
+Not for everyone. MBZUAI funds its research master's and PhD students, and Khalifa University gives full scholarships to some students. For others, tuition applies.
+S: KHDA higher education directory | https://web.khda.gov.ae/en/education-directory/Higher-Education
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+=== british-universities-in-dubai | british universities in dubai | 2900 | 🇬🇧
+T: British universities in Dubai: the full list and fees
+D: UK universities with a campus in Dubai: Birmingham, Heriot-Watt, Middlesex, De Montfort and more. Fees, degrees and what differs from the UK.
+M: city=dubai
+A: Several UK universities teach full degrees in Dubai, including Birmingham, Heriot-Watt, Middlesex, De Montfort, Bradford, Manchester and Strathclyde. Bachelor's degrees usually take three years, plus a foundation year if your school system ends after 12 years without A levels.
+## UK universities in the UAE
+[[unis c=AE home=GB n=16 cap=UK_universities_in_the_UAE]]
+## The main ones
+**University of Birmingham Dubai** is a Russell Group university with fees close to UK level. **Heriot-Watt** has been here since 2005 and is known for engineering, construction and business. **Middlesex** is one of the largest, with fees around AED 64,600 to 68,400 a year. **De Montfort** offers business, computing and design. **Manchester, Strathclyde and Bradford** mainly teach working adults, with part-time MBAs and master's degrees.
+The British University in Dubai is a UAE university despite its name. It mostly teaches postgraduate students, in partnership with UK universities.
+## What you gain, and what you miss
+You get a UK degree, live closer to home and can move to the UK campus for a term at some universities. You don't get UK student-visa rights: a degree finished in Dubai doesn't open the UK Graduate visa. The campus is also smaller, with fewer clubs and course options.
+## Entry
+Expect A levels, IB or a foundation year. Indian students usually need good Class 12 marks. IELTS is typically 6.0 to 6.5.
+?? Is a UK degree from Dubai the same as one from the UK?
+The degree is awarded by the same university and quality-checked by it. Ask whether the certificate or transcript names the place of study, because practice varies.
+?? Are fees cheaper than in the UK?
+At most UK campuses in Dubai, yes for international students. Birmingham is the exception, with fees from about AED 146,800 a year.
+S: KHDA higher education directory | https://web.khda.gov.ae/en/education-directory/Higher-Education
+R: heriot-watt-dubai-fees, middlesex-dubai-fees, birmingham-dubai-fees
+=== american-universities-in-uae | american university in uae | 12100 | 🇺🇸
+T: American universities in the UAE: which are really American?
+D: NYU Abu Dhabi, RIT Dubai, AUS, AUD, AURAK and Hult explained. Who awards a US degree, who follows the US style, fees and entry.
+A: Two different things carry the word "American". NYU Abu Dhabi, RIT Dubai and Hult are campuses of US universities and give US degrees. AUS, AUD and AURAK are UAE universities that follow the American model. Both can be excellent, so check who awards the degree.
+[[unis only=nyu-abu-dhabi,rit-dubai,american-university-of-sharjah,american-university-in-dubai,aurak,hult-dubai,american-university-in-the-emirates,georgetown-dubai cap=American_and_American-style_universities]]
+## How the American system works
+You study for four years. The first year or two include general courses in writing, maths and social science, and you choose or change your major later. Grades come from quizzes, projects and attendance, not only final exams. It suits students who are not sure of their subject yet.
+## Which one for you?
+- **Top grades, need funding:** NYU Abu Dhabi. It is extremely selective and generous.
+- **Engineering or computing with a US degree:** RIT Dubai, with fees near AED 68,000 a year.
+- **Architecture, engineering, campus life:** AUS, with a minimum school average of 85%.
+- **Business, media and design in the city:** AUD.
+- **Lower cost of living:** AURAK in Ras Al Khaimah.
+## Tests
+SAT is required or helps at several of these. AUS asks for at least 450 in SAT Maths from American-curriculum students. See [the SAT in the UAE](@sat-exam-uae).
+?? Is AUS an American university?
+It is a UAE university in Sharjah that follows the American system. It is accredited in the USA by the Middle States Commission on Higher Education.
+S: AUS application requirements | https://www.aus.edu/admissions/bachelors-degrees/application-requirements
+=== australian-universities-in-dubai | australian universities in dubai | 880 | 🦘
+T: Australian universities in Dubai: Wollongong, Murdoch, Curtin
+D: Compare the three Australian campuses in Dubai on fees, subjects, entry scores and transfer to Australia.
+M: city=dubai
+A: Three Australian universities have campuses in Dubai: Wollongong (UOWD), Murdoch and Curtin. Fees are close, from about AED 60,900 to 68,900 a year for a bachelor's, so choose by subject and by whether you want to finish in Australia.
+[[unis only=university-of-wollongong-in-dubai,curtin-university-dubai,murdoch-university-dubai fee=bachelor cap=Australian_campuses_in_Dubai]]
+## How they differ
+**UOWD** is the oldest, open in Dubai since 1993, and the broadest: business, engineering, computing and media. **Murdoch** is known for media, communication, psychology and business, in Academic City. **Curtin** is the newest of the three, also in Academic City, with business, computing, psychology and mining-related links from Perth.
+SP Jain is sometimes counted too, because it is registered in Australia, although it began in Dubai and Singapore. [Read about its fees](@sp-jain-dubai-fees).
+## Transferring to Australia
+All three let students move to the home campus if grades and seats allow. Two things to know before you plan on it: Australian fees are much higher, and you need an Australian student visa with proof of funds. Ask for the transfer rules for your exact degree.
+## Entry
+Murdoch and Curtin list IELTS 5.5 as the lowest English score for some routes. A foundation or diploma year is open to students whose grades are lower.
+?? Do Dubai graduates get Australian post-study work rights?
+Usually not. Those rights depend on having studied in Australia for a minimum time.
+S: University of Wollongong in Dubai | https://www.uowdubai.ac.ae
+S: Curtin University Dubai | https://curtindubai.ac.ae
+=== indian-universities-in-dubai | indian universities in dubai | 390 | 🇮🇳
+T: Indian universities in Dubai and Abu Dhabi: fees and entry
+D: BITS Pilani, Manipal, Amity, Symbiosis, SP Jain, IIT Delhi and IIM Ahmedabad in the UAE. Fees, entrance tests and recognition in India.
+A: Seven well-known Indian names now teach in the UAE: BITS Pilani, Manipal, Amity, Symbiosis and IMT in Dubai, IIM Ahmedabad's Dubai campus, and IIT Delhi in Abu Dhabi. Bachelor's fees run from about AED 37,500 to 86,000 a year.
+[[unis only=bits-pilani-dubai,manipal-dubai,amity-university-dubai,symbiosis-dubai,imt-dubai,iit-delhi-abu-dhabi,iim-ahmedabad-dubai,sp-jain-dubai cap=Indian_universities_in_the_UAE]]
+## Which one, for what
+- **Engineering:** [BITS Pilani Dubai](@bits-pilani-dubai-fees) admits on Class 12 marks, with 60% in physics, chemistry and maths. [IIT Delhi – Abu Dhabi](@iit-abu-dhabi) uses JEE Advanced or its own test.
+- **Management:** [IIM Ahmedabad Dubai](@iim-ahmedabad-dubai) runs a one-year MBA for people with experience. IMT and SP Jain take younger students too.
+- **A bit of everything:** Manipal and Amity have the widest choice, from psychology to architecture.
+- **Business and tech on a budget:** Symbiosis, from AED 42,000.
+## Will India recognise the degree?
+Ask for the university's approval from its Indian regulator (UGC, AICTE or its own act) and its UAE licence. For government jobs or further study in India, you may need an equivalence letter from the Association of Indian Universities. Get this confirmed before you pay.
+## Is it worth it?
+You pay more than in India, but far less than in the UK or Australia. The gain is a Gulf network and UAE internships, close to home. If you have a place at a top IIT or NIT at home, weigh that seriously.
+?? Is JEE needed for engineering in Dubai?
+Not for BITS Pilani Dubai or Manipal. IIT Delhi – Abu Dhabi accepts JEE Advanced or its own CAET test.
+S: BITS Pilani Dubai in the KHDA directory | https://web.khda.gov.ae/en/Education-Directory/Higher-Education/Higher-Education-Details?CenterID=777
+S: IIT Delhi – Abu Dhabi admissions | https://iitdabudhabi.ac.ae/undergraduate-admissions
+=== canadian-university-in-dubai | canadian universities in dubai | 210 | 🍁
+T: Canadian University Dubai and Canadian options in the UAE
+D: What Canadian University Dubai offers, what it costs, how transfer to Canada works, and other ways to a Canadian degree from the Gulf.
+M: city=dubai uni=canadian-university-dubai
+A: Canadian University Dubai (CUD) is a UAE university that follows a Canadian-style curriculum and has transfer agreements with universities in Canada. It is not a branch of a university in Canada. It ranks 616 in QS World 2027, and bachelor's tuition runs from about AED 70,800 a year.
+[[uni s=canadian-university-dubai]]
+## How the Canada route works
+Some students begin in Dubai and transfer to a partner university in Canada. Two conditions decide whether that works: your grades must meet the partner's rules, and you need a Canadian study permit. Ask CUD for the current list of partners for your programme, because agreements change.
+## Good for
+Communication, architecture, health management, business and computing, in a city-centre location with a mixed student body. Graduates get a UAE-accredited degree.
+## Think twice if
+You want Canadian immigration points from day one. Only study inside Canada counts towards a Post-Graduation Work Permit.
+?? Is Canadian University Dubai recognised in Canada?
+Recognition is decided case by case by Canadian universities and credential services. Ask the university or service you plan to use.
+S: Canadian University Dubai | https://www.cud.ac.ae
+R: canadian-university-dubai-fees, canadian-university-dubai-ranking
+=== private-universities-in-uae | private universities in uae | 210 | 🏫
+T: Private universities in the UAE: a plain guide
+D: What "private" means in the UAE, which private universities rank highest, what they cost and how to check their licence.
+A: In the UAE, most universities are private, including famous ones such as AUS and Abu Dhabi University. Private doesn't mean unregulated: each needs a licence, and every programme needs accreditation. Fees for a bachelor's mostly fall between AED 30,000 and 110,000 a year.
+[[unis c=AE kind=priv n=18]]
+## Private and foreign-branch are not the same
+A private UAE university awards its own degree. A branch campus awards the degree of a university abroad. Both charge fees and both are open to every nationality.
+## Why choose a private university?
+- Every nationality can apply, and places aren't reserved.
+- There are two or three intakes a year.
+- Evening and weekend timetables are common, so you can work.
+- Student services, buses and dorms are often on site.
+## How to check one in five minutes
+1. Search the [Commission for Academic Accreditation](https://caa.ae/Pages/Institutes/All.aspx) list for the university.
+2. Search the same site for your programme, by its exact name.
+3. In Dubai, check the KHDA directory as well, which also shows fees.
+4. Ask for the total cost of the degree by email, so you have it in writing.
+?? Are private university degrees accepted for UAE government jobs?
+Yes, if the programme is accredited by the ministry. Degrees licensed only by a free zone may need extra steps.
+S: Commission for Academic Accreditation | https://caa.ae/Pages/Institutes/All.aspx
+=== government-universities-in-uae | government universities in uae | 210 | 🏛️
+T: Government universities in the UAE: who can study there?
+D: UAEU, Zayed University, HCT and other public universities in the UAE, with fees for international students and the entry rules.
+A: The UAE has three federal universities: UAE University, Zayed University and the Higher Colleges of Technology (HCT). Emiratis get priority and state support. International students can study at all three if they meet the entry rules, and normally pay by the credit hour.
+[[unis only=uae-university,zayed-university,higher-colleges-of-technology,khalifa-university,university-of-sharjah,mbzuai,fatima-college-of-health-sciences,abu-dhabi-polytechnic cap=Federal_and_government-backed_universities]]
+## What international students pay
+- **UAE University:** AED 2,661 per credit hour for students who join in 2026-27.
+- **Zayed University:** AED 2,500 per credit hour, with merit scholarships of 50% or 100% for a limited number of students.
+- **HCT:** fees vary by programme. Non-Emirati applicants need a school average of 85%.
+## Backed by an emirate
+Khalifa University, MBZUAI, the University of Sharjah and others were founded with government support but work as independent universities. They are often the better choice for international students, because scholarships are part of their mission.
+?? Is university free for Emiratis?
+At federal universities, eligible Emirati students don't pay tuition for their first degree. Expats pay, unless they win a scholarship.
+S: Zayed University tuition and scholarships | https://www.zu.ac.ae/main/en/undergraduate-programs/_images/tuition-scholarship
+S: HCT international admissions | https://hct.ac.ae/en/admissions/international-admissions/
+S: UAEU international rates | https://www.uaeu.ac.ae/en/dvcsae/student_account_office/program-and-housing-rates-international-students-undergraduate-students.shtml
+=== uae-universities-for-international-students | universities in uae for international students | 590 | 🌍
+T: UAE universities for international students: where to apply
+D: Which UAE universities are easiest, most generous and most international, what documents you need and when to apply from abroad.
+A: Almost every private university and branch campus in the UAE accepts students from any country. For scholarships, look first at Khalifa University, MBZUAI, NYU Abu Dhabi and AUS. For easy entry and several start dates, look at the UK, Australian and Indian campuses in Dubai.
+## Universities with housing on campus
+A room on campus is the simplest first step in a new country.
+[[unis only=nyu-abu-dhabi,khalifa-university,american-university-of-sharjah,uae-university,ajman-university,sorbonne-abu-dhabi,abu-dhabi-university,american-university-in-dubai,rakmhsu,amity-university-dubai,middlesex-university-dubai,imt-dubai]]
+## What you will need
+- Passport valid for the whole first year
+- School certificates and transcripts, translated and attested if needed. See [certificate attestation](@certificate-attestation-uae)
+- English score, often IELTS 5.5 to 6.5, or proof you studied in English
+- A personal statement and portfolio for some courses
+- Money for the first year's fees and a deposit
+## When to apply
+For September, aim for January to April if you want a scholarship or a dorm room, and by June at the latest. For January, apply by October. The visa takes several weeks after you accept. [How the student visa works](@dubai-student-visa).
+## Four mistakes we see often
+1. Paying an agent for something the university does for free.
+2. Comparing tuition without rent.
+3. Forgetting school-certificate equivalency.
+4. Choosing a course before checking that your home country accepts it.
+?? Do UAE universities accept students with low grades?
+Many offer a foundation or diploma year for students below the direct-entry grade. It adds a year and its own fee.
+S: UAE government: student visa | https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-studying-in-the-uae
+R: study-in-uae, dubai-student-visa, scholarships-for-international-students-in-uae
+=== online-universities-in-uae | online university uae | 260 | 💻
+T: Online universities in the UAE: which ones count?
+D: Accredited online and blended universities in the UAE, the credit limits you should know and how employers see online degrees.
+A: The best-known online university in the UAE is Hamdan Bin Mohammed Smart University (HBMSU) in Dubai, which is accredited and built for online study. Many others teach part of a degree online. An online degree from abroad may be accepted only under conditions, so check before you enrol.
+[[uni s=hamdan-bin-mohammed-smart-university]]
+## Fully online, blended or distance?
+**Fully online** means no campus visits except perhaps exams. **Blended** mixes online classes with campus days. **Distance** from a foreign university means the university may not be licensed here at all. Each is treated differently by the authorities and employers.
+## The rules to know
+The UAE has a separate framework for online degrees from abroad. Recognition is conditional, and one of the limits is on how many credits you can take per semester. If you need the degree for a government job or a licence, ask the ministry before you pay.
+## Who it suits
+- People who work full time
+- Parents returning to study
+- Students outside the big cities
+It rarely suits an 18-year-old who has just left school and wants friends, internships and a residence visa. Fully online students normally can't get a student visa.
+?? Do UAE employers accept online degrees?
+Many private employers do, if the university is accredited. Health, teaching and law licences have stricter rules.
+S: HBMSU | https://www.hbmsu.ac.ae
+S: Ministry of Higher Education and Scientific Research | https://www.mohesr.gov.ae
+=== online-degree-in-uae | online degree uae | 140 | 🖥️
+T: Online degrees in the UAE: cost, recognition and red flags
+D: How to choose an online bachelor's, master's or MBA while living in the UAE, and how to spot a degree mill before you pay.
+A: You can earn a respected online degree while living in the UAE, but only some will be recognised here. Choose a university that is licensed in its own country, teaches live or tutored classes and holds supervised exams, and ask the UAE ministry about recognition before you enrol.
+## Three questions to ask before you pay
+1. **Is the university itself recognised** in its home country, not only "accredited" by a body you have never heard of?
+2. **How are exams held?** Unsupervised exams are the most common reason for refusal.
+3. **Does the certificate say "online" or "distance"?** If so, ask what that means for the job or visa you want.
+## Red flags
+- "Get your degree in 30 days", or credit for life experience only
+- One price for the whole degree, with a discount that ends tonight
+- No named professors, no campus address, no entry requirements
+- Accreditation from a website that lists only unknown schools
+## A safer middle way
+Part-time and evening degrees in Dubai cost more than online ones, but they come with a UAE licence and a network. Heriot-Watt, Middlesex, Manipal, Amity and Abu Dhabi University all teach working students. For business, see [online MBA options](@online-mba-uae).
+?? Can I get a student visa for an online degree?
+No, not normally. The student visa is for people enrolled in study at a licensed institution in the UAE.
+S: Ministry of Higher Education and Scientific Research | https://www.mohesr.gov.ae
+=== university-fees-in-dubai | university fees in dubai | 320 | 🧾
+T: University fees in Dubai: what you really pay per year
+D: Tuition in Dubai by level and university, plus VAT, visa, housing and transport, with real figures from official fee pages.
+M: city=dubai topic=cost
+A: A bachelor's degree in Dubai costs most students AED 45,000 to 90,000 a year in tuition. Add AED 40,000 to 70,000 for rent, food, transport, visa and insurance. Business and computing are the cheapest common subjects. Medicine and hotel schools cost the most.
+## Tuition by university
+[[unis c=AE city=dubai sort=fee n=24 cap=Dubai_bachelor's_fees,_lowest_first]]
+## The extras, with real examples
+Manipal Dubai publishes its extras clearly, so they make a useful guide:
+- Application and registration: AED 3,150 for a bachelor's
+- Student visa from outside the UAE: AED 5,460, plus a refundable AED 3,000 deposit
+- Hostel: AED 30,000 (triple) to 40,000 (single) a year, plus VAT and without food
+- University bus: AED 4,500 to 5,900 a year
+Middlesex charges AED 6,100 to 8,100 a year for its bus, depending on the emirate.
+## Three things to ask for in writing
+1. Is the price fixed for the whole degree, or can it rise each year?
+2. Does it include VAT?
+3. What do you get back if your visa is refused?
+## Paying in instalments
+Most universities split the year into two or three payments, often with post-dated cheques from a UAE account. Late payment can block your exams, so plan the dates with your family.
+?? Are university fees tax free in the UAE?
+Tuition can carry 5% VAT at some institutions, while others are zero-rated. Always ask whether the figure you see includes it.
+S: Manipal Dubai fees | https://www.manipaldubai.com/fees
+S: Middlesex University Dubai fees | https://www.mdx.ac.ae/studentfinance/tuition-fees
+=== colleges-in-dubai | colleges in dubai | 1600 | 🏫
+T: Colleges in Dubai: degree colleges, and what to avoid
+D: The difference between a college, a university and an institute in Dubai, with a list of places that award real degrees and diplomas.
+M: city=dubai
+A: In Dubai, "college" can mean a university, a school or a training centre. If you want a degree, look for a licensed higher-education institution. If you want a short skill course, a training centre is fine, but its certificate is not a degree.
+## Colleges that award degrees or diplomas
+[[unis c=AE city=dubai level=diploma n=20 cap=Diplomas_and_degrees_in_Dubai]]
+## College, institute, academy: what the words mean
+- **University or college of higher education:** bachelor's and master's degrees. Checked by KHDA and often by the federal ministry.
+- **Training institute:** short courses, exam preparation, language classes. Also licensed by KHDA, under a different permit.
+- **Online academy:** may have no licence in the UAE at all.
+## After Class 12: three sensible routes
+1. **Straight to a bachelor's** if your grades meet the entry rule.
+2. **Foundation or diploma first**, then join the second year. Murdoch, SAE, Middlesex and Heriot-Watt offer this kind of path.
+3. **A professional qualification** such as ACCA alongside a degree. Manipal offers a BCom with ACCA.
+[See courses after Class 12 in Dubai](@bachelor-degree-in-dubai).
+?? How do I know whether a Dubai college is real?
+Search its name in the KHDA directory. If it isn't there, don't pay.
+S: KHDA education directory | https://web.khda.gov.ae/en/education-directory/Higher-Education
+=== colleges-in-abu-dhabi | colleges in abu dhabi | 480 | 🏫
+T: Colleges in Abu Dhabi for degrees and diplomas
+D: Practical and career-focused colleges in Abu Dhabi, from the Polytechnic to Liwa University, with fees and entry for expats and Emiratis.
+M: city=abu-dhabi
+A: Beyond the famous research universities, Abu Dhabi has colleges that teach for a job: Abu Dhabi Polytechnic for engineering technology, Fatima College for nursing and health, Liwa University for affordable business and media, and the Higher Colleges of Technology.
+[[unis only=abu-dhabi-polytechnic,fatima-college-of-health-sciences,liwa-university,higher-colleges-of-technology,abu-dhabi-school-of-management,les-roches-abu-dhabi,ain-al-khaleej-university cap=Career-focused_colleges_in_Abu_Dhabi]]
+## Who can apply?
+Abu Dhabi Polytechnic, Fatima College and HCT give priority to Emiratis, though expats can apply. Expats at HCT need an 85% school average and pay their own fees. Liwa University and Abu Dhabi School of Management are open to everyone.
+## Choosing by the job you want
+- **Technician or applied engineer:** Abu Dhabi Polytechnic
+- **Nurse, pharmacist or physiotherapist:** Fatima College
+- **Hotel manager:** Les Roches, in a luxury and costly setting
+- **Office and business roles:** Liwa University, from about AED 29,700 a year
+?? Is Liwa University the same as Liwa College?
+Yes. It was called Liwa College before it became a university.
+S: ADEK list of institutions | https://www.adek.gov.ae/en/Education-System/Higher-Education/List-of-Higher-Education-Institutions-in-Abu-Dhabi
+=== colleges-in-sharjah | colleges in sharjah | 590 | 🏫
+T: Colleges in Sharjah: degrees, diplomas and costs
+D: Where to study after Class 12 in Sharjah: AUS, University of Sharjah, the arts and maritime colleges, plus fees, entry and transport.
+M: city=sharjah
+A: After Class 12 in Sharjah, your main choices are the University of Sharjah and AUS, plus specialist places such as Sharjah Maritime Academy and the University of the Arts. Many Sharjah families also choose campuses in Ajman or Dubai's Academic City, which are within commuting distance.
+[[unis c=AE region=sharjah n=12 cap=Sharjah,_Khorfakkan_and_Kalba]]
+## If your marks are below 85%
+AUS will be hard to enter directly. The University of Sharjah sets a different minimum for each college, and Ajman University accepts a wider range. A foundation year in Dubai is another way in.
+## Commuting from Sharjah
+Middlesex Dubai runs a paid bus from Sharjah for AED 6,700 a year, and Manipal charges AED 2,950 a semester. Public buses to Dubai cost AED 12 a trip. [Routes and tips](@sharjah-to-dubai-bus).
+## Specialist colleges worth knowing
+**Sharjah Maritime Academy** trains deck and marine engineers for a busy industry, from AED 40,500 a year. The **University of the Arts Sharjah** covers visual and performing arts.
+?? Which Sharjah college has the lowest fees?
+Of those that publish fees, Sharjah Maritime Academy is the lowest, at AED 40,500 a year. Fees at the University of Sharjah depend on the college and your year of entry.
+S: University of Sharjah tuition | https://www.sharjah.ac.ae/Admissions/Tuition-and-Fees/Admission-Tuition-Fees
+S: Middlesex University Dubai other charges | https://www.mdx.ac.ae/studentfinance/other-charges
+=== dubai-knowledge-park | dubai knowledge park | 18100 | 🏢
+T: Dubai Knowledge Park: universities, map and student tips
+D: Which universities are in Dubai Knowledge Park, how to get there by metro and tram, where to eat and where students live nearby.
+M: city=dubai
+A: Dubai Knowledge Park is a free zone for education and training next to Dubai Internet City and Media City. Universities here include Heriot-Watt, Middlesex, SAE, Bradford and Strathclyde, together with dozens of training centres and test centres. It is one of the best-placed campuses in Dubai for internships.
+## Getting there
+The nearest tram stop is Knowledge Village, and the Dubai Internet City metro station is a short bus or taxi ride away. Students with a personal nol card pay half fare. [How to get one](@nol-student-card).
+## What it is like
+Low buildings around palm-lined courtyards, with cafés, a food court and a prayer room. It feels calmer than the towers around it. Because so many media and tech companies are neighbours, guest speakers and part-time jobs are easy to find.
+## Where students live
+Rent in Dubai Marina and Al Sufouh is high. Students usually share in Al Barsha, Barsha Heights or Discovery Gardens, along the metro line. Read [student accommodation in Dubai](@student-accommodation-dubai).
+## Universities in Knowledge Park
+[[unis only=heriot-watt-university-dubai,middlesex-university-dubai,sae-dubai,university-of-bradford-dubai,strathclyde-business-school-uae,aub-dubai,em-normandie-dubai cap=Knowledge_Park_campuses]]
+## Knowledge Park or Academic City?
+Knowledge Park wins on location, and Academic City wins on space, sport and cheaper housing. If you are choosing between two similar courses, spend a day at each. [See Academic City](@dubai-academic-city).
+## Not every tenant is a university
+Many offices here are recruitment firms, language schools and consultancies. A Knowledge Park address doesn't prove that a course is a degree. Check the KHDA directory.
+?? Is Dubai Knowledge Village the same place?
+Yes. It was renamed Dubai Knowledge Park, and older signs and maps still say Knowledge Village.
+S: Dubai Knowledge Park | https://dkp.ae
+=== dubai-academic-city | dubai academic city universities | 1600 | 🚌
+T: Dubai International Academic City: universities and life
+D: The universities in DIAC, how to reach it without a car, where to live and what to do between classes.
+M: city=dubai
+A: Dubai International Academic City (DIAC) is the largest cluster of campuses in Dubai. BITS Pilani, Birmingham, Manipal, Amity, Murdoch, Curtin and others stand close together, about 20 to 30 minutes by car from Downtown. It has the feel of a student town on the edge of the city.
+## Campuses here
+[[unis only=bits-pilani-dubai,university-of-birmingham-dubai,manipal-dubai,amity-university-dubai,curtin-university-dubai,murdoch-university-dubai,british-university-in-dubai,imt-dubai,szabist-dubai,sp-jain-dubai,de-montfort-university-dubai,symbiosis-dubai cap=Universities_in_and_around_Academic_City]]
+## Getting there
+There is no metro station yet. Buses connect Academic City with the Red and Green lines, and most universities run paid buses. The Blue Line, now under construction, is planned to reach Academic City.
+## Living close by
+[Silicon Oasis](https://www.dsoa.ae), International City and Academic City itself are the usual choices. Student residences such as The Myriad and KSK Homes are aimed at students, with beds from roughly AED 2,600 to 2,900 a month. A studio in Silicon Oasis averages about AED 46,700 a year.
+## Between classes
+Cafeterias are cheap, sports leagues run between campuses, and events are shared. Evenings are quiet, so many students head to Silicon Oasis or Mirdif.
+?? Is it better to live in Academic City or commute?
+In the first year, live close. You save an hour or two a day and make friends faster.
+S: KHDA higher education directory | https://web.khda.gov.ae/en/education-directory/Higher-Education
+S: Bayut rental averages | https://www.bayut.com
+=== university-of-fujairah | university of fujairah | 3600 | 🏖️
+T: Fujairah University: courses, entry and life on the east coast
+D: What to know about Fujairah University, formerly the University of Science and Technology of Fujairah: subjects, ranking and student life.
+M: city=fujairah uni=fujairah-university
+A: Fujairah University is a private university on the UAE's east coast, teaching health sciences, engineering, business, law and humanities. It appears in the QS Arab Region ranking for 2027 in the 161–170 band. It suits students who want a small campus, mountains and sea, and low rent.
+[[uni s=fujairah-university]]
+## Why study on the east coast?
+Fujairah faces the Gulf of Oman, so the beaches, diving and hiking are the best in the country. The city is small and family-minded. If your family lives in Khorfakkan, Dibba or Kalba, you can live at home and save a full year's rent.
+## What to weigh up
+There are fewer internships and part-time jobs than in Dubai, and you will need a car or lifts. Health students should ask where clinical training happens and how you get there.
+## Fees and entry
+The university sets fees by programme and credit hour and updates them each year. Ask for the current sheet, the total credits in your degree, and any discount for high grades. The answer decides your real cost.
+?? Did the name of the university change?
+Yes. It grew out of Ajman University's Fujairah campus, became the University of Science and Technology of Fujairah, and now uses the name Fujairah University.
+S: Fujairah University | https://www.uof.ac.ae

@@ -13,7 +13,9 @@ import { guides } from "@/data/country-guides";
 import { parentInfo } from "@/data/parents-gulf";
 import { keyFacts } from "@/data/facts";
 import { universities } from "@/data/universities";
+import { SecurityNote } from "@/components/SecurityNote";
 import { PageHeader } from "@/components/PageHeader";
+import { PostLinks } from "@/components/PostLinks";
 import { Container, JsonLd, PrimaryLink } from "@/components/ui";
 
 export const dynamicParams = false;
@@ -75,6 +77,7 @@ export default async function ParentsCountryPage({ params }: PageProps<"/[lang]/
           ))}
         </nav>
       </PageHeader>
+      <Container className="pt-6"><SecurityNote lang={lang} d={d} country={g.id} /></Container>
 
       <Container className="grid grid-cols-1 gap-6 py-8 sm:py-12 lg:grid-cols-[1.6fr_1fr]">
         <div className="grid content-start gap-4">
@@ -155,6 +158,7 @@ export default async function ParentsCountryPage({ params }: PageProps<"/[lang]/
           ))}
         </p>
       </Container>
+      <Container className="pb-12"><PostLinks lang={lang} d={d} country={g.id} topics={["safety", "cost", "study"]} n={6} /></Container>
     </>
   );
 }

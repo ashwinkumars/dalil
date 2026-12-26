@@ -9,6 +9,7 @@ import { universities } from "@/data/universities";
 import { gulf, cOf } from "@/data/countries-gcc";
 import { guides } from "@/data/country-guides";
 import { countryName } from "@/data/countries";
+import { SecurityNote } from "@/components/SecurityNote";
 import { PageHeader } from "@/components/PageHeader";
 import { Container, JsonLd } from "@/components/ui";
 import { siteUrl } from "@/lib/site";
@@ -33,6 +34,7 @@ export default async function CountriesPage({ params }: PageProps<"/[lang]/count
         }}
       />
       <PageHeader lang={lang} tone="gold" emoji="🗺️" crumbs={[{ name: d.common.breadcrumbHome, href: p("") }, { name: v.nav_countries }]} title={v.countries_title} intro={v.countries_sub} />
+      <Container className="pt-6"><SecurityNote lang={lang} d={d} /></Container>
       <Container className="py-10 sm:py-14">
         <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {gulf.map((g, i) => {

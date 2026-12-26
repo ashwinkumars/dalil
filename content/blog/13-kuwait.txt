@@ -1,0 +1,153 @@
+# kuwait | Kuwait | 🇰🇼 | Public and private universities, scholarships and city life.
+M: c=KW topic=unis city=kuwait-city
+=== universities-in-kuwait | universities in kuwait | 27100 | 🇰🇼
+T: Universities in Kuwait: public, private and how to enter
+D: All universities in Kuwait with fees, rankings, rules for expats at Kuwait University and the private alternatives.
+M: pillar
+A: Kuwait has 18 degree-awarding universities and colleges on Dalil. Kuwait University is the main public one, and most of its places go to citizens. Expats usually choose private universities: GUST, the American University of Kuwait, AUM, the Australian University or Kuwait College of Science and Technology.
+[[unis c=KW n=20]]
+## Rules for non-Kuwaitis
+Kuwait University admitted 214 non-Kuwaitis for 2025-26, so competition is hard. Residents need very high school marks and a small application fee of KWD 10. Children of Kuwaiti mothers and some other groups have their own seats.
+## Private universities
+Each one works with a foreign partner, and that shapes the style:
+- **AUK** in Salmiya, with Dartmouth College: liberal arts and business
+- **GUST**, with a US university in Missouri: business, computing, English
+- **AUM**, with Purdue: engineering and business, the largest private one
+- **Australian University**, engineering and applied study
+- **KCST**, computing and AI, about KWD 5,250 a year
+- **Box Hill College**, for women
+## Before you pay
+Ask the Private Universities Council whether the programme is accredited. Citizens should also ask about internal scholarships.
+?? Can expats study at Kuwait University?
+Yes, but in small numbers and with high averages. Most expat students go to private universities or abroad.
+S: Private Universities Council | https://www.puc.edu.kw
+S: Kuwait University | https://www.ku.edu.kw
+=== kuwait-university-ranking | kuwait university ranking | 260 | 📊
+T: Kuwait University ranking 2027 and best colleges
+D: Kuwait University's place in QS and THE for 2027, compared with AUM and GUST, and its strongest colleges.
+M: uni=kuwait-university
+A: Kuwait University is in the 851–900 band in QS World 2027 and 50th in the QS Arab Region. The private AUM (616) and GUST (851–900 in QS, 451–500 in THE) rank level or higher, which surprises many people in Kuwait.
+[[rank c=KW n=8]]
+## Why a national university sits lower
+Rankings reward international staff and students, and Kuwait University mainly serves citizens. Its research is spread over many fields and often published for local needs.
+## Where it is strong
+Medicine, dentistry, pharmacy, engineering, law, Sharia and Arabic. For medicine and law in Kuwait it is still the first choice of most top students.
+## The new campus
+Sabah Al-Salem University City in Shadadiya brings most colleges to one of the largest campuses in the world, with separate buildings for women and men.
+?? Which Kuwaiti university ranks highest?
+AUM in QS World 2027, and GUST in THE World 2027.
+S: QS World University Rankings 2027 | https://www.topuniversities.com/world-university-rankings
+S: THE World University Rankings 2027 | https://www.timeshighereducation.com/world-university-rankings/latest/world-ranking
+=== kuwait-university-scholarship | kuwait university scholarship | 390 | 🎓
+T: Kuwait University scholarships for international students
+D: Which scholarships Kuwait University gives to foreign students, Arabic language grants, conditions and how to apply.
+M: uni=kuwait-university topic=scholarship
+A: Kuwait University gives a limited number of scholarships to students from abroad, mostly through agreements between governments, and grants to learn Arabic. They usually cover tuition, housing, a monthly allowance and tickets. You normally apply through your country's education or foreign ministry, or the Kuwaiti embassy.
+[[sch uni=kuwait-university n=6 cap=Kuwait_University_support]]
+## Three doors
+1. **Government nomination.** Ask your ministry each spring if Kuwait has offered places.
+2. **Arabic for non-native speakers.** A one-year programme that can lead to a degree.
+3. **Graduate assistant posts** for master's and PhD students in science.
+## What you need
+Attested certificates, very good grades, a medical report, a police certificate and an age normally under 25 for a bachelor's.
+## Be realistic
+Numbers are small. Treat Kuwait as one of several applications, next to [Saudi Arabia](@saudi-arabia-scholarship) and [Qatar](@qatar-scholarship), which offer many more places.
+?? Can expats living in Kuwait get this scholarship?
+Residents use normal admission. Private universities have merit discounts that are easier to reach.
+S: Kuwait University | https://www.ku.edu.kw
+=== kuwait-scholarship | kuwait scholarship | 590 | 🎁
+T: Kuwait scholarships: citizens, residents and foreigners
+D: The internal and external scholarship schemes for Kuwaitis, merit awards at private universities and options for foreigners.
+M: topic=scholarship
+A: Most scholarships in Kuwait are for citizens. The Private Universities Council pays for Kuwaitis with good averages to study at private universities inside the country, and the Ministry of Higher Education sends top students abroad. Residents and foreigners can win merit discounts at private universities.
+[[sch c=KW n=12 cap=Scholarships_listed_in_Kuwait]]
+## For Kuwaitis
+- **Internal scholarships:** apply online in summer. Your average, major and university decide
+- **Study abroad:** a list of approved countries, universities and majors, with a minimum average
+- **Children of Kuwaiti mothers** may have special seats. Check each announcement
+## For everyone else
+AUK, GUST, KCST, AUM and the Australian University reduce fees for high grades, siblings or need. Bring your certificates to the admission office early and ask for the best rate they can give.
+## Keep it
+Most awards need a GPA of 2.0 to 3.0 and a minimum number of credits each term. Changing major without approval is the most common way to lose one.
+?? Does Kuwait sponsor international students?
+In small numbers through government agreements.
+S: Private Universities Council | https://www.puc.edu.kw
+=== study-in-kuwait | study in kuwait | 210 | 🧭
+T: Study in Kuwait: who it suits, visa and costs
+D: An honest guide to studying in Kuwait as a resident or international student, with visa steps, monthly costs and daily life.
+M: topic=study
+A: Kuwait mainly suits students whose families already live there. For people from abroad, places and student visas are fewer than in the UAE, Bahrain or Saudi Arabia. Private universities teach in English and cost about KWD 3,000 to 6,000 a year.
+[[cost city=kuwait-city]]
+## If you live in Kuwait
+You can usually stay on your family's residence permit (Article 22) while you study, up to an age limit for sons. Ask the university for the proof-of-study letter each year and renew on time.
+## If you live abroad
+The university must sponsor a student permit (Article 23). Not every college does this for every nationality, so ask first. Allow three months.
+## Daily life
+Kuwaitis love food, cars and the sea. Diwaniyas, the evening gatherings, are where friendships grow. There is no alcohol and little night life, but there are bookshops, theatre, a strong start-up scene and excellent restaurants. Summers are among the hottest on earth.
+## Good reasons to choose Kuwait
+Family nearby, a familiar school system, and savings on rent.
+?? Is it expensive to study in Kuwait?
+Tuition is close to the Gulf average. Living at home makes it affordable.
+S: Private Universities Council | https://www.puc.edu.kw
+=== cost-of-living-in-kuwait | cost of living in kuwait | 1900 | 💰
+T: Cost of living in Kuwait for students and new workers
+D: Rent, food, bus and phone prices in Kuwait in dinars with a simple budget and the cheapest areas.
+M: topic=cost
+A: A single person in Kuwait needs about KWD 300 to 500 a month. A shared room costs KWD 117 to 175, a studio KWD 180 to 350, a bus pass about KWD 15, and food, phone and fun up to KWD 280.
+[[cost city=kuwait-city,manama,doha,dubai cap=Kuwait_City_and_its_neighbours]]
+## A careful month
+- Shared room: KWD 120
+- Food: KWD 70
+- Bus: KWD 15
+- Phone: KWD 8
+- Fun and extras: KWD 40
+**About KWD 255**
+## Areas
+Salmiya is the favourite for young people, with the sea and shops. Hawally is cheaper and central. Farwaniya and Jleeb are the cheapest, crowded and far from most campuses.
+## What is cheap
+Fuel, bread, vegetables from the co-ops, electricity and local restaurants. There is no VAT.
+## What isn't
+Imported goods, new cars, furnished flats and air tickets in holidays. Bring your medicines and a good pillow.
+?? Is KWD 300 enough in Kuwait?
+For a single person who shares and cooks, just about. It leaves nothing for emergencies.
+S: Numbeo: Kuwait City | https://www.numbeo.com/cost-of-living/in/Kuwait-City
+=== average-salary-in-kuwait | average salary in kuwait | 8100 | 💼
+T: Average salary in Kuwait by job and nationality
+D: What citizens and expats earn in Kuwait, pay by job in dinars and what to check in a contract.
+M: topic=work
+A: Pay in Kuwait differs a lot between citizens and expats. In the private sector, Kuwaiti men earned KWD 1,681 a month on average and Kuwaiti women KWD 1,140 in March 2026. Typical expat graduates earn far less: about KWD 442 for teachers, KWD 635 for civil engineers and KWD 989 for HR managers.
+[[pay c=KW n=17]]
+## Why the gap?
+Citizens receive a state supplement for working in private companies and hold more senior and government jobs. Expats work in a very wide range of roles, including low-paid ones.
+## In dinars it looks small
+One dinar is worth about three US dollars. KWD 635 is close to US$2,070, tax free.
+## Check your contract
+- Is the salary in the ministry's contract the same as in your offer letter?
+- Housing, transport and health insurance fees
+- Which type of residence permit, and can you transfer it?
+- End-of-service pay
+## Good fields
+Oil services, health, education, retail groups and banking. Kuwaitisation reserves many public jobs for citizens.
+?? Is KWD 500 a good salary in Kuwait?
+For a single person who shares a flat it is fine. For a family it is tight.
+S: Naukrigulf salaries | https://www.naukrigulf.com/salaries
+=== is-kuwait-safe | is kuwait safe | 6600 | 🛡️
+T: Is Kuwait safe? December 2026 travel advice explained
+D: Everyday safety in Kuwait, the 2026 conflict, airport limits, travel advice and practical steps for students and families.
+M: topic=safety aud=parent
+A: Street crime in Kuwait is low, but the regional conflict matters. Kuwait was among the countries attacked in 2026. In December 2026 the UK doesn't advise against travel but says escalation could come suddenly, and notes that the airport runs with one terminal closed and fewer flights. The US says to reconsider travel.
+## What that means for you
+- Flights may change at short notice. Don't book tight connections
+- Insurance may exclude war. Read the policy
+- Know the way by road to Saudi Arabia, and check that country's advice too
+- Register with your embassy and save the civil defence number, 112
+## Ask the university
+Shelters, online classes, exam plans and refunds. The private universities taught online during the worst weeks, so they have experience.
+## Everyday risks
+Fast driving, extreme heat from June to September, and old mines or shells in the desert from the 1990 war. Never touch metal objects when you camp. Alcohol and drugs are illegal, and posts that insult people can lead to court.
+## For parents
+Students who live with family have the easiest situation. If your child would live alone, look closely at the building, the area and who can help at night.
+?? Can I study in Kuwait and go home quickly if needed?
+Usually, but in a crisis airspace may close. Keep a valid visa for one neighbouring country if you can.
+S: UK travel advice: Kuwait | https://www.gov.uk/foreign-travel-advice/kuwait
+S: US travel advisories | https://travel.state.gov/en/international-travel/travel-advisories.html

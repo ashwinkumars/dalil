@@ -1,8 +1,9 @@
 "use client";
 
+import type { Dict } from "@/i18n/dictionaries";
 import { useMemo, useState } from "react";
 import type { Gender, Level, Mode, SubjectId, University } from "@/data/types";
-import { kindOf, kinds } from "@/lib/kind";
+import { groupOf, groups, kindOf, kinds } from "@/lib/kind";
 import { cOf, toAED } from "@/data/countries-gcc";
 import { countryOptions, regionOptions } from "@/lib/geo";
 import { UniCard, type CardDict } from "./ui";
@@ -11,7 +12,7 @@ import { FilterBar, useUrlFilters, type FilterLabels } from "./FilterBar";
 import type { Locale } from "@/i18n/config";
 import { fmt } from "@/i18n/format";
 
-type Labels = CardDict & {
+type Labels = CardDict & Pick<Dict, "n1"> & {
   subjects: Record<SubjectId, string>;
   modes: Record<Mode, string>;
   filterLabels: { emirate: string; level: string; subject: string; type: string; mode: string };
@@ -39,7 +40,7 @@ export function Directory({ lang, intl, unis, d, fl }: { lang: Locale; intl: str
     if (f.gender && u.gender !== (f.gender as Gender) && !(f.gender !== "coed" && u.gender === "separate")) return false;
     if (f.level && !u.levels.includes(f.level as Level)) return false;
     if (f.subject && !u.subjects.includes(f.subject as SubjectId)) return false;
-    if (f.kind && kindOf(u) !== f.kind) return false;
+    if (f.kind && kindOf(u) !== f.kind && groupOf(u) !== f.kind) return false;
     if (f.mode && !u.modes.includes(f.mode as Mode)) return false;
     if (f.fee && !(lowFee(u) <= Number(f.fee))) return false;
     return true;
@@ -75,7 +76,7 @@ export function Directory({ lang, intl, unis, d, fl }: { lang: Locale; intl: str
           { key: "region", label: d.filterLabels.emirate, value: f.region, options: regionOptions(geo, f.country, d.emirates), set: pick("region") },
           { key: "level", label: d.filterLabels.level, value: f.level, options: (Object.keys(d.levels) as Level[]).map((k) => ({ v: k, l: d.levels[k] })), set: pick("level") },
           { key: "subject", label: d.filterLabels.subject, value: f.subject, options: (Object.keys(d.subjects) as SubjectId[]).map((k) => ({ v: k, l: d.subjects[k] })), set: pick("subject") },
-          { key: "kind", label: d.v2.kindFilter, value: f.kind, options: kinds.map((k) => ({ v: k, l: d.v2[`kind_${k}`] })), set: pick("kind") },
+          { key: "kind", label: d.v2.kindFilter, value: f.kind, options: [...groups.map((k) => ({ v: k as string, l: d.n1[({ pub: "kPub", priv: "kPriv", bran: "kBranch" } as const)[k]] })), ...(f.country === "AE" ? kinds.filter((k) => k !== "public" && k !== "private" && k !== "branch").map((k) => ({ v: k as string, l: `${d.v2[`kind_${k}`]}` })) : [])], set: pick("kind") },
           { key: "fee", label: v.u_fee, value: f.fee, options: [30000, 50000, 80000, 120000].map((n) => ({ v: String(n), l: `≤ AED ${n.toLocaleString("en")}` })), set: pick("fee") },
           { key: "gender", label: d.v4.gender, value: f.gender, options: [{ v: "coed", l: d.v4.gender_coed }, { v: "women", l: d.v4.gender_women }, { v: "men", l: d.v4.gender_men }], set: pick("gender") },
           { key: "mode", label: d.filterLabels.mode, value: f.mode, options: (Object.keys(d.modes) as Mode[]).map((k) => ({ v: k, l: d.modes[k] })), set: pick("mode") },

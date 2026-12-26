@@ -15,6 +15,7 @@ import { companies, FORBES_COMPANIES, regionWork, roleEmoji, roleSubject } from 
 import { people } from "@/data/people-gulf";
 import { universities } from "@/data/universities";
 import { PageHeader } from "@/components/PageHeader";
+import { PostLinks } from "@/components/PostLinks";
 import { Container, PrimaryLink, SectionTitle } from "@/components/ui";
 import { MediaWall } from "@/components/MediaWall";
 
@@ -237,6 +238,7 @@ export default async function CareersCountryPage({ params }: PageProps<"/[lang]/
         <PrimaryLink href={p(`/match?e=${g.id}`)}>{d.v3.careers_cta} <ArrowRight className="flip-rtl size-4" aria-hidden /></PrimaryLink>
         <p className="mt-6 text-start text-xs text-muted">{fmt(v.j_note, { site: "Naukrigulf" })} {d.v3.contentEnglish}</p>
       </Container>
+      <Container className="pb-12"><PostLinks lang={lang} d={d} country={g.id} topics={["work", "after"]} n={9} /></Container>
     </>
   );
 }

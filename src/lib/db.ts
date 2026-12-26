@@ -113,6 +113,25 @@ export async function ensureSchema() {
       action TEXT NOT NULL,
       ref TEXT
     )`;
+    // People who add themselves to the alumni hub. Shown only after an administrator approves the entry.
+    await db`CREATE TABLE IF NOT EXISTS alumni (
+      id UUID PRIMARY KEY,
+      name TEXT NOT NULL,
+      email TEXT NOT NULL,
+      uni_slug TEXT NOT NULL,
+      year INT,
+      home TEXT NOT NULL,
+      lives TEXT NOT NULL,
+      job TEXT,
+      employer TEXT,
+      link TEXT,
+      tip TEXT,
+      status TEXT NOT NULL DEFAULT 'pending',
+      created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      consent_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      decided_at TIMESTAMPTZ,
+      decided_by TEXT
+    )`;
   })().catch((e) => {
     ready = null;
     throw e;
