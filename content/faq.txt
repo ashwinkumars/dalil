@@ -51,7 +51,7 @@ fees|*|b|How much do I need to live each month?|A careful student who shares a r
 fees|SA|b|Is studying in Saudi Arabia free?|For many scholarship students at public universities, yes. Private universities charge about SAR 30,000 to 105,000 a year.|@study-in-saudi-arabia
 fees|QA|b|How much does Education City cost?|About QAR 254,000 to 272,000 a year in tuition before aid. Qatar Foundation offers loans and grants, so many students pay much less.|@education-city-qatar
 fees|BH|b|How much does the University of Bahrain cost foreigners?|About BHD 80 per credit hour in some programmes, against BHD 8 for citizens. That is around BHD 2,400 for a normal year.|@university-of-bahrain-fees
-fees|*|p|Will my employer help pay?|Some companies in the Gulf support staff or their children. Our pack writes the business case and the letter for you.|/employer-sponsorship
+fees|*|p|Will my employer help pay?|Some companies in the Gulf support staff or their children. Ask HR before you enrol: most want to agree the course and the repayment terms first.|/student-loans
 scholarships|*|b|Are there full scholarships for international students?|Yes. The best known are the KAUST Fellowship, MBZUAI, KFUPM, King Saud and King Abdulaziz universities, Qatar University and HBKU. Each has strict grades and dates.|/scholarships
 scholarships|*|s|Which scholarship is easiest to get?|Automatic merit discounts at private universities. They cover 10 to 50% and depend mostly on your grades. Full awards are competitive.|@scholarships-in-dubai
 scholarships|*|s|When do I apply for scholarships?|Between September and March for most of them. The money is often gone by spring, so apply early.|/scholarships

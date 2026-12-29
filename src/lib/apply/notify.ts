@@ -24,4 +24,4 @@ export const notifyMembers = (emails: string[], uni: string) =>
 export const notifyApproved = (email: string, uni: string) =>
   send([email], `Your access to ${uni} is ready`, `You can now see and answer applications for ${uni}.\n\nOpen the portal: ${siteUrl}/en/portal\n\nDalil`);
 export const notifyAdmins = (text: string) =>
-  send((process.env.ADMIN_EMAILS || "").split(",").map((s) => s.trim()).filter(Boolean), "University access request", `${text}\n\n${siteUrl}/en/portal/admin`);
+  send((process.env.ADMIN_EMAILS || "").split(",").map((s) => s.trim()).filter(Boolean), "Something needs you on Dalil", `${text}\n\n${siteUrl}/en/portal/admin`);

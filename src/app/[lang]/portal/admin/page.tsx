@@ -9,9 +9,9 @@ export default async function AdminPage({ params }: PageProps<"/[lang]/portal/ad
   const { lang, d } = await ctx(params);
   const ready = !!(process.env.NEON_AUTH_BASE_URL && process.env.NEON_AUTH_COOKIE_SECRET && process.env.APP_DATA_KEY && process.env.DATABASE_URL);
   return (
-    <Container className="max-w-3xl py-8">
+    <Container className="py-8">
       <h1 className="mb-5 font-display text-4xl font-extrabold">Admin</h1>
-      <AdminApp t={d.ap} lang={lang} ready={ready} />
+      <AdminApp t={d.ap} levels={d.levels} lang={lang} ready={ready} />
     </Container>
   );
 }

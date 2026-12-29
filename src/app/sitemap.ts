@@ -3,7 +3,6 @@ import { locales, htmlLang } from "@/i18n/config";
 import { siteUrl } from "@/lib/site";
 import { universities } from "@/data/universities";
 import { emirates } from "@/data/emirates";
-import { hubCountries } from "@/data/countries";
 import { gulf } from "@/data/countries-gcc";
 import { studyCombos } from "@/lib/study";
 import { pairs } from "@/lib/versus";
@@ -11,6 +10,7 @@ import { loans } from "@/data/loans";
 import { countries } from "@/data/countries";
 import { cities } from "@/data/cities";
 import { posts } from "@/content/blog";
+import { programmesOf } from "@/data/programmes";
 import { DATA_CHECKED } from "@/data/updated";
 
 const SUBJECTS = ["business", "engineering", "computing", "health", "medicine", "law", "design", "media", "hospitality", "education", "science", "humanities", "architecture", "aviation"];
@@ -21,6 +21,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "", priority: 1, freq: "weekly" },
     { path: "/match", priority: 0.9, freq: "monthly" },
     { path: "/universities", priority: 0.9, freq: "weekly" },
+    { path: "/programmes", priority: 0.9, freq: "weekly" },
+    ...universities.filter((u) => programmesOf(u.slug).length > 3).map((u) => ({ path: `/universities/${u.slug}/programmes`, priority: 0.8, freq: "monthly" as const })),
     { path: "/cost-calculator", priority: 0.8, freq: "monthly" },
     { path: "/parents", priority: 0.8, freq: "monthly" },
     { path: "/deadlines", priority: 0.7, freq: "weekly" },
@@ -36,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/apply", priority: 0.9, freq: "monthly" },
     { path: "/checklist", priority: 0.8, freq: "monthly" },
     { path: "/student-loans", priority: 0.8, freq: "monthly" },
-    { path: "/employer-sponsorship", priority: 0.7, freq: "monthly" },
+    { path: "/edu-tourism", priority: 0.9, freq: "monthly" },
     { path: "/privacy", priority: 0.2, freq: "monthly" },
     ...loans.map((l) => ({ path: `/student-loans/${countries.find((c) => c.iso === l.iso)!.slug}`, priority: 0.8, freq: "monthly" as const })),
     ...gulf.flatMap((g) => [`/scholarships/${g.slug}`, `/cost/${g.slug}`].map((path) => ({ path, priority: 0.8, freq: "monthly" as const }))),
@@ -54,7 +56,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/contact", priority: 0.4, freq: "monthly" },
     ...universities.map((u) => ({ path: `/universities/${u.slug}`, priority: 0.8, freq: "monthly" as const })),
     ...emirates.map((e) => ({ path: `/emirates/${e.id}`, priority: 0.7, freq: "monthly" as const })),
-    ...hubCountries.map((c) => ({ path: `/study-from/${c.slug}`, priority: 0.8, freq: "monthly" as const })),
     ...SUBJECTS.map((s) => ({ path: `/subjects/${s}`, priority: 0.7, freq: "monthly" as const })),
   ];
   // Guides exist in English only

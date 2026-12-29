@@ -227,7 +227,7 @@ function Detail({ id, t, levels, back, reload }: { id: string; t: L; levels: L; 
         )}
         <div className="card p-4">
           <h3 className="font-display text-lg font-bold">History</h3>
-          <ol className="mt-2 grid gap-3 text-sm">{a.events.map((e, i) => <li key={i}><span className="font-bold">{e.actor === "university" ? "University" : "Student"}</span> <span className="text-xs text-muted">{day(e.at)}</span>{e.status ? <span className="block">{ST[e.status] ?? e.status}</span> : null}{e.body ? <p className="mt-1 whitespace-pre-wrap rounded-xl bg-sand-50 p-2.5" dir="auto">{e.body}</p> : null}</li>)}</ol>
+          <ol className="mt-2 grid gap-3 text-sm">{a.events.map((e, i) => <li key={i}><span className="font-bold">{e.actor === "university" ? "University" : e.actor === "dalil" ? "Dalil" : "Student"}</span> <span className="text-xs text-muted">{day(e.at)}</span>{e.status ? <span className="block">{ST[e.status] ?? e.status}</span> : null}{e.body ? <p className="mt-1 whitespace-pre-wrap rounded-xl bg-sand-50 p-2.5" dir="auto">{e.body}</p> : null}</li>)}</ol>
         </div>
       </div>
     </div>

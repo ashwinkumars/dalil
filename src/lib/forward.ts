@@ -1,7 +1,7 @@
 import "server-only";
 
 export interface LeadPayload {
-  kind: "contact" | "reminder" | "university";
+  kind: "contact" | "reminder" | "university" | "edutour";
   name?: string;
   email?: string;
   phone?: string;
@@ -35,16 +35,16 @@ export async function toHubSpot(l: LeadPayload) {
 }
 
 /** Optional: email notification via Resend. Set RESEND_API_KEY + LEAD_NOTIFY_EMAIL (+ LEAD_FROM_EMAIL). */
-export async function toEmail(l: LeadPayload) {
+export async function toEmail(l: LeadPayload): Promise<boolean> {
   const key = process.env.RESEND_API_KEY;
   const to = process.env.LEAD_NOTIFY_EMAIL;
-  if (!key || !to) return;
+  if (!key || !to) return false;
   const from = process.env.LEAD_FROM_EMAIL || "Dalil <onboarding@resend.dev>";
   const rows = Object.entries({ ...l, meta: l.meta ? JSON.stringify(l.meta) : undefined })
     .filter(([, v]) => v)
     .map(([k, v]) => `<tr><td style="padding:4px 8px;color:#5b6480">${k}</td><td style="padding:4px 8px">${escapeHtml(String(v))}</td></tr>`)
     .join("");
-  await fetch("https://api.resend.com/emails", {
+  const r = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
     body: JSON.stringify({
@@ -54,7 +54,8 @@ export async function toEmail(l: LeadPayload) {
       subject: `New Dalil ${l.kind} — ${l.name || l.email || "anonymous"} (${l.country || "?"})`,
       html: `<table>${rows}</table>`,
     }),
-  }).catch(() => {});
+  }).catch(() => null);
+  return !!r?.ok;
 }
 
 function escapeHtml(s: string) {

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Globe, Menu, X, Check } from "lucide-react";
+import { Globe, Check } from "lucide-react";
 import { locales, localeNames, type Locale } from "@/i18n/config";
 
 function swapLocale(pathname: string, to: Locale) {
@@ -65,83 +65,6 @@ export function LangSwitcher({ lang, label }: { lang: Locale; label: string }) {
             </li>
           ))}
         </ul>
-      ) : null}
-    </div>
-  );
-}
-
-export function MobileMenu({
-  items,
-  cta,
-  labels,
-}: {
-  items: { href: string; label: string; emoji: string }[];
-  cta: { href: string; label: string };
-  labels: { menu: string; close: string };
-}) {
-  const [open, setOpen] = useState(false);
-  const pathname = usePathname();
-  useEffect(() => setOpen(false), [pathname]);
-  useEffect(() => {
-    const on = () => setOpen(true);
-    window.addEventListener("dalil:menu", on);
-    return () => window.removeEventListener("dalil:menu", on);
-  }, []);
-  useEffect(() => {
-    document.documentElement.style.overflow = open ? "hidden" : "";
-    return () => {
-      document.documentElement.style.overflow = "";
-    };
-  }, [open]);
-
-  return (
-    <div>
-      <button
-        type="button"
-        onClick={() => setOpen(true)}
-        aria-label={labels.menu}
-        aria-expanded={open}
-        className="hidden size-11 items-center justify-center rounded-full border border-night/10 bg-white md:inline-flex"
-      >
-        <Menu className="size-5" aria-hidden />
-      </button>
-      {open ? (
-        <div className="fixed inset-0 z-[60] flex flex-col bg-sand-50" role="dialog" aria-modal="true" aria-label={labels.menu}>
-          <div className="flex items-center justify-end p-4">
-            <button
-              type="button"
-              onClick={() => setOpen(false)}
-              aria-label={labels.close}
-              className="inline-flex size-11 items-center justify-center rounded-full bg-white shadow-[var(--shadow-card)]"
-            >
-              <X className="size-5" aria-hidden />
-            </button>
-          </div>
-          <nav className="flex-1 overflow-y-auto px-4 pb-6">
-            <ul className="mx-auto grid max-w-2xl grid-cols-2 gap-3">
-              {items.map((i) => (
-                <li key={i.href}>
-                  <Link
-                    href={i.href}
-                    aria-current={pathname === i.href ? "page" : undefined}
-                    className="flex min-h-20 flex-col justify-between gap-1 rounded-2xl border-2 border-night bg-white p-3 font-display text-base font-bold leading-tight aria-[current=page]:bg-gold"
-                  >
-                    <span className="text-2xl" aria-hidden>{i.emoji}</span>
-                    {i.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <div className="border-t border-night/10 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
-            <Link
-              href={cta.href}
-              className="flex h-14 items-center justify-center rounded-2xl bg-sun text-lg font-semibold text-white"
-            >
-              {cta.label}
-            </Link>
-          </div>
-        </div>
       ) : null}
     </div>
   );

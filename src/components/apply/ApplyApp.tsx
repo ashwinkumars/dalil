@@ -10,8 +10,8 @@ import { api, ApiError, Btn, Err, inputCls, signOut } from "./bits";
 type L = Record<string, string>;
 export interface UniOpt { slug: string; name: string; flag: string; url: string }
 interface Doc { id: string; kind: DocKind; name: string; size: number }
-interface Ev { at: string; actor: "student" | "university"; status: Status | null; body: string | null }
-interface Target { id: string; uni: string; programme: string; route: "direct" | "self" | null; status: Status | null; sent: string | null; docIds: string[]; events: Ev[] }
+interface Ev { at: string; actor: "student" | "university" | "dalil"; status: Status | null; body: string | null }
+interface Target { id: string; uni: string; programme: string; route: "direct" | "self" | "dalil" | null; status: Status | null; sent: string | null; docIds: string[]; events: Ev[] }
 interface Profile { id: string; label: string; owner: boolean; form: FormData_; docs: Doc[]; shares: string[]; targets: Target[] }
 interface State { me: { name: string; email: string }; direct: string[]; profiles: Profile[] }
 type Tab = "form" | "docs" | "unis" | "track";
@@ -350,7 +350,7 @@ function RouteTag({ t, direct }: { t: L; direct: boolean }) {
 function UnisTab({ t, lang, p, unis, direct, wanted, reload, toForm, done }: { t: L; lang: string; p: Profile; unis: UniOpt[]; direct: string[]; wanted: string; reload: () => Promise<void>; toForm: () => void; done: () => void }) {
   const [q, setQ] = useState("");
   const [pick, setPick] = useState<UniOpt | null>(() => unis.find((u) => u.slug === wanted) ?? null);
-  const [prog, setProg] = useState("");
+  const [prog, setProg] = useState(() => (wanted && typeof window !== "undefined" ? (new URLSearchParams(window.location.search).get("programme") ?? "").slice(0, 200) : ""));
   const [progs, setProgs] = useState<string[]>([]);
   const [c, setC] = useState({ share: false, truth: false, guard: false });
   const [busy, setBusy] = useState(false);
@@ -393,9 +393,8 @@ function UnisTab({ t, lang, p, unis, direct, wanted, reload, toForm, done }: { t
     return (
       <div className="card grid gap-3 p-5" role="status">
         <h2 className="font-display text-2xl font-extrabold">🎉 {t.sentT}</h2>
-        {res.sent ? <p className="font-semibold text-ok">⚡ {fmt(t.sentD, { n: res.sent })}</p> : null}
-        {res.ready ? <p className="font-semibold">📋 {fmt(t.sentS, { n: res.ready })}</p> : null}
-        <Btn onClick={done}>{t.t_track}</Btn>
+        {res.sent ? <p className="font-semibold text-ok">{fmt(t.sentD, { n: res.sent })}</p> : null}
+                <Btn onClick={done}>{t.t_track}</Btn>
       </div>
     );
 
@@ -526,15 +525,15 @@ function TrackTab({ t, locale, p, unis, direct, reload, openPack, toUnis }: { t:
                 <h2 className="font-display text-lg font-bold leading-tight">{u?.flag} {u?.name ?? x.uni}</h2>
                 <p className="text-sm text-muted">{x.programme}</p>
               </div>
-              <span className={`rounded-full px-3 py-1 text-sm font-bold ${st ? statusTone[st] : "bg-sand-100"}`}>{t[`st_${st ?? "draft"}`]}</span>
+              <span className={`rounded-full px-3 py-1 text-sm font-bold ${st ? statusTone[st] : "bg-sand-100"}`}>{st === "applied" && x.route === "dalil" ? t.st_sentby : t[`st_${st ?? "draft"}`]}</span>
             </div>
             {x.route === "self" && direct.includes(x.uni) && st === "ready" ? <p className="rounded-xl bg-ok-soft p-3 text-sm font-semibold text-ok">⚡ {t.nowDirect}</p> : null}
             {x.events.length ? (
               <ol className="grid gap-2 border-s-4 border-sand-200 ps-3 text-sm">
                 {x.events.map((e, i) => (
                   <li key={i}>
-                    <span className="font-bold">{e.actor === "university" ? t.uni : t.you}</span> <span className="text-xs text-muted">{when(e.at)}</span>
-                    {e.status ? <span className="block">{t[`st_${e.status}`]}</span> : null}
+                    <span className="font-bold">{e.actor === "university" ? t.uni : e.actor === "dalil" ? "Dalil" : t.you}</span> <span className="text-xs text-muted">{when(e.at)}</span>
+                    {e.status ? <span className="block">{e.status === "applied" && e.actor === "dalil" ? t.st_sentby : t[`st_${e.status}`]}</span> : null}
                     {e.body ? <p className="mt-1 whitespace-pre-wrap rounded-xl bg-sand-50 p-2.5" dir="auto">{e.body}</p> : null}
                   </li>
                 ))}
@@ -560,20 +559,20 @@ function TrackTab({ t, locale, p, unis, direct, reload, openPack, toUnis }: { t:
                   <Btn tone="white" busy={b} onClick={() => void act(x.id, { action: "answer", status: "declined" })}>{t.decline}</Btn>
                 </>
               ) : null}
-              {x.route === "direct" && !closed ? <Btn tone="white" busy={b} onClick={() => void act(x.id, { action: "resend" })}>{t.updateSend}</Btn> : null}
+              {(x.route === "direct" && !closed) || st === "fix" ? <Btn tone={st === "fix" ? "sun" : "white"} busy={b} onClick={() => void act(x.id, { action: "resend" })}>{t.updateSend}</Btn> : null}
             </div>
             {offer && x.route === "direct" ? <p className="text-xs text-muted">{t.fees}</p> : null}
-            {x.route === "direct" && !closed ? (
-              <details>
-                <summary className="min-h-11 cursor-pointer py-2 text-sm font-bold">{t.reply}</summary>
-                <textarea rows={3} maxLength={2000} aria-label={t.reply} className={`${inputCls} h-auto py-2`} value={msg[x.id] ?? ""} onChange={(e) => setMsg({ ...msg, [x.id]: e.target.value })} />
+            {(x.route === "direct" || x.route === "dalil" || st === "checking" || st === "fix") && !closed ? (
+              <details open={st === "fix"}>
+                <summary className="min-h-11 cursor-pointer py-2 text-sm font-bold">{x.route === "direct" ? t.reply : t.replyD}</summary>
+                <textarea rows={3} maxLength={2000} aria-label={x.route === "direct" ? t.reply : t.replyD} className={`${inputCls} h-auto py-2`} value={msg[x.id] ?? ""} onChange={(e) => setMsg({ ...msg, [x.id]: e.target.value })} />
                 <Btn tone="white" busy={b} disabled={!msg[x.id]?.trim()} className="mt-2" onClick={async () => { if (await act(x.id, { action: "message", body: msg[x.id] })) setMsg({ ...msg, [x.id]: "" }); }}>{t.replyB}</Btn>
               </details>
             ) : null}
             {st && !closed && !(x.route === "self" && st === "ready") ? (
               <button type="button" className="min-h-11 justify-self-start text-sm font-bold text-risk underline" onClick={() => { if (window.confirm(t.withdrawAsk)) void act(x.id, { action: "answer", status: "withdrawn" }); }}>{t.withdraw}</button>
             ) : null}
-            {!st || x.route === "self" || st === "withdrawn" ? (
+            {!st || x.route === "self" || st === "withdrawn" || st === "not_sent" ? (
               <button type="button" className="min-h-11 justify-self-start text-sm font-bold text-muted underline" onClick={() => void act(x.id, { action: "remove" })}>{t.remove}</button>
             ) : null}
           </article>

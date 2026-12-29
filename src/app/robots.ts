@@ -11,7 +11,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: ["/", "/api/programs/"], disallow: PRIVATE },
       { userAgent: ENGINES, allow: "/", disallow: PRIVATE },
     ],
-    sitemap: `${siteUrl}/sitemap.xml`,
+    sitemap: [`${siteUrl}/sitemap.xml`, `${siteUrl}/sitemap-programmes.xml`],
     host: siteUrl,
   };
 }

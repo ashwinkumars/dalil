@@ -1,3 +1,5 @@
+import { buildingPhoto } from "@/data/building-photos";
+import { CampusPhoto } from "@/components/CampusPhoto";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -14,7 +16,6 @@ import type { Level } from "@/data/types";
 import { countryName } from "@/data/countries";
 import { AccreditationBadges, Breadcrumbs, Container, JsonLd, Pill, SourceList, UniCard, feeLabel, badgeText, KindSticker } from "@/components/ui";
 import { UniLogo } from "@/components/UniLogo";
-import { SafeImg } from "@/components/SafeImg";
 import { MediaWall } from "@/components/MediaWall";
 import { media } from "@/data/media";
 import { details } from "@/data/details";
@@ -25,6 +26,11 @@ import { CompareButton } from "@/components/CompareTray";
 import { LeadForm } from "@/components/LeadForm";
 import { ApplyCard, BranchVsHome, Reviews, VisaHousing } from "@/components/UniExtras";
 import { pairsFor } from "@/lib/versus";
+import { programmesOf } from "@/data/programmes";
+import { ProgrammeList } from "@/components/ProgrammeList";
+
+/** Short names that several universities use, like "AU" */
+const SHARED = new Set(universities.map((u) => u.shortName).filter((x, i, l) => x && l.indexOf(x) !== i));
 
 export function generateStaticParams() {
   return universities.map((u) => ({ slug: u.slug }));
@@ -60,7 +66,9 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
   const p = (s: string) => `/${lang}${s}`;
   const fee = feeLabel(u, lang, d);
   const m = media[u.slug];
+  const building = buildingPhoto(u.slug);
   const det = details[u.slug];
+  const progs = programmesOf(u.slug);
   const r = rankings[u.slug];
   const kind = kindOf(u);
   const cName = countryName(cOf(u), htmlLang[lang]);
@@ -131,15 +139,6 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
         : undefined,
       mainEntityOfPage: `${siteUrl}/${lang}/universities/${u.slug}`,
     },
-    ...(u.programs ?? []).slice(0, 8).map((pr) => ({
-      "@context": "https://schema.org",
-      "@type": "Course",
-      name: pr.name,
-      educationalCredentialAwarded: d.levels[pr.level],
-      provider: { "@type": "CollegeOrUniversity", name: u.name, sameAs: u.website },
-      offers: pr.feeAED ? { "@type": "Offer", category: "Tuition", price: pr.feeAED, priceCurrency: "AED" } : undefined,
-      hasCourseInstance: pr.modes?.length ? { "@type": "CourseInstance", courseMode: pr.modes.map((m) => d.modes[m]) } : undefined,
-    })),
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -158,10 +157,9 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
     <>
       <JsonLd data={jsonld} />
       <section className="relative overflow-hidden border-b-2 border-night bg-white">
-        {m?.hero ? (
-          <div className="relative h-44 border-b-2 border-night bg-night sm:h-72">
-            <SafeImg src={m.hero} alt="" className="size-full object-cover opacity-90" fetchPriority="high" />
-            <div className="absolute inset-0 bg-gradient-to-t from-night/60 to-transparent" />
+        {building ? (
+          <div className="relative h-52 overflow-hidden border-b-2 border-night bg-night sm:h-96">
+            <CampusPhoto photo={building} name={u.name} credit={d.n1.lfPhoto} eager />
           </div>
         ) : (
           <div className="dunes h-28 border-b-2 border-night sm:h-40" />
@@ -426,24 +424,18 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
               </div>
             ) : null}
 
-            {u.programs?.length ? (
-              <div className="mt-5">
-                <h3 className="font-semibold">{d.uni.programs}</h3>
-                {!isAE ? <p className="text-sm text-muted">{d.r2.pgMay}</p> : null}
-                <ul className="mt-3 divide-y divide-night/5 rounded-[var(--radius-card)] bg-white shadow-[var(--shadow-card)]">
-                  {u.programs.map((pr) => (
-                    <li key={pr.name} className="flex flex-col gap-1 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
-                      <span className="font-medium" lang="en">{pr.name}</span>
-                      <span className="flex shrink-0 flex-wrap items-center gap-2 text-xs text-muted">
-                        <Pill>{d.levels[pr.level]}</Pill>
-                        {pr.durationYears ? <span>{pr.durationYears} y</span> : null}
-                        {pr.feeAED ? <span className="font-semibold text-night">{money(pr.feeAED, "AED", intl)}</span> : null}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ) : null}
+            <div id="programmes" className="mt-8 scroll-mt-24">
+              <h3 className="font-display text-xl font-bold">{fmt(d.v6.upH, { name: u.shortName && !SHARED.has(u.shortName) ? u.shortName : u.name })}</h3>
+              {progs.length ? (
+                <>
+                  <p className="mb-4 mt-1 text-sm text-muted">{fmt(d.v6.upIntro, { n: progs.length })}</p>
+                  <ProgrammeList lang={lang} d={d} slug={u.slug} list={progs} limit={14} />
+                  <Link href={p(`/universities/${u.slug}/programmes`)} className="mt-4 inline-flex min-h-11 items-center gap-2 font-bold text-palm underline">{fmt(d.v6.upAll, { n: progs.length })}</Link>
+                </>
+              ) : (
+                <p className="mt-1 text-muted">{d.v6.upNone}</p>
+              )}
+            </div>
           </section>
 
           <section aria-labelledby="details" className="grid grid-cols-1 gap-4 sm:grid-cols-2">

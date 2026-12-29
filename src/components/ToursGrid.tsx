@@ -1,5 +1,7 @@
 "use client";
 
+import type { BuildingPhoto } from "@/data/building-photos";
+import { CampusPhoto } from "@/components/CampusPhoto";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { Compass, Play, X } from "lucide-react";
@@ -20,7 +22,8 @@ export type TourCard = {
   initials: string;
   website: string;
   logo?: string;
-  hero?: string;
+  /** The university's own building; nothing when no photo has been confirmed. */
+  photo?: BuildingPhoto;
   country: CountryId;
   region: RegionId;
   city: string;
@@ -30,7 +33,7 @@ export type TourCard = {
   videos: { url: string; title?: string; kind: string }[];
 };
 
-type D = { v5: Dict["v5"]; v3: Dict["v3"]; v2: Dict["v2"]; emirates: Dict["emirates"]; subjects: Dict["subjects"]; more: string; region: string; subject: string; close: string };
+type D = { v5: Dict["v5"]; v3: Dict["v3"]; v2: Dict["v2"]; emirates: Dict["emirates"]; subjects: Dict["subjects"]; more: string; region: string; subject: string; close: string; credit: string };
 const BG = ["bg-sun", "bg-electric", "bg-palm", "bg-gold", "bg-night-3"];
 const PAGE = 18;
 
@@ -88,14 +91,10 @@ export function ToursGrid({ lang, intl, cards, d, fl }: { lang: string; intl: st
         {list.slice(0, shown).map((c, n) => {
           const first = c.videos[0];
           const vid = first ? youtubeId(first.url) : null;
-          const img = vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : c.hero;
           return (
             <li key={c.slug} className="card flex flex-col overflow-hidden">
               <div className={`relative aspect-video border-b-2 border-night ${BG[n % BG.length]}`}>
-                {img ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={img} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" className="absolute inset-0 size-full object-cover" onError={(e) => (e.currentTarget.style.display = "none")} />
-                ) : null}
+                <CampusPhoto photo={c.photo} name={c.name} credit={d.credit} />
                 {vid ? (
                   <button type="button" onClick={() => setPlaying({ c, i: 0 })} aria-label={`${d.v2.play}: ${c.name}`} className="absolute inset-0 flex items-center justify-center">
                     <span className="btn-pop flex size-14 items-center justify-center rounded-full bg-sun text-white"><Play className="size-6 fill-current" aria-hidden /></span>

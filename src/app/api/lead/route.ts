@@ -16,7 +16,7 @@ export async function POST(req: Request) {
   if (body.company || (typeof body.t === "number" && Date.now() - body.t < 2500)) {
     return NextResponse.json({ ok: true });
   }
-  const kind = (["contact", "reminder", "university"] as const).find((k) => k === body.kind) ?? "contact";
+  const kind = (["contact", "reminder", "university", "edutour"] as const).find((k) => k === body.kind) ?? "contact";
   const lead: LeadPayload = {
     kind,
     name: clip(body.name, 120),
@@ -33,6 +33,7 @@ export async function POST(req: Request) {
   if (lead.email && !EMAIL.test(lead.email)) return NextResponse.json({ ok: false, error: "email" }, { status: 422 });
 
   const db = sql();
+  let stored = false;
   try {
     if (db) {
       await ensureSchema();
@@ -45,13 +46,16 @@ export async function POST(req: Request) {
       }
       await db`INSERT INTO leads (kind, name, email, phone, country, role, message, locale, page, meta)
         VALUES (${lead.kind}, ${lead.name ?? null}, ${lead.email ?? null}, ${lead.phone ?? null}, ${lead.country ?? null},
-                ${lead.role ?? null}, ${lead.message ?? null}, ${lead.locale ?? null}, ${lead.page ?? null}, ${lead.meta ? JSON.stringify(lead.meta) : null})`;
+                ${lead.role ?? null}, ${lead.message ?? null}, ${lead.locale ?? null}, ${lead.page ?? null}, ${lead.meta ? JSON.stringify(lead.meta).slice(0, 8000) : null})`;
+      stored = true;
     } else {
       console.warn("[lead] DATABASE_URL not set — lead not stored", lead.kind);
     }
   } catch (e) {
     console.error("[lead] db error", e);
   }
-  await Promise.all([toHubSpot(lead), toEmail(lead)]);
+  const [, mailed] = await Promise.all([toHubSpot(lead), toEmail(lead)]);
+  // Never tell someone we have their message when nothing kept it.
+  if (!stored && !mailed) return NextResponse.json({ ok: false, error: "server" }, { status: 503 });
   return NextResponse.json({ ok: true });
 }

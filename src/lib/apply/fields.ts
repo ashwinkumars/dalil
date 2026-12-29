@@ -153,9 +153,13 @@ export function ageOn(dob: string | undefined, on = new Date()) {
 
 export const UNI_STATUSES = ["in_review", "docs_needed", "interview", "conditional", "offer", "rejected", "waitlist"] as const;
 export const SELF_STATUSES = ["applied", "offer", "rejected"] as const;
-export type Status = "ready" | "received" | "applied" | "withdrawn" | "accepted" | "declined" | (typeof UNI_STATUSES)[number];
-export const CLOSED: Status[] = ["rejected", "withdrawn", "accepted", "declined"];
+/** `checking`, `fix` and `not_sent` belong to Dalil's own check, before a university is involved. */
+export type Status = "checking" | "fix" | "not_sent" | "ready" | "received" | "applied" | "withdrawn" | "accepted" | "declined" | (typeof UNI_STATUSES)[number];
+export const CLOSED: Status[] = ["not_sent", "rejected", "withdrawn", "accepted", "declined"];
 export const statusTone: Record<Status, string> = {
+  checking: "bg-electric-soft text-electric",
+  fix: "bg-warn-soft text-warn",
+  not_sent: "bg-risk-soft text-risk",
   ready: "bg-gold text-night",
   received: "bg-electric-soft text-electric",
   applied: "bg-electric-soft text-electric",

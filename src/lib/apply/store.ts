@@ -106,7 +106,7 @@ const readEvent = (e: Record<string, unknown>) => ({
   body: e.body ? open(e.body as string, `event:${e.target_id}`).toString("utf8") : null,
 });
 
-async function addEvent(target: string, actor: "student" | "university", status: Status | null, body = "") {
+async function addEvent(target: string, actor: "student" | "university" | "dalil", status: Status | null, body = "") {
   const s = await db();
   await s`INSERT INTO app_events (target_id, actor, status, body) VALUES (${target}, ${actor}, ${status}, ${body ? seal(body, `event:${target}`) : null})`;
 }
@@ -177,23 +177,18 @@ export async function studentAction(u: Me, b: Record<string, unknown>) {
       const want = Array.isArray(b.targets) ? b.targets.map(id) : [];
       const rows = await s`SELECT * FROM app_targets WHERE profile_id = ${p.id} AND id = ANY(${want}::uuid[]) AND (status IS NULL OR status = 'ready')`;
       if (!rows.length) throw new Oops("nothing");
-      const direct = new Set(await directSlugs());
       const docIds = (await s`SELECT id FROM app_docs WHERE profile_id = ${p.id}`).map((d) => d.id as string);
       let sent = 0;
       for (const t of rows) {
-        const go = direct.has(t.uni_slug);
-        const status: Status = go ? "received" : "ready";
-        // The status check in WHERE stops a double click from sending twice.
-        const done = go
-          ? await s`UPDATE app_targets SET route = 'direct', status = 'received', snapshot = ${sealJson(form, `target:${t.id}`)}, doc_ids = ${docIds}::uuid[],
-              consent_at = now(), sent_at = now(), updated_at = now() WHERE id = ${t.id} AND (status IS NULL OR status = 'ready') RETURNING id`
-          : await s`UPDATE app_targets SET route = 'self', status = 'ready', consent_at = now(), updated_at = now() WHERE id = ${t.id} AND status IS NULL RETURNING id`;
+        // Everything goes to Dalil's team first. The status check in WHERE stops a double click from sending twice.
+        const done = await s`UPDATE app_targets SET route = NULL, status = 'checking', snapshot = ${sealJson(form, `target:${t.id}`)}, doc_ids = ${docIds}::uuid[],
+          consent_at = now(), updated_at = now() WHERE id = ${t.id} AND (status IS NULL OR status = 'ready') RETURNING id`;
         if (!done.length) continue;
-        if (go) sent++;
-        await addEvent(t.id, "student", status);
-        if (go) await notifyUniversity(t.uni_slug);
+        sent++;
+        await addEvent(t.id, "student", "checking");
       }
-      return { sent, ready: rows.length - sent };
+      if (sent) await tellAdmins(`${sent} new application${sent > 1 ? "s" : ""} to check.`);
+      return { sent, ready: 0 };
     }
     case "mark": {
       // Student's own record for universities that don't take applications here.
@@ -216,28 +211,33 @@ export async function studentAction(u: Me, b: Record<string, unknown>) {
       }
       await addEvent(t.id, "student", st);
       if (t.route === "direct") await notifyUniversity(t.uni_slug);
+      else await tellAdmins("A student answered or withdrew an application.");
       return {};
     }
     case "message": {
       const t = await targetFor(u, b.target);
       const body = text(b.body, 2000);
-      if (t.route !== "direct" || CLOSED.includes(t.status) || !body) throw new Oops("status");
+      const withDalil = t.route === "dalil" || t.status === "checking" || t.status === "fix";
+      if ((t.route !== "direct" && !withDalil) || CLOSED.includes(t.status) || !body) throw new Oops("status");
       await addEvent(t.id, "student", null, body);
-      await notifyUniversity(t.uni_slug);
+      if (withDalil) await tellAdmins("A student replied about an application.");
+      else await notifyUniversity(t.uni_slug);
       return {};
     }
     case "resend": {
       // Give the university the current form and documents, for example after it asked for more.
       const t = await targetFor(u, b.target);
-      if (t.route !== "direct" || CLOSED.includes(t.status)) throw new Oops("status");
+      const early = t.status === "fix" || t.status === "checking";
+      if ((t.route !== "direct" && !early) || CLOSED.includes(t.status)) throw new Oops("status");
       const p = await profileFor(u, t.profile_id);
       const form = readForm(p);
       if (missing(form).length) throw new Oops("incomplete");
       const docIds = (await s`SELECT id FROM app_docs WHERE profile_id = ${p.id}`).map((d) => d.id as string);
-      const next = t.status === "docs_needed" ? "received" : t.status;
+      const next = early ? "checking" : t.status === "docs_needed" ? "received" : t.status;
       await s`UPDATE app_targets SET snapshot = ${sealJson(form, `target:${t.id}`)}, doc_ids = ${docIds}::uuid[], status = ${next}, updated_at = now() WHERE id = ${t.id}`;
-      await addEvent(t.id, "student", "received");
-      await notifyUniversity(t.uni_slug);
+      await addEvent(t.id, "student", early ? "checking" : "received");
+      if (early) await tellAdmins("A student sent an updated application.");
+      else await notifyUniversity(t.uni_slug);
       return {};
     }
     case "deldoc": {
@@ -291,8 +291,8 @@ export async function readDoc(u: Me, docId: unknown) {
   try {
     await profileFor(u, d.profile_id);
   } catch {
-    // Otherwise only an approved member of a university this document was sent to.
-    const ok = await s`SELECT 1 FROM app_targets t JOIN uni_members m ON m.uni_slug = t.uni_slug
+    // Otherwise Dalil's team, for a submitted application, or an approved member of a university this document was sent to.
+    const ok = u.admin ? await s`SELECT 1 FROM app_targets WHERE snapshot IS NOT NULL AND ${did}::uuid = ANY(doc_ids) LIMIT 1` : await s`SELECT 1 FROM app_targets t JOIN uni_members m ON m.uni_slug = t.uni_slug
       WHERE m.user_id = ${u.id} AND m.status = 'approved' AND t.route = 'direct' AND t.status <> 'withdrawn' AND ${did}::uuid = ANY(t.doc_ids) LIMIT 1`;
     if (!ok.length) throw new Oops("not_found", 404);
     await audit(u, "doc_view", did);
@@ -390,49 +390,9 @@ async function notifyUniversity(slug: string) {
   await notifyMembers(m.map((x) => x.email as string), uniBySlug(slug)?.name ?? slug);
 }
 
-/* -------------------------------------- admin ------------------------------------ */
-
-export async function adminState(u: Me) {
-  if (!u.admin) throw new Oops("not_found", 404);
-  const s = await db();
-  const rows = await s`SELECT * FROM uni_members ORDER BY (status = 'pending') DESC, created_at DESC LIMIT 500`;
-  const [c] = await s`SELECT (SELECT count(*)::int FROM app_profiles) AS profiles,
-    (SELECT count(*)::int FROM app_targets WHERE route = 'direct') AS direct, (SELECT count(*)::int FROM app_targets WHERE route = 'self') AS self`;
-  // Demand per university helps decide which ones to invite next.
-  const demand = await s`SELECT uni_slug, count(*)::int AS n FROM app_targets GROUP BY uni_slug ORDER BY n DESC LIMIT 25`;
-  const alumni = await s`SELECT id, name, email, uni_slug, year, home, lives, job, employer, link, tip, status, created_at FROM alumni ORDER BY (status = 'pending') DESC, created_at DESC LIMIT 200`;
-  const messages = await s`SELECT id, kind, name, email, phone, role, message, page, created_at FROM leads WHERE kind <> 'reminder' ORDER BY created_at DESC LIMIT 60`;
-  return {
-    counts: c,
-    alumni: alumni.map((a) => ({ ...a, uni: uniBySlug(a.uni_slug as string)?.name ?? a.uni_slug })),
-    messages,
-    demand: demand.map((d) => ({ uni: uniBySlug(d.uni_slug as string)?.name ?? d.uni_slug, n: d.n })),
-    members: rows.map((r) => {
-      const uni = uniBySlug(r.uni_slug as string);
-      return { id: r.id, email: r.email, name: r.name, job: r.job, uni: uni?.name ?? r.uni_slug, website: uni?.website, status: r.status, at: r.created_at, match: uni ? domainMatches(r.email as string, uni.website) : false };
-    }),
-  };
+async function tellAdmins(what: string) {
+  const { notifyAdmins } = await import("./notify");
+  await notifyAdmins(what);
 }
 
-export async function adminAction(u: Me, b: Record<string, unknown>) {
-  if (!u.admin) throw new Oops("not_found", 404);
-  const s = await db();
-  const st = b.status;
-  if (b.alum) {
-    // "removed" deletes the entry for good, so a removal request is really honoured.
-    if (st === "removed") await s`DELETE FROM alumni WHERE id = ${id(b.alum)}`;
-    else if (st === "approved") await s`UPDATE alumni SET status = 'approved', decided_at = now(), decided_by = ${u.email} WHERE id = ${id(b.alum)}`;
-    else throw new Oops("status");
-    await audit(u, `alumni_${st}`, b.alum as string);
-    return {};
-  }
-  if (st !== "approved" && st !== "rejected") throw new Oops("status");
-  const r = await s`UPDATE uni_members SET status = ${st}, decided_at = now(), decided_by = ${u.email} WHERE id = ${id(b.member)} RETURNING email, uni_slug`;
-  if (!r.length) throw new Oops("not_found", 404);
-  await audit(u, `member_${st}`, b.member as string);
-  if (st === "approved") {
-    const { notifyApproved } = await import("./notify");
-    await notifyApproved(r[0].email as string, uniBySlug(r[0].uni_slug as string)?.name ?? "");
-  }
-  return {};
-}
+export { addEvent, audit, db, domainMatches as emailMatches, id as uuid, notifyUniversity, readEvent, text };

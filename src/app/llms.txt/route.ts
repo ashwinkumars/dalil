@@ -6,6 +6,7 @@ import { pairs } from "@/lib/versus";
 import { feeStats, local, yearCost } from "@/lib/big4";
 import { clusters, posts } from "@/content/blog";
 import { cities } from "@/data/cities";
+import { programmeStats, programmesOf } from "@/data/programmes";
 import { DATA_CHECKED } from "@/data/updated";
 import { siteUrl } from "@/lib/site";
 
@@ -21,6 +22,7 @@ export function GET() {
     "",
     "## Tools",
     `- [Find my match](${l("/match")}): matches a student by grades, budget, subject and life`,
+    `- [Programme finder](${l("/programmes")}): ${programmeStats.n.toLocaleString("en")} degree and professional programmes at ${programmeStats.u} universities, read from the universities' own pages`,
     `- [Apply](${l("/apply")}): one application form for many universities`,
     `- [Checklist](${l("/checklist")}): documents and steps by country, university, level and subject`,
     `- [Compare](${l("/compare")}): up to three universities side by side`,

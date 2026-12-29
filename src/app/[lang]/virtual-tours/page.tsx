@@ -1,3 +1,4 @@
+import { buildingPhoto } from "@/data/building-photos";
 import type { Metadata } from "next";
 import { ctx } from "@/lib/page";
 import { pageMeta } from "@/lib/seo";
@@ -25,7 +26,7 @@ function tourCards(): TourCard[] {
         initials: badgeText(u),
         website: u.website,
         logo: m?.logo,
-        hero: m?.hero,
+        photo: buildingPhoto(u.slug),
         country: cOf(u),
         region: u.emirate,
         city: u.city,
@@ -77,7 +78,7 @@ export default async function ToursPage({ params }: PageProps<"/[lang]/virtual-t
           intl={htmlLang[lang]}
           cards={cards}
           fl={filterLabels(d, d.v5.t_search)}
-          d={{ v5: d.v5, v3: v, v2: d.v2, emirates: d.emirates, subjects: d.subjects, more: d.v4.show_more, region: d.filters.emirate, subject: d.filters.subject, close: d.nav.close }}
+          d={{ v5: d.v5, v3: v, v2: d.v2, emirates: d.emirates, subjects: d.subjects, more: d.v4.show_more, region: d.filters.emirate, subject: d.filters.subject, close: d.nav.close, credit: d.n1.lfPhoto }}
         />
         <p className="mt-8 text-sm text-muted">{v.tours_note}</p>
       </Container>

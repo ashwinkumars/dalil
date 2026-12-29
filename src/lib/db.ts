@@ -38,6 +38,11 @@ export async function ensureSchema() {
       universities TEXT[],
       sent_at TIMESTAMPTZ
     )`;
+    // How the team handled each request, shown in the admin panel
+    await db`ALTER TABLE leads ADD COLUMN IF NOT EXISTS status TEXT NOT NULL DEFAULT 'new'`;
+    await db`ALTER TABLE leads ADD COLUMN IF NOT EXISTS note TEXT`;
+    await db`ALTER TABLE leads ADD COLUMN IF NOT EXISTS handled_by TEXT`;
+    await db`ALTER TABLE leads ADD COLUMN IF NOT EXISTS handled_at TIMESTAMPTZ`;
     // Application manager. `data`, `snapshot`, `body` and document bytes are encrypted before they get here.
     await db`CREATE TABLE IF NOT EXISTS app_profiles (
       id UUID PRIMARY KEY,
@@ -83,6 +88,7 @@ export async function ensureSchema() {
       UNIQUE (profile_id, uni_slug, programme)
     )`;
     await db`CREATE INDEX IF NOT EXISTS app_targets_uni_idx ON app_targets (uni_slug, sent_at DESC)`;
+    await db`ALTER TABLE app_targets ADD COLUMN IF NOT EXISTS note TEXT`;
     await db`CREATE TABLE IF NOT EXISTS app_events (
       id BIGSERIAL PRIMARY KEY,
       target_id UUID NOT NULL REFERENCES app_targets(id) ON DELETE CASCADE,

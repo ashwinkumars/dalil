@@ -22,7 +22,7 @@ export default async function Page({ params }: PageProps<"/[lang]/privacy">) {
             <section key={h}><h2 className="font-display text-xl font-bold">{h}</h2><p className="mt-1 leading-relaxed">{x}</p></section>
           ))}
         </div>
-        <p className="mt-8 text-sm text-muted">{fmt(t.upd, { date: "2026-12-23" })}</p>
+        <p className="mt-8 text-sm text-muted">{fmt(t.upd, { date: "2026-12-29" })}</p>
         <div className="mt-4"><GhostLink href={`/${lang}/contact`}>{d.common.talkToHuman}</GhostLink></div>
       </Container>
     </>

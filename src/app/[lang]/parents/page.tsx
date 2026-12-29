@@ -166,9 +166,7 @@ export default async function ParentsPage({ params }: PageProps<"/[lang]/parents
                 {near.map((c) => (
                   <tr key={c.iso}>
                     <td className="p-3 font-semibold">
-                      <Link href={p(`/study-from/${c.slug}`)} className="hover:underline">
-                        {flag(c.iso)} {countryName(c.iso, htmlLang[lang])}
-                      </Link>
+                      {flag(c.iso)} {countryName(c.iso, htmlLang[lang])}
                     </td>
                     <td className="p-3" dir="ltr">
                       ~{c.flightHours} h

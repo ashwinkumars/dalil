@@ -44,7 +44,6 @@ export default async function Page({ params }: PageProps<"/[lang]/student-loans"
         <h2 className="mt-10 font-display text-2xl font-extrabold">{t.loOther}</h2>
         <div className="mt-3 flex flex-wrap gap-3">
           <GhostLink href={`/${lang}/scholarships`}>{d.v3.nav_scholarships}</GhostLink>
-          <GhostLink href={`/${lang}/employer-sponsorship`}>{t.navSponsor}</GhostLink>
           <GhostLink href={`/${lang}/cost-calculator`}>{d.nav.cost}</GhostLink>
         </div>
         <p className="mt-8 text-xs text-muted">{t.loNote}</p>
