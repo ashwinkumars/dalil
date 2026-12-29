@@ -13,7 +13,8 @@ export function money(amount: number, currency: string, intl: string, compact = 
       currency,
       maximumFractionDigits: amount >= 100 || compact ? 0 : 2,
       notation: compact && amount >= 100000 ? "compact" : "standard",
-    }).format(amount);
+      trailingZeroDisplay: "stripIfInteger",
+    } as Intl.NumberFormatOptions).format(amount);
   } catch {
     return `${currency} ${Math.round(amount).toLocaleString()}`;
   }

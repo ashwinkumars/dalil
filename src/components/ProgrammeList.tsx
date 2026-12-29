@@ -36,7 +36,7 @@ export function ProgrammeList({ lang, d, slug, list, limit }: { lang: string; d:
         );
         const title = college || t.upOther;
         return (
-          <details key={college} open={limit ? i === 0 && items.length <= 14 : true} className="group rounded-2xl border-2 border-night bg-white">
+          <details key={college} open={limit ? i === 0 && items.length <= 14 : list.length <= 60 || (i === 0 && items.length <= 40)} className="group rounded-2xl border-2 border-night bg-white">
             <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-3 font-display text-lg font-bold [&::-webkit-details-marker]:hidden">
               <span lang={college ? "en" : undefined} dir="auto">{single ? fmt(t.pgCount, { n: items.length }) : title}</span>
               <span className="flex shrink-0 items-center gap-3 font-sans text-sm font-bold">{single ? "" : items.length}<span aria-hidden className="text-xl leading-none transition-transform group-open:rotate-45">+</span></span>

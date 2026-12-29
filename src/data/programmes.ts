@@ -1,5 +1,6 @@
 import "server-only";
 import raw from "./programmes.gen.json";
+import moved from "./programme-moved.gen.json";
 import type { CountryId, Level, SubjectId, University } from "./types";
 import { universities, uniBySlug } from "./universities";
 import { cOf } from "./countries-gcc";
@@ -18,6 +19,8 @@ export interface Programme {
   c?: string;
   /** Official page */
   u?: string;
+  /** Field key into data/field-notes */
+  f?: string;
   y?: number;
   mo?: number;
   cr?: number;
@@ -25,20 +28,59 @@ export interface Programme {
   la?: string;
   fee?: { a: number; cur: string; per: "year" | "total" | "credit" };
   st?: string[];
-  co?: string[];
-  mj?: string[];
-  en?: string[];
-  ca?: string[];
+  /** Courses in the published study plan */
+  k?: number;
+  /** 1 = enough facts of its own to deserve a place in search engines */
+  q?: 1;
   /** Read on (ISO date) */
   d?: string;
 }
+
+/** What the official pages say beyond the key facts. One file per university, loaded only when a programme page is built. */
+export interface ProgrammeDetail {
+  /** Study plan: [heading or @token, [name, code or credits, credits][]] */
+  sy?: [string, (string | number)[][]][];
+  /** Entry requirements by qualification */
+  er?: [string, string[]][];
+  /** [label or @token, amount, currency, unit: c credit, k course, s semester, y year, t total] */
+  fe?: [string, number, string, string][];
+  dc?: string[];
+  dl?: [string, string][];
+  in?: number[];
+  ac?: string[];
+  ca?: string[];
+  wk?: string[];
+  mj?: string[];
+  cp?: string;
+  aw?: string;
+  /** Years including the foundation year */
+  yf?: number[];
+  /** Official study plan (PDF) we link to but do not copy */
+  pl?: string;
+  src?: string[];
+}
+export async function detailOf(slug: string, id: string): Promise<ProgrammeDetail> {
+  try {
+    const m = (await import(`./prog/${slug}.json`)) as { default: Record<string, ProgrammeDetail> };
+    return m.default[id] ?? {};
+  } catch {
+    return {};
+  }
+}
+/** Notes in our own words on what a field covers and the jobs it usually leads to */
+export async function fieldNote(lang: string, key?: string): Promise<[string, string] | undefined> {
+  if (!key) return;
+  const m = (await import(`./field-notes/${lang}.json`)) as { default: Record<string, [string, string]> };
+  return m.default[key];
+}
+/** Where an old programme address went: a new id, "" when the programme is no longer listed, undefined when it never existed */
+export const movedTo = (slug: string, id: string) => (moved as Record<string, Record<string, string>>)[slug]?.[id];
 
 const db = raw as unknown as Record<string, Programme[]>;
 export const programmesOf = (slug: string): Programme[] => db[slug] ?? [];
 export const programmeOf = (slug: string, id: string) => programmesOf(slug).find((p) => p.id === id);
 
-/** Enough facts of its own to deserve a place in search engines */
-export const isRich = (p: Programme) => [p.y ?? p.mo, p.cr, p.fee, p.co?.length, p.en?.length, p.ca?.length, p.mj?.length, p.m?.length].filter(Boolean).length >= 2;
+export const isRich = (p: Programme) => p.q === 1;
 
 export interface Row { p: Programme; u: University; country: CountryId }
 export const allProgrammes: Row[] = Object.entries(db).flatMap(([slug, list]) => {
